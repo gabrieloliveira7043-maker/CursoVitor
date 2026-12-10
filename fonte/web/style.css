@@ -267,4 +267,32 @@ details.week summary>span:first-of-type{flex:1}
 .login button:disabled{opacity:.5;cursor:progress}
 .lgsmall{justify-content:space-between;margin-top:6px}
 .linkbtn{background:none;border:0;padding:8px 2px;min-height:40px;color:var(--brand-2);font:inherit;font-size:.88rem;text-decoration:underline;text-underline-offset:3px}
-.note [data-login]{margin-top:10px}
+
+/* tela de entrada (login obrigatório) */
+.gate-on #side,.gate-on #app,.gate-on .mobilebar,.gate-on .openside,.gate-on .skip,.gate-on .scrim{visibility:hidden}
+.gate-on body{overflow:hidden}
+.gate{position:fixed;inset:0;z-index:150;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);background:var(--bg);overflow:auto;animation:fadeIn .2s var(--ease)}
+.gate-brand{background:radial-gradient(circle at 85% 10%,rgba(15,122,101,.55),transparent 55%),var(--side-bg);color:#fff;padding:56px clamp(32px,6vw,96px);display:flex;flex-direction:column;justify-content:center}
+.gate-k{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:#8fd3bf;font-weight:700}
+.gate-brand h2{font-size:clamp(1.9rem,3.2vw,2.8rem);line-height:1.12;margin:12px 0 14px;max-width:16ch}
+.gate-brand p{color:#c6d9d2;font-size:1.06rem;line-height:1.55;margin:0 0 30px;max-width:36ch}
+.gate-list{list-style:none;padding:0;margin:0;display:grid;gap:14px;max-width:40ch}
+.gate-list li{display:flex;gap:12px;align-items:flex-start;color:#e3eeea;line-height:1.45}
+.gate-list .ic{width:20px;height:20px;color:#4ade80;flex:none;margin-top:1px}
+.gate-main{display:flex;align-items:center;justify-content:center;padding:40px 24px}
+.gate-card{width:100%;max-width:400px}
+.gate-card h1{font-size:1.65rem;margin:0 0 8px;line-height:1.2}
+.gate-card .muted{color:var(--muted);line-height:1.55;margin:0 0 20px}
+.gate-load{display:flex;align-items:center;justify-content:center;gap:12px;min-height:220px;color:var(--muted)}
+.spin{width:22px;height:22px;border:3px solid var(--line);border-top-color:var(--brand-2);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.btn.wide{width:100%;min-height:46px}
+@media (max-width:860px){
+  .gate{grid-template-columns:1fr;align-content:start}
+  .gate-brand{padding:calc(28px + env(safe-area-inset-top)) 22px 26px}
+  .gate-brand h2{font-size:1.6rem;margin:8px 0 8px}
+  .gate-brand p{margin:0;font-size:.98rem}
+  .gate-list{display:none}
+  .gate-main{padding:28px 20px calc(40px + env(safe-area-inset-bottom));align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){.spin{animation-duration:2.4s}}

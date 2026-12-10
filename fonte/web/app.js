@@ -6,6 +6,7 @@
   const L = "ABCDE";
   const app = document.getElementById("app");
   const ON = !!window.ONLINE;
+  if (ON) document.documentElement.classList.remove("gate-on");
   const P17 = ON ? "provas/prova2017.html" : "provas/Petrobras_2017_Tecnico_Operacao_Junior_Cesgranrio.pdf";
   // memória local + sincronização com a conta (online) para seguir entre computador e celular
   const mem = {};
@@ -67,22 +68,24 @@
       if (changed) refreshIfIdle();
     } catch (e) { syncState = "local"; syncNote(); }
   }
-  // site: conta Firebase (Google ou e-mail e senha)
+  // site: conta Firebase (Google ou e-mail e senha). Sem login, o curso não abre.
   function connectFirebase() {
+    showGate("loading");
     import(new URL("fb.js", SELF || location.href).href).then(() => {
       window.FB.onUser(async u => {
         cloud = null; user = u;
-        if (!u) { syncState = "local"; acct(); if (onHome()) render(); else syncNote(); return; }
+        if (!u) { syncState = "local"; acct(); showGate("form"); return; }
         let cleared = false;
         const last = ls.get("_uid");
         if (last && last !== u.uid) { store.clearAll(); cleared = true; }
         ls.set("_uid", u.uid);
         syncState = "connecting"; acct(); syncNote();
+        hideGate();
         try { const changed = await attach(window.FB.col(u.uid)); syncState = "cloud"; if (changed || cleared) refreshIfIdle(); }
         catch (e) { syncState = "err"; if (cleared) refreshIfIdle(); }
         acct(); if (onHome()) render(); else syncNote();
       });
-    }).catch(() => { fbFail = true; acct(); syncNote(); });
+    }).catch(() => { fbFail = true; showGate("fail"); });
   }
   function noteText() {
     if (ON) return syncState === "cloud" ? "Progresso sincronizado com sua conta" : syncState === "connecting" ? "Conectando ao seu progresso…" : "Progresso salvo só neste aparelho";
@@ -91,16 +94,13 @@
   }
   function syncNote() {
     const el = document.getElementById("syncSt"); if (el) el.textContent = noteText();
-    document.querySelectorAll("[data-login]").forEach(b => (b.hidden = ON || !!user || fbFail));
   }
   function acct() {
     const box = document.getElementById("acct"); if (!box) return;
     if (ON) { box.hidden = true; return; }
     const dot = !user ? "off" : syncState === "cloud" ? "ok" : syncState === "connecting" ? "wait" : "off";
-    box.innerHTML = user
-      ? `<div class="acct-st"><span class="dot ${dot}" aria-hidden="true"></span><span>${esc(noteText())}</span></div><div class="acct-who" title="${esc(user.email || "")}">${esc(user.name || user.email || "Sua conta")}</div><button class="acct-btn" id="acctOut">Sair da conta</button>`
-      : fbFail ? `<div class="acct-st"><span class="dot off" aria-hidden="true"></span><span>O login não carregou agora. Seu progresso segue salvo neste aparelho.</span></div>`
-      : `<div class="acct-st"><span class="dot off" aria-hidden="true"></span><span>Salvo só neste aparelho</span></div><button class="acct-btn primary" data-login>Entrar para salvar na nuvem</button>`;
+    if (!user) { box.innerHTML = ""; return; }
+    box.innerHTML = `<div class="acct-st"><span class="dot ${dot}" aria-hidden="true"></span><span>${esc(noteText())}</span></div><div class="acct-who" title="${esc(user.email || "")}">${esc(user.name || user.email || "Sua conta")}</div><button class="acct-btn" id="acctOut">Sair da conta</button>`;
     const out = document.getElementById("acctOut");
     if (out) out.onclick = async () => {
       if (!(await ask("Sair da conta neste aparelho? Seu progresso continua salvo na nuvem e volta quando você entrar de novo.", "Sair", "Cancelar"))) return;
@@ -109,28 +109,49 @@
       store.clearAll(); render();
     };
   }
-  function loginDialog() {
-    if (!window.FB) return;
-    const w = document.createElement("div"); w.className = "dlg";
-    w.innerHTML = `<form class="dlg-box login" role="dialog" aria-modal="true" aria-labelledby="lgT" novalidate>
-      <h2 id="lgT">Entrar na sua conta</h2>
-      <p class="muted">Com a conta, seu plano, suas questões e seus simulados ficam salvos na nuvem. Entre com o mesmo login no computador ou no celular e continue de onde parou.</p>
+  let gate = null;
+  const CHK = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+  function showGate(state) {
+    document.documentElement.classList.add("gate-on");
+    if (gate && gate.dataset.state === state) return;
+    if (!gate) { gate = document.createElement("div"); gate.id = "gate"; gate.className = "gate"; document.body.appendChild(gate); }
+    gate.dataset.state = state;
+    gate.innerHTML = `<section class="gate-brand">
+        <div class="gate-k">Curso preparatório · Petrobras</div>
+        <h2>Técnico(a) de Operação Júnior</h2>
+        <p>Preparação no estilo Cesgranrio, 2 horas por dia, do zero até a prova.</p>
+        <ul class="gate-list">
+          <li>${CHK}<span>Plano de 6 meses na ordem certa dos assuntos</span></li>
+          <li>${CHK}<span>${D.questions.length} questões com correção e explicação na hora</span></li>
+          <li>${CHK}<span>Simulados cronometrados com gabarito comentado</span></li>
+          <li>${CHK}<span>Prova de 2017 resolvida e comentada</span></li>
+        </ul>
+      </section>
+      <main class="gate-main"><div class="gate-card"></div></main>`;
+    const card = gate.querySelector(".gate-card");
+    if (state === "loading") card.innerHTML = `<div class="gate-load" role="status"><span class="spin" aria-hidden="true"></span>Carregando…</div>`;
+    else if (state === "fail") {
+      card.innerHTML = `<h1>Não foi possível conectar</h1><p class="muted">O login precisa de internet. Confira sua conexão e tente de novo.</p><button class="btn primary wide" type="button">Tentar de novo</button>`;
+      card.querySelector("button").onclick = () => location.reload();
+    } else { card.appendChild(loginForm()); card.querySelector(".gbtn").focus({ preventScroll: true }); }
+  }
+  function hideGate() { document.documentElement.classList.remove("gate-on"); if (gate) { gate.remove(); gate = null; } }
+  function loginForm() {
+    const f = document.createElement("form"); f.className = "login"; f.noValidate = true;
+    f.setAttribute("aria-labelledby", "lgT");
+    f.innerHTML = `<h1 id="lgT">Entre para estudar</h1>
+      <p class="muted">Use sua conta Google ou seu e-mail. Seu progresso fica salvo e acompanha você no computador e no celular.</p>
       <button type="button" class="btn gbtn" data-a="google"><svg viewBox="0 0 48 48" width="18" height="18" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Continuar com o Google</button>
       <div class="or"><span>ou com e-mail e senha</span></div>
       <label class="fld">E-mail<input type="email" name="e" autocomplete="email" inputmode="email" required></label>
       <label class="fld">Senha<input type="password" name="p" autocomplete="current-password" minlength="6" required></label>
       <p class="lgerr" role="alert" aria-live="polite"></p>
       <div class="links"><button type="submit" class="btn primary" data-a="login">Entrar</button><button type="button" class="btn" data-a="signup">Criar conta</button></div>
-      <div class="links lgsmall"><button type="button" class="linkbtn" data-a="reset">Esqueci a senha</button><button type="button" class="linkbtn" data-a="close">Agora não</button></div>
-    </form>`;
-    const f = w.querySelector("form"), err = w.querySelector(".lgerr"), E = f.elements.e, Pw = f.elements.p;
-    const prev = document.activeElement;
-    const close = () => { w.remove(); document.removeEventListener("keydown", onKey); if (prev && prev.focus) prev.focus({ preventScroll: true }); };
-    const onKey = e => { if (e.key === "Escape") close(); };
+      <div class="links lgsmall"><button type="button" class="linkbtn" data-a="reset">Esqueci a senha</button></div>`;
+    const err = f.querySelector(".lgerr"), E = f.elements.e, Pw = f.elements.p;
     const say = (m, ok) => { err.textContent = m || ""; err.classList.toggle("ok", !!ok); };
     const busy = b => f.querySelectorAll("button").forEach(x => (x.disabled = b));
     async function run(a) {
-      if (a === "close") return close();
       const em = E.value.trim(), pw = Pw.value;
       if (a !== "google") {
         if (!em) { say("Digite seu e-mail."); E.focus(); return; }
@@ -141,16 +162,13 @@
         if (a === "google") await window.FB.google();
         else if (a === "login") await window.FB.login(em, pw);
         else if (a === "signup") await window.FB.signup(em, pw);
-        else if (a === "reset") { await window.FB.reset(em); busy(false); say("Enviamos um link para " + em + " para você criar uma senha nova. Confira também o spam.", true); return; }
-        close();
+        else if (a === "reset") { await window.FB.reset(em); busy(false); say("Enviamos um link para " + em + " para você criar uma senha nova. Confira também o spam.", true); }
       } catch (e) { busy(false); const m = window.FB.msg(e); if (m) say(m); }
     }
     f.onsubmit = e => { e.preventDefault(); run("login"); };
-    w.addEventListener("click", e => { const b = e.target.closest("[data-a]"); if (b && b.type !== "submit") run(b.dataset.a); else if (e.target === w) close(); });
-    document.addEventListener("keydown", onKey);
-    document.body.appendChild(w); f.querySelector(".gbtn").focus();
+    f.addEventListener("click", e => { const b = e.target.closest("[data-a]"); if (b && b.type !== "submit") run(b.dataset.a); });
+    return f;
   }
-  document.addEventListener("click", e => { if (e.target.closest("[data-login]")) { e.preventDefault(); closeMenu(); loginDialog(); } });
 
   // diálogo próprio (o visualizador online bloqueia alert/confirm)
   function ask(msg, okLabel, cancelLabel) {
@@ -228,7 +246,7 @@
       <a class="tile" href="#/simulados"><h3>Simulados</h3><p>Completos (60), básicos (20) e específicos (40), com cronômetro e gabarito comentado.</p></a>
       <a class="tile" href="#/provas"><h3>Provas anteriores</h3><p>Prova real de 2017 em PDF, resolução comentada e onde achar as outras.</p></a>
     </div>
-    <div class="note"><b id="syncSt">${esc(noteText())}</b><br>${ON ? "Plano, questões e simulados ficam salvos na sua conta Claude: abra este mesmo link no computador ou no celular e continue de onde parou." : user ? "Plano, questões e simulados ficam salvos na sua conta: entre com o mesmo login no computador ou no celular e continue de onde parou." : `Entre na sua conta para salvar plano, questões e simulados na nuvem e continuar em qualquer aparelho. <button class="btn sm primary" data-login ${fbFail ? "hidden" : ""}>Entrar ou criar conta</button>`}</div>`;
+    <div class="note"><b id="syncSt">${esc(noteText())}</b><br>${ON ? "Plano, questões e simulados ficam salvos na sua conta Claude: abra este mesmo link no computador ou no celular e continue de onde parou." : user ? "Plano, questões e simulados ficam salvos na sua conta: entre com o mesmo login no computador ou no celular e continue de onde parou." : ""}</div>`;
   };
 
   V.metodo = () => `
