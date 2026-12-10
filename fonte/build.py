@@ -219,7 +219,13 @@ shutil.copy(ROOT / "web" / "app.js", OUT / "assets" / "app.js")
 shutil.copy(ROOT / "web" / "style.css", OUT / "assets" / "style.css")
 shutil.copy(ROOT / "web" / "print.css", OUT / "assets" / "print.css")
 shutil.copy(ROOT / "web" / "fb.js", OUT / "assets" / "fb.js")
-shutil.copy(ROOT / "web" / "index.html", OUT / "index.html")
+import hashlib
+def _bust(html, base):
+    for f in ("assets/style.css", "assets/data.js", "assets/app.js"):
+        h = hashlib.md5((base / f).read_bytes()).hexdigest()[:8]
+        html = html.replace('"' + f + '"', '"' + f + "?v=" + h + '"')
+    return html
+(OUT / "index.html").write_text(_bust((ROOT / "web" / "index.html").read_text(encoding="utf-8"), OUT), encoding="utf-8")
 shutil.copy(PROVA2017_SRC, OUT / "provas" / "Petrobras_2017_Tecnico_Operacao_Junior_Cesgranrio.pdf")
 
 def page(title, body, extra_head=""):
@@ -328,7 +334,7 @@ if "--online" in sys.argv:
     idx = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
     idx = idx.replace("</title>", '</title>\n<meta name="claude:search" content="Curso preparatório para Técnico(a) de Operação Júnior da Petrobras no estilo da banca Cesgranrio. Tem plano de estudos de 6 meses com 2 horas por dia, apostilas, banco de questões com correção na hora, simulados cronometrados e a prova de 2017 resolvida. Funciona como uma plataforma de cursinho online, no computador e no celular.">', 1)
     idx = idx.replace('<script src="assets/data.js">', '<script>window.ONLINE=true</script>\n<script src="assets/data.js">', 1)
-    (ONL / "index.html").write_text(idx, encoding="utf-8")
+    (ONL / "index.html").write_text(_bust(idx, ONL), encoding="utf-8")
     pv = ONL / "provas"; (pv / "p2017").mkdir(parents=True)
     doc = pymupdf.open(PROVA2017_SRC)
     imgs = []
