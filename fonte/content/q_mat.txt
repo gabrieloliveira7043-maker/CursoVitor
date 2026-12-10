@@ -1,0 +1,420 @@
+#M-01|BAS|Matemática|Teoria dos conjuntos
+Em um grupo de 40 técnicos, 25 têm curso de Química, 20 têm curso de Mecânica e 8 têm os dois cursos.
+Quantos técnicos desse grupo não têm nenhum dos dois cursos?
+A) 0
+B) 3
+C) 5
+D) 8
+E) 13
+= B
+> n(Q ∪ M) = 25 + 20 − 8 = 37. Nenhum = 40 − 37 = 3. Dica: desenhe o diagrama de Venn começando pela interseção.
+
+#M-02|BAS|Matemática|Porcentagem
+O preço de um equipamento sofreu um aumento de 20% e, em seguida, um desconto de 20% sobre o novo valor.
+Em relação ao preço original, o preço final é
+A) igual
+B) 4% menor
+C) 4% maior
+D) 2% menor
+E) 40% menor
+= B
+> 1,20 × 0,80 = 0,96 → 4% menor. Aumentos/descontos sucessivos se MULTIPLICAM, nunca se somam. Caiu parecido em 2017 (Q20).
+
+#M-03|BAS|Matemática|Equações do 2º grau
+Sendo r e s as raízes da equação x² − 5x + 6 = 0, o valor de r² + s² é
+A) 11
+B) 12
+C) 13
+D) 25
+E) 36
+= C
+> Soma = 5, produto = 6. r² + s² = (r + s)² − 2rs = 25 − 12 = 13.
+
+#M-04|BAS|Matemática|Equações exponenciais
+A solução da equação 2^(x+1) = 32 é
+A) 3
+B) 4
+C) 5
+D) 6
+E) 16
+= B
+> 32 = 2^5 → x + 1 = 5 → x = 4.
+
+#M-05|BAS|Matemática|Logaritmos
+O valor da expressão log₂ 8 + log₃ 81 − log₁₀ 100 é
+A) 3
+B) 4
+C) 5
+D) 7
+E) 9
+= C
+> log₂8 = 3; log₃81 = 4; log 100 = 2 → 3 + 4 − 2 = 5.
+
+#M-06|BAS|Matemática|Progressão aritmética
+Em uma progressão aritmética, o primeiro termo é 3 e a razão é 4.
+A soma dos 20 primeiros termos é
+A) 79
+B) 410
+C) 760
+D) 820
+E) 1.640
+= D
+> a20 = 3 + 19×4 = 79. S20 = (a1 + a20)·n/2 = (3 + 79)×20/2 = 82×10 = 820.
+
+#M-07|BAS|Matemática|Análise combinatória
+De um grupo de 8 técnicos, deseja-se formar uma comissão de 3 pessoas para uma auditoria de segurança.
+Quantas comissões diferentes podem ser formadas?
+A) 24
+B) 56
+C) 112
+D) 336
+E) 512
+= B
+> Comissão: ordem não importa → combinação. C(8,3) = 8×7×6/(3×2×1) = 56. (336 seria arranjo, se houvesse cargos distintos.)
+
+#M-08|BAS|Matemática|Matrizes e determinantes
+Seja A a matriz quadrada de ordem 2 cujas linhas são (2, 3) e (1, 4).
+O determinante da matriz 2A é
+A) 5
+B) 10
+C) 16
+D) 20
+E) 40
+= D
+> det A = 2×4 − 3×1 = 5. Para matriz de ordem n, det(kA) = kⁿ·det A → det(2A) = 2²×5 = 20. Pegadinha: responder 10.
+
+#M-09|BAS|Matemática|Geometria plana
+Um triângulo retângulo tem catetos medindo 6 cm e 8 cm.
+A altura relativa à hipotenusa mede, em cm,
+A) 4,0
+B) 4,8
+C) 5,0
+D) 7,0
+E) 10
+= B
+> Hipotenusa = 10 (6-8-10). Relação métrica: a·h = b·c → 10h = 48 → h = 4,8 cm.
+
+#M-10|BAS|Matemática|Matemática financeira
+Um capital de R$ 1.000,00 é aplicado a juros compostos de 10% ao mês.
+O montante, após 2 meses, é de
+A) R$ 1.100,00
+B) R$ 1.200,00
+C) R$ 1.210,00
+D) R$ 1.221,00
+E) R$ 1.331,00
+= C
+> M = C(1 + i)^t = 1000 × 1,1² = 1000 × 1,21 = 1.210. (Juros simples dariam 1.200.)
+
+#M-11|BAS|Matemática|Conjuntos numéricos
+Dentre os números abaixo, o único irracional é
+A) 0,333...
+B) √9
+C) −5
+D) 3/7
+E) √2
+= E
+> √2 = 1,4142... não é periódica nem pode ser escrita como fração → irracional. Dízima periódica é racional (0,333... = 1/3); √9 = 3.
+
+#M-12|BAS|Matemática|Regra de três composta
+Seis máquinas, trabalhando 8 dias, produzem 480 peças.
+Mantido o mesmo ritmo, quantas peças 4 máquinas produzirão em 12 dias?
+A) 320
+B) 400
+C) 480
+D) 540
+E) 720
+= C
+> Produção por máquina-dia = 480/(6×8) = 10. Então 4 × 12 × 10 = 480 peças.
+
+#M-13|BAS|Matemática|Sistemas lineares
+Se x + y = 10 e x − y = 4, o valor do produto x·y é
+A) 14
+B) 21
+C) 24
+D) 25
+E) 40
+= B
+> Somando: 2x = 14 → x = 7; y = 3. x·y = 21.
+
+#M-14|BAS|Matemática|Funções exponenciais
+Uma substância radioativa tem meia-vida de 5 anos, isto é, sua massa se reduz à metade a cada 5 anos.
+Partindo de 800 g, a massa restante após 20 anos será, em gramas,
+A) 25
+B) 50
+C) 100
+D) 200
+E) 400
+= B
+> 20 anos = 4 meias-vidas. m = 800/2⁴ = 800/16 = 50 g. Função: m(t) = m0·(1/2)^(t/5).
+
+#M-15|BAS|Matemática|Equações logarítmicas
+A solução real da equação log x + log (x − 3) = 1 (logaritmos decimais) é
+A) −2
+B) 2
+C) 5
+D) −2 e 5
+E) 10
+= C
+> log[x(x − 3)] = 1 → x² − 3x = 10 → x = 5 ou x = −2. Condição de existência: x > 3. Só x = 5 serve. Sempre teste a condição de existência!
+
+#M-16|BAS|Matemática|Progressão geométrica
+Na progressão geométrica (2, 6, 18, ...), o sexto termo é
+A) 162
+B) 243
+C) 486
+D) 729
+E) 1.458
+= C
+> q = 3; a6 = a1·q⁵ = 2 × 243 = 486.
+
+#M-17|BAS|Matemática|Probabilidade
+Dois dados honestos são lançados simultaneamente.
+A probabilidade de a soma dos resultados ser igual a 7 é
+A) 1/36
+B) 1/12
+C) 1/9
+D) 1/6
+E) 7/36
+= D
+> Casos favoráveis: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = 6. Total = 36. P = 6/36 = 1/6.
+
+#M-18|BAS|Matemática|Permutação
+O número de anagramas da palavra PETRO é
+A) 24
+B) 60
+C) 100
+D) 120
+E) 720
+= D
+> 5 letras distintas: P5 = 5! = 120. (Com letras repetidas, divide-se pelo fatorial das repetições.)
+
+#M-19|BAS|Matemática|Geometria espacial
+Um tanque cilíndrico tem raio interno de 2 m e altura de 5 m.
+Considerando π = 3, a capacidade do tanque, em litros, é
+A) 6.000
+B) 20.000
+C) 30.000
+D) 60.000
+E) 600.000
+= D
+> V = πr²h = 3 × 4 × 5 = 60 m³. 1 m³ = 1.000 L → 60.000 L.
+
+#M-20|BAS|Matemática|Geometria analítica
+A distância entre os pontos A(1, 2) e B(4, 6) do plano cartesiano é
+A) 3
+B) 4
+C) 5
+D) 7
+E) 25
+= C
+> d = √[(4−1)² + (6−2)²] = √(9 + 16) = √25 = 5 (triângulo 3-4-5).
+
+#M-21|BAS|Matemática|Porcentagem
+Quanto vale 30% de 40% de 500?
+A) 35
+B) 60
+C) 70
+D) 120
+E) 150
+= B
+> 0,3 × 0,4 × 500 = 0,12 × 500 = 60.
+
+#M-22|BAS|Matemática|Funções do 1º grau
+O custo de produção de x peças é dado por C(x) = 200 + 5x, em reais.
+Para um custo total de R$ 700,00, o número de peças produzidas é
+A) 40
+B) 80
+C) 100
+D) 140
+E) 180
+= C
+> 200 + 5x = 700 → 5x = 500 → x = 100.
+
+#M-23|BAS|Matemática|Funções do 2º grau
+O valor máximo da função f(x) = −x² + 6x − 5 é
+A) 3
+B) 4
+C) 5
+D) 6
+E) 9
+= B
+> xv = −b/2a = −6/(−2) = 3. f(3) = −9 + 18 − 5 = 4. (Ou yv = −Δ/4a = −16/(−4) = 4.)
+
+#M-24|BAS|Matemática|Equações exponenciais
+A solução da equação 9^x = 27 é
+A) 1/2
+B) 2/3
+C) 1
+D) 3/2
+E) 3
+= D
+> 3^(2x) = 3³ → 2x = 3 → x = 3/2.
+
+#M-25|BAS|Matemática|Arranjo
+Uma senha deve ser formada por 3 algarismos distintos, escolhidos entre 0 e 9.
+Quantas senhas diferentes podem ser formadas?
+A) 120
+B) 504
+C) 720
+D) 900
+E) 1.000
+= C
+> A ordem importa e não há repetição: 10 × 9 × 8 = 720. (Com repetição: 1.000.)
+
+#M-26|BAS|Matemática|Eventos independentes
+Duas bombas operam de forma independente. A probabilidade de a bomba 1 funcionar sem falhas durante um turno é 0,9, e a da bomba 2 é 0,8.
+A probabilidade de as duas funcionarem sem falhas durante o turno é
+A) 0,08
+B) 0,17
+C) 0,72
+D) 0,85
+E) 0,98
+= C
+> Eventos independentes: P(A e B) = P(A)·P(B) = 0,9 × 0,8 = 0,72.
+
+#M-27|BAS|Matemática|Matrizes
+Se A é uma matriz 2 × 3 e B é uma matriz 3 × 4, o produto A·B
+A) não existe.
+B) é uma matriz 3 × 3.
+C) é uma matriz 2 × 4.
+D) é uma matriz 4 × 2.
+E) é uma matriz 2 × 3.
+= C
+> O produto existe se colunas de A = linhas de B (3 = 3). Resultado: linhas de A × colunas de B = 2 × 4.
+
+#M-28|BAS|Matemática|Trigonometria
+Sabendo que x é um ângulo agudo e que sen x = 3/5, o valor de tg x é
+A) 3/4
+B) 4/3
+C) 4/5
+D) 5/3
+E) 5/4
+= A
+> sen²x + cos²x = 1 → cos x = 4/5 (agudo → positivo). tg x = sen/cos = (3/5)/(4/5) = 3/4.
+
+#M-29|BAS|Matemática|Geometria plana
+Uma coroa circular é limitada por duas circunferências concêntricas de raios 5 cm e 3 cm.
+A área da coroa, em cm², é
+A) 4π
+B) 8π
+C) 16π
+D) 25π
+E) 34π
+= C
+> A = π(R² − r²) = π(25 − 9) = 16π cm².
+
+#M-30|BAS|Matemática|Estatística
+Considere o conjunto de dados: 2, 4, 4, 5, 10.
+A média, a mediana e a moda desse conjunto são, respectivamente,
+A) 4, 4 e 5
+B) 5, 4 e 4
+C) 5, 5 e 4
+D) 4, 5 e 4
+E) 5, 4 e 10
+= B
+> Média = 25/5 = 5. Mediana (valor central do rol ordenado) = 4. Moda (mais frequente) = 4.
+
+#M-31|BAS|Matemática|Teoria dos conjuntos
+Sejam A = {1, 2, 3, 4} e B = {3, 4, 5}.
+O número de subconjuntos do conjunto A ∪ B é
+A) 5
+B) 10
+C) 16
+D) 25
+E) 32
+= E
+> A ∪ B = {1, 2, 3, 4, 5} → 5 elementos → 2⁵ = 32 subconjuntos. (Caiu em 2017, Q11: razão entre números de subconjuntos.)
+
+#M-32|BAS|Matemática|Matemática financeira
+Um capital de R$ 2.000,00 foi aplicado a juros simples de 3% ao mês durante 6 meses.
+O montante obtido ao final do período foi de
+A) R$ 2.060,00
+B) R$ 2.180,00
+C) R$ 2.360,00
+D) R$ 2.388,10
+E) R$ 3.600,00
+= C
+> J = C·i·t = 2000 × 0,03 × 6 = 360. M = 2.360. (2.388,10 seria juros compostos.)
+
+#M-33|BAS|Matemática|Equações do 1º grau
+O tanque A tem o triplo do volume do tanque B. Juntos, os dois tanques comportam 8.000 litros.
+O volume do tanque B, em litros, é
+A) 2.000
+B) 2.667
+C) 4.000
+D) 6.000
+E) 8.000
+= A
+> 3B + B = 8.000 → 4B = 8.000 → B = 2.000 L.
+
+#M-34|BAS|Matemática|Logaritmos
+Considerando log 2 = 0,30 e log 3 = 0,48, o valor de log 12 é
+A) 0,78
+B) 0,84
+C) 1,08
+D) 1,26
+E) 1,44
+= C
+> 12 = 2² × 3 → log 12 = 2 log 2 + log 3 = 0,60 + 0,48 = 1,08.
+
+#M-35|BAS|Matemática|Progressão aritmética
+Inserindo-se 4 meios aritméticos entre 3 e 23, obtém-se uma progressão aritmética de razão
+A) 2
+B) 3
+C) 4
+D) 5
+E) 6
+= C
+> PA com 6 termos: a1 = 3, a6 = 23. 23 = 3 + 5r → r = 4.
+
+#M-36|BAS|Matemática|Análise combinatória
+Uma equipe deve ter 2 homens, escolhidos entre 5, e 2 mulheres, escolhidas entre 4.
+Quantas equipes diferentes podem ser formadas?
+A) 16
+B) 36
+C) 60
+D) 120
+E) 126
+= C
+> C(5,2) × C(4,2) = 10 × 6 = 60 (princípio multiplicativo).
+
+#M-37|BAS|Matemática|Determinantes
+O determinante da matriz de ordem 3 cujas linhas são (1, 2, 3), (0, 1, 4) e (0, 0, 2) é
+A) 0
+B) 1
+C) 2
+D) 6
+E) 8
+= C
+> Matriz triangular: determinante = produto da diagonal principal = 1 × 1 × 2 = 2.
+
+#M-38|BAS|Matemática|Geometria analítica
+A equação da reta que passa pelos pontos (0, 1) e (2, 5) é
+A) y = x + 1
+B) y = 2x + 1
+C) y = 3x + 1
+D) y = 2x − 1
+E) y = 4x + 1
+= B
+> m = (5 − 1)/(2 − 0) = 2. Passa em (0,1) → coeficiente linear 1 → y = 2x + 1.
+
+#M-39|BAS|Matemática|Geometria espacial
+Um cubo tem aresta de 3 cm.
+A medida da diagonal do cubo, em cm, é
+A) 3
+B) 3√2
+C) 3√3
+D) 6
+E) 9
+= C
+> Diagonal do cubo = a√3 = 3√3 cm. (Diagonal da face = a√2.)
+
+#M-40|BAS|Matemática|Geometria analítica
+A circunferência de equação x² + y² − 4x + 6y − 12 = 0 tem centro e raio, respectivamente, iguais a
+A) (2, −3) e 5
+B) (−2, 3) e 5
+C) (2, −3) e 25
+D) (4, −6) e 12
+E) (−2, 3) e √12
+= A
+> Completando quadrados: (x − 2)² + (y + 3)² = 12 + 4 + 9 = 25 → centro (2, −3), raio 5. Atalho: centro = (−D/2, −E/2).

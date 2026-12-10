@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metrologia, Instrumentação e Controle de Processos</title><link rel="stylesheet" href="../assets/print.css"></head><body><nav class="topnav noprint"><a href="../index.html#/apostilas">← Voltar ao curso</a> · <a href="../pdf/ap07_instrumentacao_controle.pdf">Baixar PDF</a></nav><section class="cover"><div class="kicker">Blocos I e III</div><h1>Metrologia, Instrumentação e Controle de Processos</h1>
+<p class="sub">Paquímetro e micrômetro · Medição de pressão, temperatura, nível e vazão · Transmissores · Malhas de controle · PID · Válvulas de controle</p><p class="cover-foot">Curso Técnico(a) de Operação Júnior · Petrobras · foco Cesgranrio</p></section><main class="doc"><h2>1. Noções de metrologia</h2>
+<ul>
+<li><strong>Exatidão</strong> (acurácia): proximidade do valor verdadeiro. <strong>Precisão</strong> (repetibilidade): proximidade entre medições repetidas.</li>
+<li><strong>Resolução</strong>: menor variação que o instrumento indica.</li>
+<li><strong>Erro sistemático</strong> (sempre no mesmo sentido; corrigível por calibração) × <strong>erro aleatório</strong> (dispersão).</li>
+<li><strong>Calibração</strong>: comparar com um padrão rastreável e registrar os desvios.</li>
+<li><strong>Algarismos significativos</strong>: o resultado tem a precisão do dado menos preciso.</li>
+</ul>
+<h3>Paquímetro (caiu em 2017, Q40)</h3>
+<p><strong>Leitura = valor da escala fixa antes do zero do nônio + (nº do traço coincidente × resolução)</strong>.
+Resolução = (menor divisão da escala fixa) / (nº de divisões do nônio): 1 mm/20 = <strong>0,05 mm</strong>; 1 mm/50 = 0,02 mm; 1 mm/10 = 0,1 mm.
+Ex.: zero entre 12 e 13 mm, 7º traço coincide, resolução 0,05 → 12 + 0,35 = <strong>12,35 mm</strong>.
+Mede dimensões <strong>externas, internas, de profundidade e de ressalto</strong>.</p>
+<h3>Micrômetro</h3>
+<p><strong>Leitura = bainha (mm e meio mm visíveis) + traço do tambor × 0,01 mm</strong>.
+Ex.: 7,5 mm + 28 × 0,01 = <strong>7,78 mm</strong>.</p>
+<h2>2. Medição de variáveis de processo</h2>
+<h3>Pressão</h3>
+<ul>
+<li><strong>Absoluta = manométrica + atmosférica</strong>. Vácuo = abaixo da atmosférica.</li>
+<li>Instrumentos: <strong>tubo de Bourdon</strong> (mais comum, manômetro de mostrador), diafragma, fole, coluna líquida (tubo em U), sensores piezoelétricos/capacitivos/strain gauge.</li>
+</ul>
+<h3>Temperatura</h3>
+<table>
+<thead>
+<tr>
+<th>Sensor</th>
+<th>Princípio</th>
+<th>Observação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Termopar</strong></td>
+<td><strong>efeito Seebeck</strong>: dois metais diferentes unidos; diferença de temperatura entre as junções gera fem (mV)</td>
+<td>faixa ampla, robusto; tipos J, K, T, E, S… (caiu em 2017, Q34)</td>
+</tr>
+<tr>
+<td><strong>Termorresistência (RTD, PT-100)</strong></td>
+<td>resistência de metal puro (platina) aumenta com T</td>
+<td>100 Ω a 0 °C; alta exatidão</td>
+</tr>
+<tr>
+<td>Termistor</td>
+<td>resistência de semicondutor (NTC/PTC)</td>
+<td>sensível, faixa estreita</td>
+</tr>
+<tr>
+<td>Bimetálico</td>
+<td>dilatação diferente de duas lâminas unidas</td>
+<td>termostatos, indicadores locais</td>
+</tr>
+<tr>
+<td>Termômetro de líquido/gás</td>
+<td>dilatação</td>
+<td>vidro, bulbo e capilar</td>
+</tr>
+<tr>
+<td>Pirômetro de radiação</td>
+<td>radiação infravermelha emitida</td>
+<td>sem contato, altas temperaturas</td>
+</tr>
+</tbody>
+</table>
+<h3>Nível</h3>
+<ul>
+<li>Visores (vidro), boia, <strong>pressão diferencial/hidrostática: h = ΔP/(ρ·g)</strong>, borbulhamento, radar, ultrassom, capacitivo, deslocador (empuxo).</li>
+</ul>
+<h3>Vazão</h3>
+<ul>
+<li><strong>Placa de orifício, Venturi, bocal, tubo de Pitot</strong>: elementos deprimogênios (geram ΔP). <strong>Q ∝ √ΔP</strong> (por isso há extração de raiz quadrada).</li>
+<li>Rotâmetro (área variável), turbina, eletromagnético (só fluidos condutores), ultrassônico, <strong>Coriolis</strong> (mede <strong>vazão mássica</strong> e densidade), vórtex, deslocamento positivo.</li>
+</ul>
+<h2>3. Transmissão de sinais</h2>
+<p>O transmissor converte a medição em sinal padronizado:
+| Tipo | Faixa padrão |
+|---|---|
+| Pneumático | <strong>3 a 15 psi</strong> ou <strong>0,2 a 1,0 kgf/cm² (≈ bar)</strong> |
+| Eletrônico analógico | <strong>4 a 20 mA</strong> (zero vivo: 4 mA; 0 mA indica falha/rompimento) |
+| Digital | HART (sobre o 4-20 mA), Fieldbus, Profibus |</p>
+<p><strong>Fórmula do sinal</strong>: S = S_mín + (fração da faixa) × (S_máx − S_mín)
+Fração da faixa = (valor − início da faixa)/(fim − início).</p>
+<blockquote class="call"><p><strong>Já caiu (2017, Q55):</strong> transmissor pneumático 0,2–1,0 bar, faixa de 20 °C a 120 °C. Para <strong>80 °C</strong>: fração = (80 − 20)/100 = 0,6 → 0,2 + 0,6 × 0,8 = <strong>0,68 bar</strong>. Cuidado: a fração parte do INÍCIO da faixa (20 °C), não do zero.</p>
+</blockquote>
+<p>Terminologia: <strong>range</strong> (faixa: 20 a 120 °C), <strong>span</strong> (largura: 100 °C), <strong>zero</strong>, <strong>supressão/elevação de zero</strong>.</p>
+<h2>4. Controle de processos</h2>
+<h3>Elementos de uma malha</h3>
+<p><strong>Processo → elemento primário/sensor → transmissor → controlador (compara com o set point) → elemento final de controle (válvula) → processo.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Termo</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Variável controlada (PV)</strong></td>
+<td>a que se quer manter no valor desejado (ex.: temperatura do produto)</td>
+</tr>
+<tr>
+<td><strong>Set point (SP)</strong></td>
+<td>valor desejado</td>
+</tr>
+<tr>
+<td><strong>Erro</strong></td>
+<td>SP − PV</td>
+</tr>
+<tr>
+<td><strong>Variável manipulada (MV)</strong></td>
+<td>a que o controlador altera para corrigir (ex.: vazão de vapor)</td>
+</tr>
+<tr>
+<td><strong>Perturbação (distúrbio)</strong></td>
+<td>variável não controlada que afeta o processo</td>
+</tr>
+</tbody>
+</table>
+<blockquote class="call"><p><strong>Já caiu (2017, Q54):</strong> num diagrama de blocos, a <strong>variável manipulada</strong> é o sinal que sai do <strong>elemento final de controle</strong> e entra no <strong>processo</strong>; a <strong>variável controlada</strong> é a saída do <strong>processo</strong> (que vai para o sistema de medição).</p>
+</blockquote>
+<h3>Malha aberta × malha fechada</h3>
+<ul>
+<li><strong>Aberta</strong>: não mede a saída (ex.: máquina de lavar com timer).</li>
+<li><strong>Fechada (feedback)</strong>: mede a PV, calcula o erro e corrige.</li>
+<li><strong>Feedforward (antecipatório)</strong>: mede a perturbação e corrige <strong>antes</strong> que a PV seja afetada.</li>
+<li><strong>Cascata</strong>: a saída de um controlador mestre é o set point de um escravo.</li>
+<li><strong>Razão</strong>: mantém proporção entre duas vazões.</li>
+</ul>
+<h3>Ações de controle</h3>
+<table>
+<thead>
+<tr>
+<th>Ação</th>
+<th>Efeito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Liga-desliga (on-off)</td>
+<td>oscila em torno do SP; simples</td>
+</tr>
+<tr>
+<td><strong>Proporcional (P)</strong></td>
+<td>saída ∝ erro; <strong>deixa offset</strong> (erro residual). BP(%) = 100/Kc</td>
+</tr>
+<tr>
+<td><strong>Integral (I)</strong></td>
+<td><strong>elimina o offset</strong>; pode causar oscilação</td>
+</tr>
+<tr>
+<td><strong>Derivativa (D)</strong></td>
+<td>atua na <strong>velocidade</strong> de variação do erro; antecipa; sensível a ruído</td>
+</tr>
+<tr>
+<td><strong>PID</strong></td>
+<td>combinação; a mais usada</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Ação direta</strong>: PV sobe → saída sobe. <strong>Ação reversa</strong>: PV sobe → saída desce.</li>
+</ul>
+<h3>Válvulas de controle (elemento final)</h3>
+<ul>
+<li>Componentes: <strong>corpo + atuador</strong> (pneumático de mola e diafragma, elétrico, hidráulico) + acessórios (<strong>posicionador</strong>, solenoide, chave de fim de curso, filtro regulador).</li>
+<li><strong>Falha segura</strong>: <strong>ar-para-abrir = falha-fecha (FC)</strong>, usada em combustível de fornos; <strong>ar-para-fechar = falha-abre (FA)</strong>, usada em água de resfriamento e alívio.</li>
+<li><strong>Características de vazão</strong>: linear, igual porcentagem, abertura rápida.</li>
+</ul>
+<h3>Simbologia ISA (noções)</h3>
+<p>Primeira letra = variável: <strong>T</strong> temperatura, <strong>P</strong> pressão, <strong>L</strong> nível, <strong>F</strong> vazão. Letras seguintes = função: <strong>I</strong> indicador, <strong>C</strong> controlador, <strong>T</strong> transmissor, <strong>V</strong> válvula, <strong>R</strong> registrador, <strong>A</strong> alarme. Ex.: <strong>FIC</strong> = controlador indicador de vazão; <strong>LT</strong> = transmissor de nível; <strong>TC</strong> = controlador de temperatura.</p>
+<blockquote class="call"><p><strong>Já caiu (2017, Q53):</strong> coluna de destilação com TC, LC e FC; em <strong>inundação</strong> (excesso de líquido nos pratos, arrastado e acumulado), o nível de fundo/acúmulo é afetado e o operador observa variação das vazões manipuladas pelos controladores de nível. Treine a leitura de fluxogramas: identifique qual controlador manipula qual corrente.</p>
+</blockquote>
+<h3>Sistemas instrumentados de segurança (SIS)</h3>
+<p>Camada independente do controle básico que leva o processo a estado seguro (intertravamentos, shutdown) quando limites são ultrapassados.</p>
+<h2>Resumo de bolso</h2>
+<ul>
+<li>Paquímetro: fixa + traço × resolução. Micrômetro: bainha + tambor × 0,01.</li>
+<li>Termopar = Seebeck (dois metais). PT-100 = resistência da platina.</li>
+<li>Sinal = mín + fração × span (fração a partir do início da faixa!).</li>
+<li>Placa de orifício: Q ∝ √ΔP. Coriolis: vazão mássica.</li>
+<li>I elimina offset; P deixa offset; D antecipa.</li>
+<li>Combustível de forno: falha-fecha (ar-para-abrir).</li>
+</ul></main></body></html>

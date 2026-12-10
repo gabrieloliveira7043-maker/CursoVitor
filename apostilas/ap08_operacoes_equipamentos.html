@@ -1,0 +1,208 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mecânica dos Fluidos, Equipamentos e Operações Unitárias</title><link rel="stylesheet" href="../assets/print.css"></head><body><nav class="topnav noprint"><a href="../index.html#/apostilas">← Voltar ao curso</a> · <a href="../pdf/ap08_operacoes_equipamentos.pdf">Baixar PDF</a></nav><section class="cover"><div class="kicker">Bloco III</div><h1>Mecânica dos Fluidos, Equipamentos e Operações Unitárias</h1>
+<p class="sub">Escoamento e Bernoulli · Perda de carga · Bombas · Permutadores · Tubulações e válvulas · Operações unitárias · Refino</p><p class="cover-foot">Curso Técnico(a) de Operação Júnior · Petrobras · foco Cesgranrio</p></section><main class="doc"><h2>1. Mecânica dos fluidos</h2>
+<h3>Propriedades</h3>
+<ul>
+<li><strong>Massa específica</strong> ρ (kg/m³); <strong>peso específico</strong> γ = ρ·g; <strong>densidade relativa</strong> = ρ/ρ_água.</li>
+<li><strong>Viscosidade (μ)</strong>: resistência ao escoamento. Em líquidos, <strong>diminui</strong> com a temperatura; em gases, <strong>aumenta</strong>.</li>
+<li><strong>Fluido newtoniano</strong>: tensão de cisalhamento ∝ gradiente de velocidade (água, óleo leve). Não newtoniano: tintas, lamas, polímeros.</li>
+<li><strong>Fluido ideal</strong>: sem viscosidade e incompressível (modelo teórico).</li>
+</ul>
+<h3>Regimes de escoamento</h3>
+<ul>
+<li><strong>Número de Reynolds: Re = ρ·v·D/μ</strong> (adimensional).</li>
+<li><strong>Laminar</strong> (Re &lt; ~2.000): camadas paralelas, sem mistura transversal.</li>
+<li><strong>Turbulento</strong> (Re &gt; ~4.000): movimento aleatório macroscópico, componentes de velocidade <strong>transversais</strong> ao escoamento (caiu em 2017, Q59).</li>
+<li><strong>Condição de não escorregamento</strong>: velocidade nula junto à parede — característica de todo <strong>escoamento viscoso</strong> (caiu em 2017, Q60).</li>
+<li>Permanente (não varia no tempo) × transiente. Compressível (gases a alta velocidade) × incompressível (líquidos).</li>
+</ul>
+<h3>Equação da continuidade (conservação da massa)</h3>
+<p><strong>Q = A·v = constante</strong> (incompressível). <strong>A1·v1 = A2·v2</strong>. Diâmetro pela metade → velocidade ×4.
+Vazão mássica: ṁ = ρ·A·v.</p>
+<h3>Equação de Bernoulli (conservação da energia, fluido ideal)</h3>
+<p><strong>p/ρg + v²/2g + z = constante</strong> (carga de pressão + carga cinética + carga de posição).
+- Onde a velocidade aumenta, a pressão diminui (<strong>Venturi</strong>, Pitot, asa de avião).
+- Com bomba e perdas: H1 + H_bomba = H2 + h_perdas.</p>
+<h3>Perda de carga</h3>
+<ul>
+<li><strong>Distribuída</strong> (atrito nos trechos retos): Darcy-Weisbach <strong>hf = f·(L/D)·(v²/2g)</strong> — aumenta com L, v e rugosidade; diminui com D.</li>
+<li><strong>Localizada</strong> (acessórios: curvas, válvulas, reduções, tês): hL = K·v²/2g, ou comprimento equivalente.</li>
+</ul>
+<h2>2. Bombas</h2>
+<h3>Centrífugas (dinâmicas)</h3>
+<ul>
+<li>O impelidor (rotor) transfere energia cinética ao líquido; a voluta/difusor a converte em pressão.</li>
+<li>Tipos de rotor quanto ao fluxo: <strong>radial</strong>, <strong>axial</strong>, <strong>misto (diagonal/helicoidal)</strong>.</li>
+<li>Curva característica: a <strong>altura manométrica diminui com o aumento da vazão</strong>. Ponto de operação = interseção com a curva do sistema.</li>
+<li>Controle de vazão: válvula na <strong>descarga</strong> (nunca estrangular a sucção), variação de rotação (inversor).</li>
+<li><strong>Escorva</strong>: encher a carcaça e a sucção com líquido antes de partir (centrífuga não bombeia ar).</li>
+<li><strong>Cavitação</strong>: pressão na sucção abaixo da pressão de vapor → bolhas que implodem (ruído, vibração, erosão). Evitar: <strong>NPSH disponível &gt; NPSH requerido</strong>.</li>
+<li><strong>Vedação do eixo</strong>: gaxetas ou <strong>selo mecânico</strong>.</li>
+<li><strong>Leis de afinidade</strong>: Q ∝ n; H ∝ n²; P ∝ n³ (n = rotação).</li>
+<li><strong>Associação</strong>: <strong>série → somam-se as alturas</strong> (mesma vazão); <strong>paralelo → somam-se as vazões</strong> (mesma altura).</li>
+</ul>
+<h3>Alternativas (deslocamento positivo)</h3>
+<ul>
+<li>Êmbolo/pistão/diafragma com <strong>válvulas de sucção e de descarga</strong> que separam fisicamente entrada e saída (caiu em 2017, Q58).</li>
+<li>Vazão praticamente <strong>independente da pressão</strong>; pulsante (usa-se amortecedor de pulsação).</li>
+<li><strong>Nunca operar com descarga bloqueada</strong>: exige <strong>válvula de alívio (PSV)</strong>.</li>
+<li>Indicadas para <strong>altas pressões e baixas vazões</strong>, dosagem, fluidos viscosos.</li>
+<li>Outras de deslocamento positivo: engrenagens, parafusos, lóbulos (rotativas).</li>
+</ul>
+<h2>3. Permutadores (trocadores) de calor casco e tubo</h2>
+<ul>
+<li><strong>Componentes</strong>: casco, feixe de tubos, <strong>espelhos</strong> (placas onde os tubos são fixados), <strong>chicanas</strong> (defletores: direcionam o fluido no casco, aumentam turbulência e sustentam os tubos), cabeçotes/carretéis, bocais.</li>
+<li><strong>Contracorrente</strong> é mais eficiente que o paralelo (concorrente): maior MLDT.</li>
+<li>Alocação de fluidos — vão <strong>pelos tubos</strong>: fluido mais sujo/incrustante (limpeza mais fácil), corrosivo, de maior pressão, água de resfriamento. Pelo casco: fluido mais viscoso, vapor condensando.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Tipo (TEMA)</th>
+<th>Características</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Espelho fixo</strong> (L, M, N)</td>
+<td>simples e barato; <strong>sem juntas internas de vedação</strong> (menos vazamentos); feixe <strong>não removível</strong> → casco só se limpa quimicamente; problema de dilatação diferencial (usa junta de expansão no casco) (caiu em 2017, Q56)</td>
+</tr>
+<tr>
+<td><strong>Tubos em U</strong></td>
+<td>feixe removível; absorve dilatação; tubos difíceis de limpar internamente na curva</td>
+</tr>
+<tr>
+<td><strong>Cabeçote flutuante</strong> (S, T)</td>
+<td>feixe removível, absorve dilatação, permite limpeza mecânica do casco; mais caro</td>
+</tr>
+</tbody>
+</table>
+<p>Outros: duplo tubo (bitubular), placas, resfriador a ar (air cooler), refervedores (kettle, termossifão), condensadores.</p>
+<h2>4. Tubulações, válvulas e acessórios</h2>
+<h3>Válvulas — função e tipo</h3>
+<table>
+<thead>
+<tr>
+<th>Função</th>
+<th>Tipos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Bloqueio</strong> (todo aberto/todo fechado)</td>
+<td><strong>gaveta</strong> (baixa perda de carga quando aberta; não usar para regular), <strong>esfera</strong>, macho, borboleta</td>
+</tr>
+<tr>
+<td><strong>Regulagem</strong> (estrangulamento)</td>
+<td><strong>globo</strong> (fluxo muda de direção; alta perda de carga, boa vedação), <strong>agulha</strong> (pequenas vazões, ajuste fino), borboleta, diafragma</td>
+</tr>
+<tr>
+<td><strong>Fluxo em um só sentido</strong></td>
+<td><strong>retenção</strong> (portinhola, pistão, esfera) — descarga de bombas; <strong>válvula de pé</strong> (retenção com crivo, na sucção de bombas não afogadas)</td>
+</tr>
+<tr>
+<td><strong>Segurança/alívio</strong></td>
+<td><strong>PSV</strong> (segurança: abertura rápida, gases/vapores), válvula de alívio (líquidos, abertura proporcional)</td>
+</tr>
+<tr>
+<td><strong>Controle</strong></td>
+<td>válvula com atuador comandada pelo controlador</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Borboleta</strong>: disco que gira em torno de um eixo, ¼ de volta; compacta e leve; usada em grandes diâmetros, com baixa perda de carga.</li>
+<li><strong>Esfera</strong>: esfera perfurada, ¼ de volta, ótima vedação.</li>
+</ul>
+<h3>Acessórios</h3>
+<ul>
+<li><strong>Purgadores</strong>: retiram condensado de linhas de vapor (sem deixar o vapor escapar).</li>
+<li><strong>Filtros (Y, cesto)</strong>: protegem bombas e instrumentos.</li>
+<li><strong>Juntas de expansão / liras</strong>: absorvem dilatação térmica.</li>
+<li>Flanges (com juntas de vedação), raquetes e flanges cegos (bloqueio positivo para manutenção), conexões (curvas, tês, reduções), suportes.</li>
+<li>Ligações: rosqueadas (pequenos diâmetros), soldadas (topo, encaixe), flangeadas (desmontáveis).</li>
+</ul>
+<h2>5. Operações unitárias</h2>
+<table>
+<thead>
+<tr>
+<th>Operação</th>
+<th>Princípio</th>
+<th>Exemplo na indústria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Destilação</strong></td>
+<td>diferença de <strong>volatilidade</strong></td>
+<td>fracionamento do petróleo, colunas com pratos ou recheio, refluxo no topo e refervedor no fundo</td>
+</tr>
+<tr>
+<td><strong>Absorção</strong></td>
+<td>gás se dissolve num <strong>líquido</strong></td>
+<td>remoção de H2S/CO2 com aminas</td>
+</tr>
+<tr>
+<td><strong>Adsorção</strong></td>
+<td>molécula retida na <strong>superfície de um sólido</strong></td>
+<td>carvão ativado, peneira molecular, secagem de gás</td>
+</tr>
+<tr>
+<td><strong>Extração líquido-líquido</strong></td>
+<td>diferença de solubilidade em dois solventes imiscíveis</td>
+<td>desaromatização</td>
+</tr>
+<tr>
+<td><strong>Evaporação</strong></td>
+<td>concentrar solução removendo solvente</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Secagem</strong></td>
+<td>remover umidade de sólidos</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cristalização</strong></td>
+<td>formar sólido a partir de solução saturada</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Filtração, decantação, centrifugação</strong></td>
+<td>separação sólido-líquido (tamanho / densidade)</td>
+<td>tratamento de água</td>
+</tr>
+<tr>
+<td><strong>Trocas térmicas</strong></td>
+<td>aquecimento, resfriamento, condensação, vaporização</td>
+<td>permutadores, fornos</td>
+</tr>
+</tbody>
+</table>
+<h3>Destilação — termos que caem</h3>
+<ul>
+<li><strong>Prato (bandeja)</strong>: contato líquido-vapor. <strong>Refluxo</strong>: parte do condensado de topo que retorna à coluna (aumenta a pureza). <strong>Refervedor</strong>: vaporiza o líquido de fundo.</li>
+<li>Topo: produto mais <strong>leve</strong> (mais volátil, menor temperatura); fundo: mais <strong>pesado</strong> (maior temperatura).</li>
+<li><strong>Inundação (flooding)</strong>: vazão de vapor tão alta que impede a descida do líquido; o líquido se acumula, a perda de carga na coluna sobe muito e há arraste. <strong>Pulsação/arraste (entrainment)</strong>: gotas levadas pelo vapor. <strong>Choro (weeping)</strong>: vapor baixo demais, o líquido escoa pelos furos.</li>
+</ul>
+<h2>6. Noções de refino de petróleo</h2>
+<ol>
+<li><strong>Dessalgação</strong>: remove sais e água da carga (evita corrosão e incrustação).</li>
+<li><strong>Destilação atmosférica</strong>: GLP/gases (topo) → nafta → querosene → diesel → gasóleo atmosférico → <strong>resíduo atmosférico</strong> (fundo).</li>
+<li><strong>Destilação a vácuo</strong>: o resíduo atmosférico é destilado sob pressão reduzida (ferve a temperatura menor, evitando craqueamento térmico) → gasóleos de vácuo + resíduo de vácuo.</li>
+<li><strong>Craqueamento catalítico fluido (FCC)</strong>: quebra gasóleos em <strong>GLP e gasolina</strong>.</li>
+<li><strong>Hidrotratamento (HDT)</strong>: remove enxofre e nitrogênio com H2 (diesel S10).</li>
+<li><strong>Reforma catalítica</strong>: aumenta a octanagem da nafta (gera aromáticos e H2).</li>
+<li><strong>Coqueamento retardado</strong>: converte resíduo em frações leves + coque.</li>
+<li><strong>Alquilação, isomerização</strong>: componentes de gasolina de alta octanagem.</li>
+</ol>
+<h2>Resumo de bolso</h2>
+<ul>
+<li>Re &lt; 2.000 laminar; turbulento: movimento transversal aleatório.</li>
+<li>A1v1 = A2v2; Bernoulli: v sobe, p desce.</li>
+<li>Cavitação: NPSHd &lt; NPSHr. Série soma altura; paralelo soma vazão.</li>
+<li>Alternativa: precisa de PSV; vazão independe da pressão.</li>
+<li>Espelho fixo: barato, sem junta interna, feixe fixo.</li>
+<li>Gaveta bloqueia; globo regula; retenção impede refluxo.</li>
+<li>ABsorção: líquido. ADsorção: superfície de sólido.</li>
+</ul></main></body></html>

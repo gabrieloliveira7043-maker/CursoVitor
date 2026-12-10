@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Termologia, Gases e Termodinâmica</title><link rel="stylesheet" href="../assets/print.css"></head><body><nav class="topnav noprint"><a href="../index.html#/apostilas">← Voltar ao curso</a> · <a href="../pdf/ap05_termologia_termodinamica.pdf">Baixar PDF</a></nav><section class="cover"><div class="kicker">Blocos I e II (o Bloco II é quase todo isto!)</div><h1>Termologia, Gases e Termodinâmica</h1>
+<p class="sub">Escalas · Calorimetria · Dilatação · Transmissão de calor · Gases · 1ª e 2ª Leis · Máquinas térmicas</p><p class="cover-foot">Curso Técnico(a) de Operação Júnior · Petrobras · foco Cesgranrio</p></section><main class="doc"><h2>1. Escalas de temperatura</h2>
+<p><strong>C/5 = (F − 32)/9 = (K − 273)/5</strong>
+- Variações: ΔC = ΔK; ΔC/5 = ΔF/9.
+- Água: fusão 0 °C = 32 °F = 273 K; ebulição 100 °C = 212 °F = 373 K.</p>
+<h3>Escala linear qualquer (caiu em 2017, Q47)</h3>
+<p>Monte a proporção entre os pontos de referência: <strong>(X − X1)/(X2 − X1) = (T − T1)/(T2 − T1)</strong>.
+0 °X = 20,000 °C e 100 °X = 20,500 °C. Para 20,150 °C: (20,150 − 20)/(0,5) = 0,30 → <strong>30 °X</strong>.
+O mesmo raciocínio serve para transmissores (4–20 mA, 3–15 psi, 0,2–1,0 bar).</p>
+<h2>2. Calorimetria</h2>
+<ul>
+<li><strong>Calor sensível</strong> (muda a temperatura): <strong>Q = m·c·ΔT</strong> (c da água = 1 cal/g·°C).</li>
+<li><strong>Capacidade térmica</strong>: C = m·c.</li>
+<li><strong>Calor latente</strong> (muda o estado, T constante): <strong>Q = m·L</strong> (fusão do gelo: 80 cal/g; vaporização da água: 540 cal/g).</li>
+<li><strong>Equilíbrio térmico</strong> (sistema isolado): ΣQ = 0 (calor cedido + calor recebido = 0).</li>
+<li>Mudanças de estado: fusão, vaporização (evaporação, ebulição, calefação), condensação/liquefação, solidificação, sublimação.</li>
+<li>A temperatura de ebulição depende da pressão: <strong>menor pressão → ferve a temperatura menor</strong>.</li>
+</ul>
+<blockquote class="call"><p><strong>Já caiu (2017, Q43) — flash em válvula:</strong> um líquido passa por uma válvula que reduz a pressão em 30%. Se a pressão de vapor do líquido for <strong>maior</strong> que a pressão após a válvula (Pv &gt; 0,7·P0), parte do líquido vaporiza (<em>flash</em>). A energia para vaporizar vem do próprio líquido → <strong>queda acentuada de temperatura</strong>. Se Pv &lt; 0,7·P0, continua líquido e a temperatura praticamente não muda.</p>
+</blockquote>
+<h2>3. Dilatação térmica</h2>
+<ul>
+<li>Linear: <strong>ΔL = L0·α·ΔT</strong>. Superficial: β = 2α. Volumétrica: γ = 3α.</li>
+<li>Líquidos: dilatação aparente = real − dilatação do recipiente.</li>
+<li>Anomalia da água: entre 0 °C e 4 °C ela se contrai ao ser aquecida (densidade máxima a 4 °C).</li>
+</ul>
+<h2>4. Transmissão de calor</h2>
+<table>
+<thead>
+<tr>
+<th>Processo</th>
+<th>Meio</th>
+<th>Exemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Condução</strong></td>
+<td>sólidos (contato, agitação molecular)</td>
+<td>cabo de panela; parede de um forno</td>
+</tr>
+<tr>
+<td><strong>Convecção</strong></td>
+<td>fluidos (correntes por diferença de densidade)</td>
+<td>ar-condicionado no alto; água fervendo</td>
+</tr>
+<tr>
+<td><strong>Radiação</strong></td>
+<td>ondas eletromagnéticas (<strong>funciona no vácuo</strong>)</td>
+<td>Sol aquecendo a Terra; infravermelho de um forno</td>
+</tr>
+</tbody>
+</table>
+<p>Lei de Fourier (condução): fluxo = k·A·ΔT/L. Bons condutores: metais. Isolantes: lã de rocha, ar parado, isopor.</p>
+<h2>5. Estudo dos gases</h2>
+<p><strong>Equação de Clapeyron: P·V = n·R·T</strong> (T em kelvin!; R = 0,082 atm·L/mol·K = 8,31 J/mol·K).</p>
+<p><strong>Equação geral (n constante): P1V1/T1 = P2V2/T2</strong></p>
+<table>
+<thead>
+<tr>
+<th>Transformação</th>
+<th>Constante</th>
+<th>Lei</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Isotérmica</td>
+<td>T</td>
+<td><strong>Boyle</strong>: P1V1 = P2V2</td>
+</tr>
+<tr>
+<td>Isobárica</td>
+<td>P</td>
+<td><strong>Charles/Gay-Lussac</strong>: V1/T1 = V2/T2</td>
+</tr>
+<tr>
+<td>Isocórica (isovolumétrica)</td>
+<td>V</td>
+<td>P1/T1 = P2/T2</td>
+</tr>
+<tr>
+<td>Adiabática</td>
+<td>Q = 0</td>
+<td>sem troca de calor</td>
+</tr>
+</tbody>
+</table>
+<p>Com n variando (gás entra ou sai): <strong>n ∝ P·V/T</strong>.</p>
+<blockquote class="call"><p><strong>Já caiu (2017, Q50):</strong> câmara hiperbárica de volume constante: n2/n1 = (P2/P1)·(T1/T2) = 6 × 300/330 ≈ <strong>5,45</strong>.</p>
+</blockquote>
+<p><strong>Lei de Dalton</strong>: pressão parcial = fração molar × pressão total.</p>
+<h2>6. Termodinâmica</h2>
+<h3>1ª Lei (conservação da energia)</h3>
+<p><strong>ΔU = Q − W</strong>
+- Q &gt; 0: gás recebe calor. W &gt; 0: gás realiza trabalho (expansão).
+- W = P·ΔV (isobárica) = área sob o gráfico P × V.
+- Gás ideal: <strong>U depende só de T</strong> → isotérmica: ΔU = 0 → Q = W.
+- Isocórica: W = 0 → ΔU = Q. Adiabática: Q = 0 → ΔU = −W.</p>
+<h3>Entalpia (caiu em 2017, Q21)</h3>
+<p><strong>H = U + P·V → ΔH = ΔU + Δ(PV)</strong>. Em vaso rígido (V constante) sem trabalho: ΔU = Q, e ΔH = ΔU + V·ΔP.
+Vaso de 3 m³, Q = −895 kJ, P cai de 3,0×10⁵ para 2,8×10⁵ Pa → V·ΔP = 3 × (−0,2×10⁵) = −60 kJ → ΔH = −895 − 60 = <strong>−955 kJ</strong>.</p>
+<h3>2ª Lei</h3>
+<ul>
+<li><strong>Kelvin-Planck</strong>: impossível uma máquina cíclica converter integralmente calor em trabalho.</li>
+<li><strong>Clausius</strong>: calor não flui espontaneamente do frio para o quente (refrigerador precisa de trabalho).</li>
+<li><strong>Entropia</strong> do universo aumenta em processos espontâneos (irreversíveis).</li>
+</ul>
+<h2>7. Máquinas térmicas</h2>
+<ul>
+<li><strong>Motor térmico</strong>: recebe Qq da fonte quente, realiza W, rejeita Qf. <strong>η = W/Qq = 1 − Qf/Qq</strong>.</li>
+<li><strong>Carnot</strong> (máximo teórico): <strong>η = 1 − Tf/Tq</strong> (kelvin!).</li>
+<li><strong>Refrigerador / bomba de calor</strong>: usa trabalho para levar calor do frio para o quente. COP_refrig = Qf/W; COP_bomba = Qq/W.</li>
+<li><strong>Ciclo de refrigeração por compressão</strong>: compressor → condensador (rejeita calor) → válvula de expansão → <strong>evaporador (absorve calor)</strong>.</li>
+<li><strong>Ciclo Rankine</strong> (vapor, termelétricas): bomba → caldeira → turbina → condensador. Pode ter reaquecimento entre turbinas.</li>
+<li><strong>Ciclo Brayton</strong> (turbina a gás): compressor → câmara de combustão → turbina. Com <strong>resfriamento intermediário (intercooler)</strong> entre estágios de compressão, reduz-se o trabalho de compressão.</li>
+<li><strong>Ciclo Otto</strong> (gasolina) e <strong>Diesel</strong>.</li>
+</ul>
+<blockquote class="call"><p><strong>Já caiu (2017, Q44 e Q46):</strong> identificar em figura um ciclo de refrigeração com resfriador entre dois estágios de compressão; e analisar uma bomba de calor que leva o calor do vapor de <strong>topo</strong> (mais frio) de uma coluna de destilação para o <strong>refervedor</strong> (fundo, mais quente) — configuração adequada, pois o compressor eleva a temperatura do vapor de topo.</p>
+</blockquote>
+<h2>Resumo de bolso</h2>
+<ul>
+<li>Temperatura em kelvin em gases e em Carnot.</li>
+<li>Q = mcΔT (sensível); Q = mL (latente).</li>
+<li>PV = nRT; P1V1/T1 = P2V2/T2.</li>
+<li>ΔU = Q − W; isotérmica: ΔU = 0.</li>
+<li>η = 1 − Tf/Tq; evaporador absorve calor.</li>
+<li>Escala linear: regra de proporção entre os extremos.</li>
+</ul></main></body></html>

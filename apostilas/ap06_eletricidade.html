@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eletricidade, Eletromagnetismo, Radiação e Eletrônica</title><link rel="stylesheet" href="../assets/print.css"></head><body><nav class="topnav noprint"><a href="../index.html#/apostilas">← Voltar ao curso</a> · <a href="../pdf/ap06_eletricidade.pdf">Baixar PDF</a></nav><section class="cover"><div class="kicker">Blocos I e II</div><h1>Eletricidade, Eletromagnetismo, Radiação e Eletrônica</h1>
+<p class="sub">Eletrostática · Corrente e circuitos · Potência · Eletromagnetismo e indução · Ondas eletromagnéticas · Diodos e LEDs</p><p class="cover-foot">Curso Técnico(a) de Operação Júnior · Petrobras · foco Cesgranrio</p></section><main class="doc"><h2>1. Eletrostática</h2>
+<ul>
+<li>Carga elementar: e = 1,6 × 10⁻¹⁹ C. Q = n·e. Cargas iguais se repelem; opostas se atraem.</li>
+<li>Processos de eletrização: atrito (cargas opostas), contato (mesmo sinal), indução (sinal oposto ao indutor).</li>
+<li><strong>Lei de Coulomb</strong>: <strong>F = k·|Q·q| / d²</strong> (k = 9×10⁹ N·m²/C²). Dobrar a distância → F/4; reduzir à metade → 4F.</li>
+<li><strong>Campo elétrico</strong>: E = F/q = k·Q/d² (N/C). Linhas de campo <strong>saem das cargas positivas</strong> e <strong>chegam nas negativas</strong>; quanto mais linhas numa carga, maior seu módulo.</li>
+<li><strong>Potencial elétrico</strong>: V = k·Q/d. Trabalho: W = q·(VA − VB). Campo uniforme: U = E·d.</li>
+<li>Condutor em equilíbrio: cargas na superfície externa; campo interno nulo (gaiola de Faraday).</li>
+</ul>
+<blockquote class="call"><p><strong>Já caiu (2017, Q32):</strong> diagrama de linhas de campo de Q1 e Q2 — pela direção das linhas (saindo = positivas; entrando = negativas) e pela <strong>quantidade de linhas</strong> em cada carga (mais linhas = maior |Q|).</p>
+</blockquote>
+<h2>2. Cargas em movimento (eletrodinâmica)</h2>
+<ul>
+<li><strong>Corrente</strong>: i = Q/Δt (A). Sentido convencional: do + para o −.</li>
+<li><strong>1ª Lei de Ohm</strong>: <strong>U = R·i</strong>.</li>
+<li><strong>2ª Lei de Ohm</strong>: <strong>R = ρ·L/A</strong> (dobrar o diâmetro → área ×4 → R/4).</li>
+<li><strong>Potência</strong>: <strong>P = U·i = R·i² = U²/R</strong>. <strong>Energia</strong>: E = P·Δt (kWh = kW × h).</li>
+</ul>
+<h3>Associação de resistores</h3>
+<table>
+<thead>
+<tr>
+<th>Série</th>
+<th>Paralelo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>mesma corrente</td>
+<td>mesma tensão</td>
+</tr>
+<tr>
+<td>Req = R1 + R2 + …</td>
+<td>1/Req = 1/R1 + 1/R2 + …</td>
+</tr>
+<tr>
+<td>tensão se divide ∝ R</td>
+<td>corrente se divide ∝ 1/R</td>
+</tr>
+<tr>
+<td></td>
+<td>dois resistores: Req = R1·R2/(R1 + R2); n iguais: R/n</td>
+</tr>
+</tbody>
+</table>
+<h3>Problema típico (caiu em 2017, Q31)</h3>
+<p>Aquecedor 15 W – 9 V em série com R numa fonte de 30 V. Corrente nominal: i = P/U = 15/9 ≈ 1,67 A. R precisa "segurar" 30 − 9 = 21 V → R = 21/1,67 ≈ <strong>12,6 Ω</strong>.</p>
+<ul>
+<li><strong>Leis de Kirchhoff</strong>: nós (Σi entrando = Σi saindo); malhas (ΣU = 0).</li>
+<li><strong>Amperímetro ideal</strong>: em série, R = 0. <strong>Voltímetro ideal</strong>: em paralelo, R infinita.</li>
+<li><strong>Curto-circuito</strong>: R ≈ 0 entre dois pontos → tensão nula entre eles; o que estiver em paralelo com o curto não recebe corrente.</li>
+<li><strong>Capacitor</strong>: C = Q/U; armazena energia no campo elétrico; em CC, após carregado, não conduz.</li>
+</ul>
+<h2>3. Eletromagnetismo</h2>
+<ul>
+<li>Ímãs: polos norte e sul inseparáveis; linhas saem do N e entram no S.</li>
+<li><strong>Corrente gera campo magnético</strong> (Oersted). Fio reto: B = μ0·i/(2πd). Solenoide: B = μ0·N·i/L (eletroímã).</li>
+<li><strong>Força magnética</strong> sobre carga: F = q·v·B·sen θ (nula se v paralela a B). Sobre fio: F = B·i·L·sen θ. Regra da mão direita/esquerda.</li>
+<li><strong>Indução eletromagnética (Faraday-Lenz)</strong>: <strong>só há fem induzida quando o fluxo magnético varia</strong>: ε = −ΔΦ/Δt. A corrente induzida se opõe à variação que a criou (Lenz).</li>
+</ul>
+<blockquote class="call"><p><strong>Já caiu (2017, Q33):</strong> ímã atravessando uma espira com velocidade constante. Ao se aproximar, o fluxo aumenta → pulso de tensão num sentido; dentro da espira, a variação é pequena (tensão perto de zero); ao se afastar, o fluxo diminui → <strong>pulso de sinal oposto</strong>. Gráfico: pico positivo, depois pico negativo (ou vice-versa).</p>
+</blockquote>
+<ul>
+<li><strong>Transformador</strong> (só funciona com corrente alternada): <strong>V1/V2 = N1/N2 = i2/i1</strong>. Ideal: potência de entrada = de saída.</li>
+<li><strong>Gerador</strong>: converte energia mecânica em elétrica (indução). <strong>Motor</strong>: elétrica em mecânica (força magnética).</li>
+</ul>
+<h2>4. Corrente alternada e eletrônica básica</h2>
+<ul>
+<li>Rede no Brasil: 60 Hz. Valor eficaz: V_ef = V_pico/√2.</li>
+<li><strong>Diodo</strong>: conduz em um só sentido. <strong>Polarização direta</strong> (anodo mais positivo que o catodo) → conduz; reversa → bloqueia. Usado em <strong>retificadores</strong> (CA → CC).</li>
+<li><strong>LED</strong>: diodo que emite luz ao conduzir; precisa de resistor em série para limitar a corrente; se estiver invertido ou sem diferença de potencial entre seus terminais, não acende.</li>
+</ul>
+<blockquote class="call"><p><strong>Já caiu (2017, Q30):</strong> três LEDs alimentados por fonte alternada; um deles não acendia. Analise em cada ramo se há <strong>diferença de potencial</strong> entre os pontos onde o LED está ligado (LED ligado entre dois pontos de mesmo potencial nunca acende) e o sentido de condução.</p>
+</blockquote>
+<ul>
+<li><strong>Semicondutores</strong>: silício e germânio; dopagem tipo n (excesso de elétrons) e tipo p (lacunas). <strong>Transistor</strong>: amplificador ou chave.</li>
+<li>Portas lógicas (AND, OR, NOT) aparecem em noções de eletrônica digital.</li>
+</ul>
+<h2>5. Radiação eletromagnética</h2>
+<ul>
+<li><strong>c = λ·f</strong> (c = 3×10⁸ m/s no vácuo). <strong>Energia do fóton: E = h·f = h·c/λ</strong>.</li>
+<li><strong>Período</strong>: T = 1/f. <strong>Número de onda</strong>: 1/λ.</li>
+<li>Ordem crescente de frequência e energia (decrescente de λ): <strong>rádio &lt; micro-ondas &lt; infravermelho &lt; visível (vermelho → laranja → amarelo → verde → azul → violeta) &lt; ultravioleta &lt; raios X &lt; gama</strong>.</li>
+<li>Radiações <strong>ionizantes</strong>: UV de alta energia, raios X, gama. Não ionizantes: rádio, micro-ondas, IV, visível.</li>
+</ul>
+<blockquote class="call"><p><strong>Já caiu (2017, Q41):</strong> comparar λ1 = 638 nm (vermelho) e λ2 = 510 nm (verde). O de maior λ tem <strong>menor</strong> frequência, menor energia, menor número de onda e <strong>maior período</strong>.</p>
+</blockquote>
+<h2>Resumo de bolso</h2>
+<ul>
+<li>F = kQq/d²; linhas saem do + e chegam no −.</li>
+<li>U = Ri; P = Ui = Ri² = U²/R.</li>
+<li>Série: soma; paralelo: produto/soma.</li>
+<li>Fluxo variando → corrente induzida.</li>
+<li>V1/V2 = N1/N2 (só CA).</li>
+<li>Maior λ → menor f, menor energia, maior período.</li>
+</ul></main></body></html>

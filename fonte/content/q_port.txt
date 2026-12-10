@@ -1,0 +1,423 @@
+%T1|O desafio da transição energética
+O petróleo ainda movimenta grande parte da economia mundial, mas o debate sobre a transição energética deixou de ser assunto restrito aos especialistas. Hoje, empresas, governos e cidadãos discutem como reduzir as emissões de gases de efeito estufa sem comprometer o acesso à energia.
+Essa mudança, contudo, não acontecerá de um dia para o outro. As fontes renováveis, como a solar e a eólica, dependem das condições do clima e exigem sistemas de armazenamento ainda caros. Por isso, muitos analistas defendem que o gás natural funcione como uma ponte entre o modelo atual e um futuro de baixo carbono, já que emite menos poluentes que o carvão e o óleo combustível.
+Há também uma dimensão social que não pode ser ignorada. Milhares de trabalhadores dependem da cadeia do petróleo, e sua requalificação é condição para que a transição seja justa. Investir em formação técnica, portanto, é tão importante quanto investir em novas usinas.
+Em suma, a transição energética é menos uma substituição repentina e mais uma travessia, que precisa ser planejada com cuidado para que ninguém fique para trás.
+
+%T2|A cultura de segurança
+Em ambientes industriais, a segurança não pode depender apenas de placas, equipamentos de proteção e procedimentos escritos. Embora esses elementos sejam indispensáveis, os acidentes graves costumam revelar falhas mais profundas: decisões tomadas às pressas, alertas ignorados e a sensação de que "nunca vai acontecer aqui".
+É nesse ponto que surge a noção de cultura de segurança. Uma organização com cultura de segurança madura é aquela em que cada trabalhador se sente responsável não só por si, mas também pelos colegas. Nela, interromper uma tarefa arriscada não é visto como indisciplina, e sim como atitude profissional.
+Os especialistas lembram que essa cultura se constrói no dia a dia. Quando um supervisor pede que a equipe acelere o serviço e despreza uma permissão de trabalho, ensina mais do que mil treinamentos. Do mesmo modo, quando a liderança para a produção para corrigir um vazamento, transmite a mensagem de que a vida vale mais que a meta.
+Segurança, afinal, não é um setor da empresa: é o modo como a empresa inteira decide trabalhar.
+
+%T3|Água: um recurso industrial
+Pouca gente imagina quanta água é necessária para produzir os bens que consumimos. Nas refinarias, por exemplo, ela é usada para gerar vapor, resfriar equipamentos e retirar sais do petróleo. Sem água em quantidade e qualidade adequadas, a operação simplesmente para.
+Por esse motivo, o reúso deixou de ser uma opção ecológica para se tornar uma necessidade estratégica. Em regiões que enfrentam estiagens prolongadas, a disputa pela água entre cidades, agricultura e indústria tende a se intensificar, e as empresas que dependem exclusivamente de captação em rios ficam mais vulneráveis.
+Tratar efluentes e devolvê-los ao processo exige investimento, mas reduz custos a médio prazo e melhora a relação da empresa com a comunidade vizinha. Além disso, órgãos ambientais vêm exigindo metas mais rigorosas de consumo e de descarte.
+A água, enfim, não é apenas um insumo barato e abundante, como se pensou durante décadas. É um recurso finito, cujo uso responsável define a sustentabilidade de qualquer atividade produtiva.
+
+%T4|Máquinas que aprendem
+A automação industrial não é novidade: há décadas, controladores mantêm temperaturas e pressões dentro de limites seguros. A diferença, nos últimos anos, está na capacidade de os sistemas aprenderem com os dados que eles próprios coletam.
+Sensores instalados em bombas e compressores registram vibração, temperatura e consumo de energia a todo instante. Analisados por algoritmos, esses dados permitem prever falhas antes que elas ocorram, o que reduz paradas não programadas e evita acidentes. É a chamada manutenção preditiva.
+Isso não significa, porém, que o operador se tornará dispensável. Ao contrário: cabe a ele interpretar os alertas, conhecer o processo e decidir quando a máquina "erra". Um algoritmo identifica padrões, mas não compreende o contexto de uma unidade em partida ou de uma condição climática atípica.
+O futuro da operação industrial, portanto, parece depender menos da substituição do homem pela máquina e mais da parceria entre ambos.
+
+#P-01|BAS|Português|Interpretação de texto|T1
+De acordo com o texto "O desafio da transição energética", o gás natural é apontado por analistas como
+A) a principal fonte renovável disponível atualmente.
+B) uma solução de transição entre o modelo atual e um futuro de baixo carbono.
+C) a fonte responsável pelo aumento das emissões de poluentes.
+D) um combustível mais poluente que o carvão.
+E) uma alternativa que dispensa sistemas de armazenamento de energia.
+= B
+> O 2º parágrafo diz que o gás natural funcionaria "como uma ponte" entre o modelo atual e um futuro de baixo carbono. Ele não é renovável e emite MENOS que o carvão.
+
+#P-02|BAS|Português|Interpretação de texto|T1
+No último parágrafo do texto, a metáfora da "travessia" é empregada para reforçar a ideia de que a transição energética é um processo
+A) imediato e sem custos sociais.
+B) gradual, que exige planejamento.
+C) impossível de ser realizado.
+D) restrito aos especialistas do setor.
+E) independente de investimentos em formação.
+= B
+> "menos uma substituição repentina e mais uma travessia, que precisa ser planejada" → processo gradual e planejado.
+
+#P-03|BAS|Português|Coesão e conectivos|T1
+No trecho "Investir em formação técnica, portanto, é tão importante quanto investir em novas usinas", o conectivo "portanto" estabelece, em relação ao que foi dito antes, uma relação de
+A) oposição
+B) conclusão
+C) concessão
+D) condição
+E) finalidade
+= B
+> "Portanto" é conjunção conclusiva (= logo, por isso, por conseguinte). Equivalentes que podem substituí-lo: "por conseguinte", "assim", "logo" (deslocado).
+
+#P-04|BAS|Português|Crase
+O acento grave indicativo de crase está empregado corretamente, de acordo com a norma-padrão, em:
+A) A empresa começou à investir em energia solar.
+B) Os técnicos se referiram à nova norma de segurança.
+C) O relatório foi entregue à todos os gerentes.
+D) A reunião ficou marcada para às dez horas.
+E) Ele chegou à pé ao terminal.
+= B
+> "Referir-se A" + "A nova norma" = À. Não há crase antes de verbo (investir), de pronome indefinido (todos), de palavra masculina (pé). "Para às dez" junta duas preposições: correto é "para as dez horas".
+
+#P-05|BAS|Português|Pontuação: emprego da vírgula
+A vírgula está empregada de acordo com a norma-padrão em:
+A) Os operadores da unidade, realizaram a parada programada.
+B) A refinaria que fica no litoral, ampliou sua capacidade.
+C) Durante a parada de manutenção, os equipamentos foram inspecionados.
+D) O técnico verificou, a pressão do vaso.
+E) Os novos procedimentos, foram aprovados ontem.
+= C
+> Adjunto adverbial deslocado para o início ("Durante a parada de manutenção") é separado por vírgula. Nunca se separa sujeito de verbo ("Os operadores da unidade, realizaram"; "Os novos procedimentos, foram") nem verbo de complemento ("verificou, a pressão").
+
+#P-06|BAS|Português|Concordância verbal
+A concordância verbal está de acordo com a norma-padrão em:
+A) Haviam muitos riscos na operação.
+B) Faz dois anos que a unidade foi inaugurada.
+C) Vendem-se o equipamento usado.
+D) Fazem cinco dias que o compressor parou.
+E) Existe muitas oportunidades na área técnica.
+= B
+> "Fazer" indicando tempo decorrido é impessoal → singular ("Faz dois anos"). "Haver" = existir também é impessoal: "Havia muitos riscos". "Vende-se o equipamento" (singular). "Existir" é pessoal: "Existem muitas oportunidades".
+
+#P-07|BAS|Português|Regência verbal
+A regência do verbo destacado está de acordo com a norma-padrão em:
+A) Os funcionários assistiram o treinamento de segurança.
+B) Prefiro mais trabalhar em turnos do que em horário comercial.
+C) Todos devem obedecer às normas da unidade.
+D) O técnico aspirava o cargo de supervisor.
+E) Ele chegou no terminal às oito horas.
+= C
+> Obedecer é transitivo indireto (obedecer A algo) → "às normas". Assistir (= ver) pede A: "assistiram AO treinamento". Preferir: "Prefiro X A Y" (sem "mais" e sem "do que"). Aspirar (= desejar) pede A: "aspirava AO cargo". Chegar pede A: "chegou AO terminal".
+
+#P-08|BAS|Português|Colocação pronominal
+A colocação do pronome oblíquo átono está de acordo com a norma-padrão em:
+A) Não deve-se ignorar os alertas do sistema.
+B) Me disseram que a válvula estava travada.
+C) Os técnicos que dedicaram-se ao projeto foram premiados.
+D) Ninguém o avisou sobre a mudança de turno.
+E) Quando apresentou-se o problema, a equipe agiu.
+= D
+> Palavras atrativas exigem próclise: negativas (não, ninguém, nunca), pronomes relativos (que), conjunções subordinativas (quando, se, caso), advérbios. Não se inicia frase com pronome oblíquo átono ("Me disseram" está errado). Correto: "Ninguém o avisou".
+
+#P-09|BAS|Português|Uso dos porquês
+A palavra ou expressão destacada está grafada corretamente em:
+A) Ninguém entendeu porque a válvula falhou.
+B) A equipe parou a operação por que havia vazamento.
+C) O supervisor explicou o porquê da interrupção.
+D) Por quê o sistema desligou?
+E) A unidade parou, mas não sabemos por que?
+= C
+> "O porquê" (substantivo, com artigo) = o motivo. "Por que" separado em perguntas e quando equivale a "pelo qual"/"por qual motivo" ("entendeu por que a válvula falhou"). "Porque" junto = explicação/causa ("parou a operação porque havia vazamento"). "Por quê" com acento só no fim de frase ("Por que o sistema desligou?"; "não sabemos por quê?").
+
+#P-10|BAS|Português|Ortografia e acentuação
+De acordo com o Novo Acordo Ortográfico, todas as palavras estão grafadas corretamente em:
+A) idéia, vôo, heróico
+B) ideia, voo, heroico
+C) idéia, voo, heroico
+D) ideia, vôo, heróico
+E) ideia, voô, heroíco
+= B
+> O Acordo eliminou o acento dos ditongos abertos "ei" e "oi" em paroxítonas (ideia, heroico, assembleia) e o acento do hiato "oo" (voo, enjoo). Oxítonas mantêm: herói, papéis, anéis.
+
+#P-11|BAS|Português|Interpretação de texto|T2
+Segundo o texto "A cultura de segurança", os acidentes graves costumam revelar
+A) apenas a falta de placas de sinalização.
+B) a inexistência de procedimentos escritos nas empresas.
+C) falhas mais profundas, como alertas ignorados e decisões apressadas.
+D) que os equipamentos de proteção são dispensáveis.
+E) que os trabalhadores são indisciplinados por natureza.
+= C
+> 1º parágrafo: os acidentes "costumam revelar falhas mais profundas: decisões tomadas às pressas, alertas ignorados...". Placas e EPIs são citados como indispensáveis, mas insuficientes.
+
+#P-12|BAS|Português|Interpretação de texto|T2
+No 3º parágrafo, o exemplo do supervisor que "despreza uma permissão de trabalho" serve para mostrar que
+A) os treinamentos são suficientes para criar cultura de segurança.
+B) as atitudes da liderança ensinam tanto ou mais que os treinamentos formais.
+C) a produção deve sempre prevalecer sobre a segurança.
+D) os supervisores não devem participar das decisões operacionais.
+E) as permissões de trabalho são documentos inúteis.
+= B
+> "ensina mais do que mil treinamentos": o comportamento da liderança é exemplo poderoso, para o bem ou para o mal.
+
+#P-13|BAS|Português|Coesão e conectivos|T2
+No trecho "Embora esses elementos sejam indispensáveis, os acidentes graves costumam revelar falhas mais profundas", a conjunção "Embora" pode ser substituída, sem alteração de sentido, por
+A) Porque
+B) Conforme
+C) Ainda que
+D) Desde que
+E) Assim que
+= C
+> "Embora" é concessiva (admite um fato contrário sem impedir o principal) = ainda que, mesmo que, conquanto, se bem que. Porque: causa; conforme: conformidade; desde que: condição; assim que: tempo.
+
+#P-14|BAS|Português|Concordância nominal
+A concordância nominal está de acordo com a norma-padrão em:
+A) Seguem anexo os relatórios de inspeção.
+B) A operadora ficou meia preocupada com o alarme.
+C) É proibida a entrada de pessoas não autorizadas.
+D) Havia bastantes problema na linha de produção.
+E) As planilhas estão inclusas no e-mail anexo às mensagens.
+= C
+> "Proibido" concorda com o substantivo quando ele vem determinado por artigo: "É proibida A entrada". Sem artigo: "É proibido entrada". "Anexo" concorda: "seguem anexos os relatórios". "Meio" advérbio é invariável: "meio preocupada". "Bastantes problemas" (adjetivo concorda).
+
+#P-15|BAS|Português|Pronomes relativos
+O pronome relativo está empregado de acordo com a norma-padrão em:
+A) O técnico cujo o relatório foi aprovado será promovido.
+B) A unidade onde trabalho fica no litoral.
+C) O equipamento que te falei já chegou.
+D) A norma que nos referimos foi revisada.
+E) O colega cuja a esposa é engenheira mudou de setor.
+= B
+> "Onde" = lugar físico (unidade onde trabalho). "Cujo" não admite artigo depois (cujo relatório, cuja esposa). "Falar DE" → "de que te falei"; "referir-se A" → "a que nos referimos".
+
+#P-16|BAS|Português|Uso de "há" e "a"
+O uso de "há" ou "a" está correto em:
+A) A unidade foi inaugurada a dez anos.
+B) Daqui há duas semanas começa a parada.
+C) Há cinco anos trabalho na refinaria.
+D) O terminal fica há dois quilômetros da cidade.
+E) Ele saiu do turno a pouco.
+= C
+> "Há" (verbo haver) = tempo passado ("há cinco anos" = faz cinco anos). "A" = tempo futuro ou distância: "daqui a duas semanas", "a dois quilômetros". "Há dez anos", "há pouco".
+
+#P-17|BAS|Português|Classes de palavras
+No trecho "Segurança, afinal, não é um setor da empresa", a palavra "afinal" pertence à classe dos(as)
+A) substantivos
+B) adjetivos
+C) advérbios / palavras denotativas
+D) preposições
+E) pronomes
+= C
+> "Afinal" é advérbio (ou palavra denotativa de conclusão/situação, conforme a gramática), invariável, que modifica a oração inteira indicando conclusão. A Cesgranrio costuma aceitar a classificação como advérbio.
+
+#P-18|BAS|Português|Reescrita de frases
+A frase "Quando a liderança para a produção para corrigir um vazamento, transmite uma mensagem importante" mantém o sentido original e a correção gramatical na seguinte reescrita:
+A) Embora a liderança pare a produção para corrigir um vazamento, transmite uma mensagem importante.
+B) Ao parar a produção para corrigir um vazamento, a liderança transmite uma mensagem importante.
+C) Se a liderança parasse a produção para corrigir um vazamento, transmitiu uma mensagem importante.
+D) A liderança transmite uma mensagem importante, porém para a produção para corrigir um vazamento.
+E) Para que a liderança pare a produção, transmite uma mensagem importante ao corrigir um vazamento.
+= B
+> "Ao + infinitivo" equivale a oração temporal ("quando para"). A troca por "embora" (concessão), "porém" (oposição) ou "para que" (finalidade) altera o sentido; C tem erro de correlação de tempos (parasse/transmitiria).
+
+#P-19|BAS|Português|Ortografia
+A palavra está grafada corretamente em todas as opções, EXCETO em:
+A) exceção
+B) paralisação
+C) análise
+D) pesquiza
+E) ascensão
+= D
+> O correto é "pesquisa" (com S). Também caem: exceção (com ç), paralisação (com s, pois vem de "paralisar"), análise (com s), ascensão (com sc e s).
+
+#P-20|BAS|Português|Concordância verbal
+A forma verbal está flexionada de acordo com a norma-padrão em:
+A) Os Estados Unidos é o maior consumidor de petróleo.
+B) Mais de um técnico participaram da inspeção.
+C) A maioria dos operadores aprovou a nova escala.
+D) Precisa-se de técnicos experientes e precisam-se de engenheiros.
+E) Fui eu que fez a medição.
+= C
+> Com "a maioria de + plural", o verbo pode ficar no singular (concordando com "maioria") ou no plural. "Os Estados Unidos" (com artigo plural) → "são". "Mais de um" → singular ("participou"). "Precisa-se de" (sujeito indeterminado) → sempre singular. "Fui eu que FIZ" (concorda com "eu").
+
+#P-21|BAS|Português|Interpretação de texto|T3
+De acordo com o texto "Água: um recurso industrial", o reúso da água nas indústrias passou a ser considerado
+A) uma opção apenas ecológica, sem impacto econômico.
+B) uma necessidade estratégica para a continuidade das operações.
+C) desnecessário em regiões com estiagem prolongada.
+D) mais caro a longo prazo do que a captação em rios.
+E) proibido pelos órgãos ambientais.
+= B
+> 2º parágrafo: "o reúso deixou de ser uma opção ecológica para se tornar uma necessidade estratégica". O texto também diz que o reúso reduz custos a médio prazo.
+
+#P-22|BAS|Português|Interpretação de texto|T3
+No último parágrafo, o autor contrapõe duas visões sobre a água. Segundo o texto, a visão ultrapassada considerava a água um insumo
+A) finito e caro.
+B) barato e abundante.
+C) estratégico e escasso.
+D) poluente e perigoso.
+E) exclusivo da agricultura.
+= B
+> "não é apenas um insumo barato e abundante, como se pensou durante décadas. É um recurso finito".
+
+#P-23|BAS|Português|Pronomes|T3
+No trecho "Tratar efluentes e devolvê-los ao processo", o pronome "los" retoma
+A) processo
+B) efluentes
+C) custos
+D) órgãos ambientais
+E) investimentos
+= B
+> "devolvê-los" = devolver os efluentes. O pronome oblíquo "os" assume a forma "los" após verbo terminado em r, s ou z (devolver → devolvê-los).
+
+#P-24|BAS|Português|Crase
+Em qual das frases o "a" sublinhado (escrito aqui sem acento) DEVERIA receber o acento indicativo de crase?
+A) O técnico fez referência a norma de segurança atualizada.
+B) A empresa visa a uma produção mais limpa.
+C) O vazamento foi controlado a tempo.
+D) A equipe começou a analisar os dados.
+E) Os dados foram enviados a ela.
+= A
+> "Fazer referência A" + "A norma" (artigo feminino) → "referência à norma". Nas demais não há crase: antes de artigo indefinido (uma), em expressão com palavra masculina (a tempo), antes de verbo (analisar) e antes de pronome pessoal (ela).
+
+#P-25|BAS|Português|Pontuação: emprego da vírgula
+A vírgula foi empregada para isolar um aposto em:
+A) Sem água, a operação simplesmente para.
+B) A refinaria, unidade mais antiga da região, ampliou o reúso.
+C) Tratar efluentes exige investimento, mas reduz custos.
+D) Em regiões secas, a disputa pela água aumenta.
+E) Além disso, os órgãos ambientais exigem metas.
+= B
+> Aposto explicativo ("unidade mais antiga da região") explica o termo anterior e vem entre vírgulas. Nas demais, a vírgula isola adjunto adverbial deslocado ("Sem água", "Em regiões secas", "Além disso") ou antecede a conjunção adversativa "mas".
+
+#P-26|BAS|Português|Concordância verbal
+O verbo foi corretamente flexionado no plural em:
+A) Houveram falhas na comunicação entre os turnos.
+B) Devem haver soluções para o problema.
+C) Consertaram-se as válvulas danificadas.
+D) Faziam três meses que a bomba não era revisada.
+E) Tratam-se de questões técnicas complexas.
+= C
+> "Consertaram-se as válvulas" = as válvulas foram consertadas (voz passiva sintética, "se" apassivador → verbo concorda com o sujeito). "Haver" (existir) e "fazer" (tempo) são impessoais e passam a impessoalidade ao auxiliar ("Deve haver"). "Trata-se de" (índice de indeterminação) → singular.
+
+#P-27|BAS|Português|Regência nominal e verbal
+A frase que está de acordo com a norma-padrão quanto à regência é:
+A) O treinamento visa o aperfeiçoamento dos técnicos.
+B) Ele é residente à Rua das Flores.
+C) Esqueci do relatório na sala de controle.
+D) O operador informou ao supervisor sobre o alarme.
+E) A manutenção implica custos elevados.
+= E
+> "Implicar" (= acarretar) é transitivo direto: "implica custos" (sem "em"). Visar (= objetivar) pede A: "visa ao aperfeiçoamento". Residente EM: "residente na Rua". Esquecer: "esqueci o relatório" ou "esqueci-me do relatório". Informar: "informou o supervisor sobre" ou "informou ao supervisor o alarme".
+
+#P-28|BAS|Português|Colocação pronominal
+Está de acordo com a norma-padrão a colocação pronominal em:
+A) Far-se-á a inspeção amanhã.
+B) Farei-lhe uma visita no próximo turno.
+C) Tudo resolveu-se rapidamente.
+D) Se espera que o sistema volte logo.
+E) Os técnicos não informaram-me o horário.
+= A
+> Com verbo no futuro do presente ou do pretérito, sem palavra atrativa, usa-se mesóclise: "Far-se-á", "Far-lhe-ei". "Tudo" (pronome indefinido) e "não" atraem o pronome (próclise). Não se inicia frase com pronome átono.
+
+#P-29|BAS|Português|Classes de palavras
+No trecho "a disputa pela água entre cidades, agricultura e indústria tende a se intensificar", a palavra "entre" é um(a)
+A) advérbio
+B) conjunção
+C) preposição
+D) pronome
+E) substantivo
+= C
+> "Entre" é preposição essencial (liga termos estabelecendo relação). Lista das essenciais: a, ante, após, até, com, contra, de, desde, em, entre, para, perante, por, sem, sob, sobre, trás.
+
+#P-30|BAS|Português|Significação das palavras
+No trecho "as empresas que dependem exclusivamente de captação em rios ficam mais vulneráveis", a palavra "vulneráveis" tem sentido equivalente a
+A) protegidas
+B) expostas a riscos
+C) independentes
+D) eficientes
+E) lucrativas
+= B
+> Vulnerável = suscetível de ser atingido, frágil, exposto a riscos. Questões de sinônimo no contexto são frequentes na Cesgranrio.
+
+#P-31|BAS|Português|Interpretação de texto|T4
+Segundo o texto "Máquinas que aprendem", a principal novidade da automação industrial nos últimos anos é
+A) o uso de controladores para manter temperaturas e pressões.
+B) a capacidade de os sistemas aprenderem com os dados coletados.
+C) a substituição completa dos operadores por algoritmos.
+D) a eliminação de todos os sensores das bombas.
+E) o aumento das paradas não programadas.
+= B
+> 1º parágrafo: controladores já existem "há décadas"; a diferença está "na capacidade de os sistemas aprenderem com os dados".
+
+#P-32|BAS|Português|Interpretação de texto|T4
+O 3º parágrafo, iniciado por "Isso não significa, porém, que o operador se tornará dispensável", tem a função de
+A) reforçar a ideia de que as máquinas substituirão os operadores.
+B) introduzir uma ressalva, destacando o papel do operador na interpretação dos dados.
+C) apresentar uma lista de equipamentos monitorados.
+D) explicar o conceito de manutenção corretiva.
+E) concluir que os algoritmos compreendem o contexto melhor que as pessoas.
+= B
+> "Porém" introduz ressalva: o operador continua essencial para interpretar alertas e o contexto que o algoritmo não compreende.
+
+#P-33|BAS|Português|Coesão e conectivos|T4
+Em "o que reduz paradas não programadas e evita acidentes", o pronome "o que" retoma
+A) os sensores instalados nas bombas.
+B) o fato de os dados permitirem prever falhas antes que ocorram.
+C) os algoritmos de forma geral.
+D) as temperaturas registradas.
+E) o consumo de energia.
+= B
+> "o que" retoma a ideia de toda a oração anterior: prever falhas antes que elas ocorram é o que reduz paradas e evita acidentes.
+
+#P-34|BAS|Português|Crase
+Há erro no emprego do acento indicativo de crase em:
+A) A inspeção ocorreu às 14 horas.
+B) Os técnicos estavam frente à frente.
+C) A operadora foi à reunião de segurança.
+D) O treinamento se destina às equipes de turno.
+E) Ele se dirigiu à sala de controle.
+= B
+> Expressões com palavras repetidas não levam crase: frente a frente, cara a cara, gota a gota. As demais estão corretas (horas determinadas; ir A + A reunião; destinar-se A + AS equipes; dirigir-se A + A sala).
+
+#P-35|BAS|Português|Pontuação
+A pontuação está correta em:
+A) Os sensores registram: vibração, temperatura e consumo, a todo instante.
+B) Os sensores, que registram vibração, ajudam na manutenção preditiva.
+C) O algoritmo identifica padrões mas, não compreende o contexto.
+D) A automação industrial não é, novidade.
+E) Os operadores devem; interpretar os alertas.
+= B
+> Oração adjetiva explicativa ("que registram vibração") vem entre vírgulas. Nas outras: a vírgula deveria vir ANTES de "mas"; os dois-pontos separam indevidamente o verbo de seus complementos; vírgula e ponto e vírgula não podem separar verbo de predicativo/complemento.
+
+#P-36|BAS|Português|Concordância verbal
+A concordância está correta em:
+A) Cerca de dez operadores participou do teste.
+B) Os dados e o relatório foi enviado.
+C) Sobrou poucas peças de reposição.
+D) Fui eu quem fez o relatório.
+E) Já é meio-dia e meio.
+= D
+> Com "quem", o verbo pode concordar com o pronome pessoal (fui eu quem fiz) ou ficar na 3ª pessoa (fui eu quem fez). Cerca de dez → participaram. Sujeito composto → foram enviados. Sobraram poucas peças. Meio-dia e meia (= meia hora).
+
+#P-37|BAS|Português|Uso dos porquês
+Completa corretamente as lacunas da frase "O sistema emitiu um alerta ______ havia vibração excessiva, mas ninguém sabe ______ a bomba vibrava." a opção:
+A) por que – porque
+B) porque – por que
+C) porquê – por quê
+D) por quê – porquê
+E) porque – porquê
+= B
+> 1ª lacuna: causa/explicação → "porque". 2ª: interrogativa indireta (= por qual motivo) → "por que".
+
+#P-38|BAS|Português|Significação das palavras
+No trecho "decidir quando a máquina 'erra'", as aspas foram usadas para
+A) indicar citação literal de um especialista.
+B) destacar o uso da palavra em sentido figurado, atribuindo à máquina uma ação humana.
+C) marcar um estrangeirismo.
+D) indicar erro de grafia proposital.
+E) assinalar o título de uma obra.
+= B
+> As aspas destacam a personificação: "errar" é próprio de seres humanos; aplicado à máquina, tem sentido especial/figurado.
+
+#P-39|BAS|Português|Regência verbal
+Está de acordo com a norma-padrão a frase:
+A) A equipe preferiu manter a operação do que parar a unidade.
+B) Os técnicos simpatizaram-se com o novo sistema.
+C) O operador lembrou-se do procedimento de emergência.
+D) Os candidatos que aspiram o cargo devem estudar.
+E) A norma que obedecemos foi atualizada.
+= C
+> "Lembrar-se DE" (pronominal pede preposição) — correto. Preferir X A Y. "Simpatizar" não é pronominal (simpatizaram com). Aspirar (desejar) A → "aspiram ao cargo". Obedecer A → "a que obedecemos".
+
+#P-40|BAS|Português|Reescrita de frases
+A frase "O operador interpreta os alertas, pois conhece o processo" mantém o sentido e a correção na seguinte reescrita:
+A) O operador interpreta os alertas, embora conheça o processo.
+B) Como conhece o processo, o operador interpreta os alertas.
+C) O operador interpreta os alertas para que conheça o processo.
+D) O operador interpreta os alertas, mas conhece o processo.
+E) Caso conheça o processo, o operador interpretou os alertas.
+= B
+> "Pois" (explicação/causa) = "como" no início da frase (causal). Embora (concessão), para que (finalidade), mas (oposição) e caso (condição) mudam o sentido.

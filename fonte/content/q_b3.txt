@@ -1,0 +1,310 @@
+#B3-01|B3|Controle de processo|Noções de controle de processo
+Em um sistema de controle em malha fechada (realimentação), o controlador
+A) atua sem medir a variável controlada, apenas com base no set point.
+B) compara o valor medido da variável controlada com o set point e atua sobre a variável manipulada para reduzir o erro.
+C) mede apenas as perturbações, antes que elas afetem o processo.
+D) mantém a válvula de controle sempre em posição fixa.
+E) dispensa o uso de transmissor e de elemento final de controle.
+= B
+> Malha fechada = feedback: mede a PV, calcula erro (SP − PV) e corrige a MV. Malha aberta não mede a saída. Medir a perturbação antes = feedforward.
+
+#B3-02|B3|Controle de processo|Noções de controle de processo
+Em um controlador PID, a ação de controle responsável por eliminar o erro em regime permanente (offset) deixado pela ação proporcional pura é a ação
+A) proporcional
+B) integral
+C) derivativa
+D) liga-desliga (on-off)
+E) feedforward
+= B
+> Integral (I) acumula o erro no tempo e só para quando o erro zera → elimina o offset. Proporcional (P) sozinha deixa offset. Derivativa (D) antecipa, atua na taxa de variação do erro.
+
+#B3-03|B3|Instrumentação|Transmissão e transmissores
+Um transmissor eletrônico de temperatura, com sinal de saída de 4 a 20 mA, está calibrado para a faixa de 0 °C a 200 °C.
+Quando a temperatura medida for 100 °C, o sinal de saída, em mA, será
+A) 8
+B) 10
+C) 12
+D) 14
+E) 16
+= C
+> 100 °C = 50% da faixa. Sinal = 4 + 0,5 × (20 − 4) = 4 + 8 = 12 mA. Fórmula: S = Smín + (%) × span. (Em 2017 caiu a mesma lógica com 0,2–1,0 bar.)
+
+#B3-04|B3|Equipamentos de processo|Bombas centrífugas e alternativas
+Em bombas centrífugas, o fenômeno da cavitação, que provoca ruído, vibração e erosão no impelidor, ocorre quando
+A) o NPSH disponível é menor que o NPSH requerido pela bomba.
+B) o NPSH disponível é maior que o NPSH requerido pela bomba.
+C) a bomba opera com a válvula de descarga totalmente aberta e o líquido subresfriado.
+D) a pressão na sucção é muito superior à pressão de vapor do líquido.
+E) a temperatura do líquido bombeado é reduzida.
+= A
+> Cavitação: a pressão na sucção cai abaixo da pressão de vapor, formam-se bolhas que implodem. Para evitar: NPSHd > NPSHr (com margem). Aquecer o líquido ou estrangular a sucção favorece a cavitação.
+
+#B3-05|B3|Equipamentos de processo|Permutadores casco e tubo
+Em trocadores de calor do tipo casco e tubo, um critério usual de alocação de fluidos é que
+A) o fluido mais sujo (com tendência a incrustação) passe pelos tubos, que são mais fáceis de limpar.
+B) o fluido de maior pressão passe pelo casco, para reduzir a espessura do casco.
+C) o fluido corrosivo passe pelo casco, poupando os tubos.
+D) os dois fluidos escoem sempre em paralelo (concorrente), que é o arranjo de maior eficiência.
+E) o vapor de aquecimento sempre passe pelos tubos.
+= A
+> Tubos: fluido sujo, corrosivo e de alta pressão (é mais barato fazer tubo resistente do que casco). O arranjo em CONTRACORRENTE é o mais eficiente (maior MLDT).
+
+#B3-06|B3|Equipamentos de processo|Tubulações, válvulas e acessórios
+Nas tubulações industriais, a válvula indicada para impedir o retorno do fluxo (refluxo), atuando automaticamente pela própria pressão do fluido, é a válvula
+A) gaveta
+B) globo
+C) de retenção
+D) borboleta
+E) agulha
+= C
+> Retenção (check valve): permite fluxo num só sentido, sem acionamento externo — usada na descarga de bombas. Gaveta: bloqueio (todo aberto/todo fechado). Globo e agulha: regulagem.
+
+#B3-07|B3|Operações unitárias|Noções de operações unitárias
+A operação unitária de separação de uma mistura líquida em frações, baseada na diferença de volatilidade (pontos de ebulição) dos componentes, é a
+A) filtração
+B) decantação
+C) destilação
+D) centrifugação
+E) absorção
+= C
+> Destilação: separa líquidos pela volatilidade — base do refino de petróleo. Filtração, decantação, centrifugação: sólido-líquido. Absorção: gás → líquido.
+
+#B3-08|B3|Mecânica dos fluidos|Mecânica dos fluidos
+Um líquido incompressível escoa em regime permanente por uma tubulação que sofre uma redução, passando o diâmetro interno de D para D/2.
+A velocidade do líquido no trecho de menor diâmetro, em relação à do trecho maior, fica
+A) reduzida à metade
+B) igual
+C) duas vezes maior
+D) quatro vezes maior
+E) oito vezes maior
+= D
+> Continuidade: A1v1 = A2v2. A ∝ D². Metade do diâmetro → área ÷ 4 → velocidade × 4.
+
+#B3-09|B3|Mecânica dos fluidos|Mecânica dos fluidos
+O número de Reynolds é utilizado para caracterizar o regime de escoamento em tubulações.
+Para escoamento em tubos, considera-se usualmente que o regime é laminar quando o número de Reynolds é
+A) menor que cerca de 2.000
+B) entre 10.000 e 100.000
+C) maior que 4.000
+D) igual a zero
+E) negativo
+= A
+> Re = ρvD/μ. Re < ~2.000 (ou 2.300): laminar; 2.000–4.000: transição; > 4.000: turbulento (partículas com movimento aleatório transversal — caiu em 2017).
+
+#B3-10|B3|SMS|Segurança, meio ambiente e saúde
+Em um princípio de incêndio em um painel elétrico energizado (classe C), o agente extintor adequado é o
+A) água pressurizada
+B) espuma mecânica
+C) dióxido de carbono (CO2)
+D) água em jato pleno
+E) areia molhada
+= C
+> Classe C (equipamento energizado) exige agente não condutor: CO2 ou pó químico. Água e espuma conduzem eletricidade. A: sólidos comuns; B: líquidos inflamáveis; D: metais pirofóricos.
+
+#B3-11|B3|Controle de processo|Noções de controle de processo
+Em uma malha de controle de vazão típica de uma planta de processo, o elemento final de controle mais comum é o(a)
+A) placa de orifício
+B) transmissor de pressão diferencial
+C) controlador indicador de vazão
+D) válvula de controle
+E) registrador
+= D
+> Malha: sensor/elemento primário (placa de orifício) → transmissor → controlador → ELEMENTO FINAL (válvula de controle), que atua sobre a variável manipulada.
+
+#B3-12|B3|Controle de processo|Noções de controle de processo
+A banda proporcional (BP) de um controlador está relacionada ao ganho proporcional (Kc) pela expressão BP(%) = 100/Kc.
+Para um ganho Kc = 2, a banda proporcional, em %, vale
+A) 2
+B) 20
+C) 50
+D) 100
+E) 200
+= C
+> BP = 100/2 = 50%. Quanto MAIOR o ganho, MENOR a banda proporcional (controle mais agressivo).
+
+#B3-13|B3|Instrumentação|Transmissão e transmissores
+Um transmissor pneumático padrão trabalha com sinal de 3 a 15 psi.
+Quando a variável medida estiver em 50% da faixa calibrada, o sinal de saída, em psi, será
+A) 6
+B) 7,5
+C) 9
+D) 12
+E) 15
+= C
+> 3 + 0,5 × (15 − 3) = 3 + 6 = 9 psi. Outros padrões: 0,2–1,0 kgf/cm² (ou bar) e 4–20 mA.
+
+#B3-14|B3|Equipamentos de processo|Bombas centrífugas e alternativas
+As bombas alternativas (de êmbolo ou pistão) são bombas de deslocamento positivo.
+Uma característica dessas bombas é
+A) a vazão depender fortemente da pressão de descarga, como nas centrífugas.
+B) a vazão ser praticamente independente da pressão de descarga, exigindo válvula de alívio de segurança na descarga.
+C) poderem operar com a válvula de descarga fechada sem risco.
+D) não possuírem válvulas de sucção e descarga.
+E) serem indicadas para grandes vazões com baixas pressões.
+= B
+> Deslocamento positivo: cada ciclo desloca um volume fixo → vazão quase constante; com descarga bloqueada a pressão sobe até romper algo → exige PSV. Indicadas para altas pressões e baixas vazões. Possuem válvulas de sucção/descarga que separam entrada e saída.
+
+#B3-15|B3|Equipamentos de processo|Bombas centrífugas e alternativas
+Na associação de bombas centrífugas idênticas,
+A) em série, somam-se as vazões, para a mesma altura manométrica.
+B) em paralelo, somam-se as alturas manométricas, para a mesma vazão.
+C) em série, somam-se as alturas manométricas, para a mesma vazão.
+D) em paralelo, a vazão total é sempre igual à de uma bomba isolada.
+E) em série, a altura total é sempre igual à de uma bomba isolada.
+= C
+> SÉRIE: mesma vazão, alturas se somam (para vencer grandes alturas/pressões). PARALELO: mesma altura, vazões se somam (para grandes vazões).
+
+#B3-16|B3|Equipamentos de processo|Tubulações, válvulas e acessórios
+Em linhas de vapor, o acessório responsável por remover automaticamente o condensado, sem permitir a saída do vapor, é o
+A) filtro Y
+B) purgador
+C) visor de fluxo
+D) flange cego
+E) junta de expansão
+= B
+> Purgador (steam trap): elimina condensado e ar, retendo o vapor. Junta de expansão absorve dilatação térmica. Flange cego fecha extremidade. Filtro Y retém sólidos.
+
+#B3-17|B3|Operações unitárias|Noções de operações unitárias
+A operação unitária em que um componente de uma mistura gasosa é transferido para um líquido no qual é solúvel, como na remoção de H2S de gás natural com soluções de aminas, denomina-se
+A) destilação
+B) absorção
+C) adsorção
+D) evaporação
+E) cristalização
+= B
+> ABsorção: gás se dissolve no volume de um LÍQUIDO. ADsorção: molécula fica retida na SUPERFÍCIE de um sólido (carvão ativado, peneira molecular). Pegadinha clássica.
+
+#B3-18|B3|Mecânica dos fluidos|Mecânica dos fluidos
+Em um tubo de Venturi, o escoamento de um fluido ideal passa por uma garganta (seção estreita).
+De acordo com a equação de Bernoulli, na garganta
+A) a velocidade diminui e a pressão aumenta.
+B) a velocidade aumenta e a pressão diminui.
+C) a velocidade e a pressão aumentam.
+D) a velocidade e a pressão diminuem.
+E) a velocidade e a pressão não se alteram.
+= B
+> Continuidade: área menor → velocidade maior. Bernoulli: energia total constante → se a energia cinética aumenta, a pressão diminui. É o princípio de medidores de vazão por ΔP.
+
+#B3-19|B3|Mecânica dos fluidos|Mecânica dos fluidos
+Sobre a perda de carga distribuída no escoamento em tubulações, é correto afirmar que ela
+A) diminui com o aumento da velocidade do fluido.
+B) aumenta com o aumento do diâmetro da tubulação.
+C) aumenta com o comprimento da tubulação e com a rugosidade da parede.
+D) independe da viscosidade do fluido.
+E) só ocorre em escoamentos laminares.
+= C
+> Darcy-Weisbach: hf = f·(L/D)·(v²/2g). Aumenta com L, v e rugosidade; diminui com o diâmetro. Acessórios (curvas, válvulas) causam perda de carga LOCALIZADA.
+
+#B3-20|B3|SMS|Segurança, meio ambiente e saúde
+De acordo com a NR-6, que trata dos Equipamentos de Proteção Individual (EPI), cabe ao empregador
+A) cobrar do empregado o valor do EPI fornecido.
+B) fornecer gratuitamente ao empregado o EPI adequado ao risco, com Certificado de Aprovação (CA).
+C) permitir que o empregado escolha usar ou não o EPI.
+D) fornecer EPI apenas quando houver acidente registrado.
+E) substituir o EPI somente a cada cinco anos.
+= B
+> NR-6: o EPI deve ser fornecido GRATUITAMENTE, adequado ao risco, em perfeito estado, com CA. O empregador exige o uso, treina e substitui quando danificado. O empregado deve usar e conservar.
+
+#B3-21|B3|Controle de processo|Noções de controle de processo
+A estratégia de controle que mede uma perturbação do processo e atua corretivamente antes que essa perturbação afete a variável controlada é denominada controle
+A) por realimentação (feedback)
+B) antecipatório (feedforward)
+C) liga-desliga
+D) em malha aberta manual
+E) proporcional puro
+= B
+> Feedforward: mede o distúrbio (ex.: vazão de carga) e corrige antes. Feedback só corrige depois que o erro aparece. Na prática, combina-se feedforward + feedback.
+
+#B3-22|B3|Instrumentação|Elementos finais de controle
+A válvula de controle de combustível de um forno deve, por segurança, fechar caso haja falha no suprimento de ar de instrumento.
+Essa válvula deve ser do tipo
+A) ar para fechar (falha-abre)
+B) ar para abrir (falha-fecha)
+C) manual, sem atuador
+D) de retenção
+E) de alívio
+= B
+> Ar-para-abrir = falha-fecha (FC): sem ar, a mola fecha a válvula → corta o combustível → condição segura. Água de resfriamento de um reator, ao contrário, costuma ser falha-abre.
+
+#B3-23|B3|Instrumentação|Medição de vazão
+Na medição de vazão por placa de orifício, a relação entre a vazão volumétrica Q e o diferencial de pressão ΔP medido através da placa é
+A) Q proporcional a ΔP
+B) Q proporcional a ΔP²
+C) Q proporcional a √ΔP
+D) Q inversamente proporcional a ΔP
+E) Q independente de ΔP
+= C
+> ΔP ∝ v² → Q ∝ √ΔP. Por isso transmissores de ΔP para vazão usam extrator de raiz quadrada. Se ΔP quadruplica, a vazão dobra.
+
+#B3-24|B3|Instrumentação|Medição de nível
+O nível de um tanque aberto contendo um líquido de densidade 900 kg/m³ é medido por um transmissor de pressão instalado na base. O transmissor indica 9.000 Pa (pressão manométrica). Considere g = 10 m/s².
+O nível do líquido, em metros, é
+A) 0,10
+B) 0,90
+C) 1,0
+D) 9,0
+E) 10
+= C
+> p = ρgh → h = p/(ρg) = 9.000/(900 × 10) = 1,0 m.
+
+#B3-25|B3|Operações unitárias|Noções de processos de refino
+Na destilação atmosférica do petróleo, as frações são retiradas em diferentes alturas da torre.
+A fração de menor faixa de temperatura de ebulição, retirada no topo, é o(a)
+A) óleo diesel
+B) querosene
+C) GLP (gás liquefeito de petróleo)
+D) resíduo atmosférico
+E) gasóleo
+= C
+> Do topo para o fundo (mais leve → mais pesado): gases/GLP, nafta (gasolina), querosene, diesel, gasóleo, resíduo atmosférico (vai para a destilação a vácuo).
+
+#B3-26|B3|Operações unitárias|Noções de processos de refino
+O processo de refino que converte frações pesadas, como o gasóleo, em frações mais leves e de maior valor, como gasolina e GLP, utilizando catalisador em leito fluidizado, é o
+A) hidrotratamento
+B) craqueamento catalítico fluido (FCC)
+C) reforma catalítica
+D) destilação a vácuo
+E) dessalgação
+= B
+> FCC: "quebra" moléculas grandes em menores (gasolina, GLP). Hidrotratamento remove S e N. Reforma catalítica aumenta octanagem da nafta. Dessalgação remove sais da carga.
+
+#B3-27|B3|Equipamentos de processo|Permutadores casco e tubo
+Nos trocadores de calor casco e tubo, as chicanas (defletores) instaladas no lado do casco têm como funções principais
+A) eliminar a necessidade de espelhos.
+B) direcionar o escoamento e aumentar a turbulência no casco, melhorando a troca térmica, além de suportar os tubos.
+C) reduzir a perda de carga no casco a zero.
+D) separar o fluido dos tubos do fluido do casco.
+E) permitir a dilatação do casco.
+= B
+> Chicanas forçam o fluido a cruzar o feixe várias vezes (mais turbulência, maior coeficiente de troca) e sustentam os tubos (evitam vibração). Quem separa os fluidos são os espelhos e os próprios tubos.
+
+#B3-28|B3|Instrumentação|Medição de pressão
+Um manômetro instalado em um vaso indica 3,0 bar. A pressão atmosférica local é de 1,0 bar.
+A pressão absoluta no interior do vaso, em bar, é
+A) 1,0
+B) 2,0
+C) 3,0
+D) 4,0
+E) 6,0
+= D
+> P_abs = P_man + P_atm = 3 + 1 = 4 bar. Manômetros indicam pressão relativa (manométrica). Vácuo = pressão abaixo da atmosférica.
+
+#B3-29|B3|SMS|Segurança, meio ambiente e saúde
+A Norma Regulamentadora que estabelece requisitos para a gestão da integridade estrutural de caldeiras a vapor, vasos de pressão e suas tubulações de interligação é a
+A) NR-10
+B) NR-13
+C) NR-20
+D) NR-33
+E) NR-35
+= B
+> NR-10: eletricidade; NR-13: caldeiras e vasos de pressão; NR-20: inflamáveis e combustíveis; NR-33: espaços confinados; NR-35: trabalho em altura.
+
+#B3-30|B3|SMS|Segurança, meio ambiente e saúde
+O método de extinção de incêndio que consiste em impedir o contato do combustível com o oxigênio do ar, como ao cobrir com espuma um tanque de líquido inflamável em chamas, é denominado
+A) resfriamento
+B) abafamento
+C) isolamento (retirada do material)
+D) quebra da reação em cadeia
+E) diluição do combustível
+= B
+> Tetraedro do fogo: combustível, comburente (O2), calor e reação em cadeia. Abafamento retira o comburente; resfriamento retira o calor (água); isolamento retira o combustível; quebra da reação em cadeia: pó químico, halogenados.

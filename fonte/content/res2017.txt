@@ -1,0 +1,120 @@
+#1|Português|Interpretação (definição no texto)|C|ok
+Procure a frase com estrutura de definição ("X é ..."): "A energia eólica é a energia gerada pela força do vento, ou seja, é a força capaz de transformar a energia do vento em energia aproveitável." As demais falam de energia em geral, de fontes alternativas, de impacto ou de tendência.
+#2|Português|Vírgula: adjunto adverbial deslocado|B|ok
+"Desde o início da vida em sociedade," é uma circunstância de tempo anteposta ao sujeito, mesma justificativa de "Atualmente,". Em A a vírgula separa predicativos; em C, um aposto/explicação; em D e E não há adjunto deslocado no início.
+#3|Português|Crase|D|ok
+"Vieram à América": vir A + A América. Erros: "à ponto" (palavra masculina), "à partir" (verbo), "à cada" (pronome indefinido), "bombear à água" (objeto direto, sem preposição).
+#4|Português|Hífen (verbo + substantivo)|A|ok
+porta-retrato, quebra-mar e bate-estacas têm o 1º elemento verbal (portar, quebrar, bater). Em C, "guarda-chuva" sim, mas "primeiro-ministro" e "decreto-lei" não. As demais misturam prefixos (semi, super, hiper, auto) e advérbios.
+#5|Português|Colocação pronominal|D|ok
+"Se as fontes ... se esgotarem": a conjunção "se" atrai o pronome (próclise). Nas outras, há palavra atrativa e o pronome foi posto depois do verbo: caso, nunca, quando, sempre → todas exigiam próclise.
+#6|Português|Referência pronominal|C|ok
+"reservando-os": o pronome "os" retoma "combustíveis fósseis". Em B o "que" retoma "fontes de energia alternativas" (não só "alternativas"); em D, "dejetos"; em E, "hélices".
+#7|Português|Porquês|C|ok
+"o porquê da necessidade": substantivo, antecedido de artigo. Correções: A "o porquê"; B "porque" (causa); D "por que" (meio da frase); E "porque" (explicação).
+#8|Português|Concordância com SE apassivador|E|ok
+"exigem-se a ausência ... e o baixo impacto": voz passiva sintética com sujeito composto → plural. A: "atribui-se a tarefa"; B: "assiste-se a" (VTI → singular); C: "aplica-se uma legislação"; D: "destina-se uma penalização".
+#9|Português|Regência + pronome relativo|B|ok
+"A força cinética a que os pesquisadores se referem": referir-se A. Nas demais, os verbos (possuir, mencionar, desempenhar, relacionar) são transitivos diretos, sem preposição antes do "que".
+#10|Português|Conectivos|E|ok
+A 2ª frase explica por que a energia eólica já é realidade → relação causal/explicativa: "porque".
+#11|Matemática|Conjuntos (nº de subconjuntos)|C|ok
+2^p / 2^q = 32 = 2^5 → p − q = 5. Com p + q = 13: p = 9, q = 4. Produto pq = 36.
+#12|Matemática|Equação logarítmica|E|ok
+kx = (x + 3)² com x > 0 → x² + (6 − k)x + 9 = 0. Para uma única raiz: Δ = 0 → (6 − k)² = 36 → k = 0 ou k = 12. Com k = 12, x = 3 (válido). Para k > 12 surgem duas raízes positivas. Maior k = 12.
+#13|Matemática|Equação exponencial (aᵇ = 1)|D|ok
+Considerando a base x² − 5x + 5 e o expoente x² − 4x − 60 (o sinal "+5" ficou ilegível na extração; confira no PDF). Casos: expoente 0 → x = 10 ou x = −6 (base ≠ 0 ✓); base 1 → x = 1 ou x = 4; base −1 com expoente par → x = 2 (expoente −64, par ✓) e x = 3 (expoente −63, ímpar ✗). Total: 5 valores.
+#14|Matemática|Combinatória com restrição|D|ok
+Casos (50 = a, 100 = b, 200 = c; até R$ 400): aaa 1; aab 3×4 = 12; abb 3×6 = 18; bbb 4; aac 3×4 = 12; abc 3×4×4 = 48; bbc 6×4 = 24. Soma = 119.
+#15|Matemática|PG (termo a partir da soma)|A|provavel
+A fórmula da soma ficou fragmentada na extração; lida como Sₙ = (3^(n+4) − 81)/(2·3ⁿ): S1 = 27, S2 = 36, S3 = 39, S4 = 40 → a4 = S4 − S3 = 1 (PG 27, 9, 3, 1, razão 1/3). Confira o enunciado no PDF.
+#16|Matemática|Determinante de Vandermonde|E|provavel
+Linhas (1,1,1), (m,n,p), (m²,n²,p²) com ímpares consecutivos: det A = (n − m)(p − m)(p − n) = 2·4·2 = 16. A expressão pedida ficou ilegível na extração; lida como det A + √det A + ⁴√det A = 16 + 4 + 2 = 22. Confira no PDF.
+#17|Matemática|Geometria espacial|C|ok
+V cilindro = π·7²·24 = 1176π; V cone = 392π. O triângulo de catetos 7 e 24 (hipotenusa 25) tem raio inscrito r = (7 + 24 − 25)/2 = 3 → esfera de raio 3: V = 36π. Resultado: 1176π − 392π − 36π = 748π.
+#18|Matemática|Geometria plana (triângulo equilátero)|B|figura
+Depende da figura. Com a leitura mais provável (arame C→A→B→D, com C ponto médio de BD): lado 2 cm, A(1, √3), D(4, 0) → AD = √(9 + 3) = 2√3. Confira a figura no PDF.
+#19|Matemática|Geometria analítica (reta perpendicular)|A|ok
+m(BC) = (0 − 1)/(6 − 1) = −1/5 → altura: m = 5, passando por A(3,4): y − 4 = 5(x − 3) → y = 5x − 11.
+#20|Matemática|Porcentagem|B|ok
+10 → +25% = 12,50 → +20% = 15,00. Preço final 5,00 → desconto de R$ 10,00.
+#21|Bloco 1|Termodinâmica: entalpia|E|ok
+Vaso rígido: W = 0 → ΔU = Q = −895 kJ. ΔH = ΔU + VΔP = −895 + 3 × (−0,2 × 10⁵) J = −895 − 60 = −955 kJ.
+#22|Bloco 1|Natureza elétrica da matéria|C|ok
+O cobre tem 1 elétron na camada mais externa (4s¹), fracamente ligado, o que facilita a condução. Átomos neutros têm nº de elétrons = nº de prótons.
+#23|Bloco 1|Estequiometria: reagente limitante|C|ok
+P4: 12,4/123,9 = 0,10 mol (precisaria de 0,60 mol de Cl2). Cl2: 30/70,9 = 0,423 mol → limitante. PCl3 = 0,423 × 4/6 = 0,282 mol × 137,3 ≈ 38,7 g → alternativa mais próxima: 38,4.
+#24|Bloco 1|Soluções: concentração e diluição|C|ok
+10/84 = 0,119 mol em 0,250 L → 0,48 mol/L. Diluição de 25 para 100 mL (fator 4) → 0,12 mol/L.
+#25|Bloco 1|Polímeros|B|ok
+PCL tem grupos –COO– na cadeia → poliéster. ABS é formado por três monômeros diferentes → copolímero.
+#26|Bloco 1|Funções inorgânicas|E|ok
+Al2O3 é óxido anfótero e Al2(SO4)3 é sal. Al2(SO4)3 não é óxido; H2SO4 é ácido forte e se ioniza; Al2O3 não é sal.
+#27|Bloco 1|Óxido-redução: agente oxidante|D|ok
+I: Fe (+3 → 0) reduz → oxidante = Fe2O3. II: H (+1 → 0) reduz → oxidante = H2O. III: Cl (0 → −1) reduz → oxidante = Cl2.
+#28|Bloco 1|Hidrocarbonetos (classificação por figura)||figura
+As estruturas estão em figura (desenho em bastão), que não aparece na extração de texto. Método: conte duplas/triplas e verifique se há anel. Uma dupla = alceno; duas duplas = alcadieno; tripla = alcino; anel só com simples = ciclano; anel com dupla = cicleno; anel benzênico = aromático. Resolva olhando o PDF.
+#29|Bloco 1|Leis de Newton (sistema com contrapeso)|A|ok
+Massa que desce: cabine + saco = 55 kg; contrapeso = 25 kg. a = (550 − 250)/80 = 3,75 m/s². No contrapeso (sobe): T − 250 = 25 × 3,75 → T ≈ 344 N.
+#30|Bloco 1|Eletrônica: LEDs|B|provavel
+O LED verde está ligado entre dois pontos de mesmo potencial (ambos C) e, por isso, nunca acende. Ligá-lo com seu resistor entre B e C cria diferença de potencial. Com fonte alternada, inverter polaridade não resolveria (cada LED conduz em meio ciclo). Confira a figura no PDF.
+#31|Bloco 1|Circuitos (resistor em série)|B|ok
+i = P/U = 15/9 ≈ 1,667 A. R = (30 − 9)/1,667 ≈ 12,6 Ω.
+#32|Bloco 1|Eletrostática (linhas de campo)||figura
+Depende da figura: linhas saindo = carga positiva; chegando = negativa; mais linhas = maior módulo. Os símbolos de comparação (>, <) também se perderam na extração. Resolva no PDF.
+#33|Bloco 1|Indução eletromagnética||figura
+Gráficos em figura. Raciocínio: aproximação do ímã → fluxo aumenta → pulso de tensão; ao sair, fluxo diminui → pulso de sinal oposto. Escolha o gráfico com dois pulsos de sinais opostos.
+#34|Bloco 1|Instrumentação: termopar|B|ok
+Termopar: circuito com dois metais diferentes unidos nas extremidades (efeito Seebeck).
+#35|Bloco 1|Estequiometria com mistura|B|ok
+O2: 0,175 mol → KClO3 = 0,1167 mol = 14,35 g, formando 8,75 g de KCl. KCl inicial = 25,0 − 8,75 = 16,25 g. Mistura = 14,35 + 16,25 ≈ 30,6 g.
+#36|Bloco 1|Equilíbrio: cálculo de Kc|A|ok
+Q = 1 < 25 → avança. (1 + x)²/(1 − x)² = 25 → (1 + x)/(1 − x) = 5 → x = 2/3. [SO3] = 1,66 mol/L.
+#37|Bloco 1|Mol / dispersões|C|ok
+5 × 10⁻³ L × 10⁻⁶ mol/L = 5 × 10⁻⁹ mol de Au × 6 × 10²³ = 3 × 10¹⁵ átomos ÷ 100 = 3 × 10¹³ nanopartículas.
+#38|Bloco 1|Equilíbrio: Le Chatelier|E|ok
+Aquecer reduz a solubilidade do CO2 → menos H2CO3 e H⁺ → pH aumenta. A: mais CO2 aumenta HCO3⁻. B: H⁺ desloca para a esquerda e libera CO2(g). C: NaOH consome H⁺ e aumenta HCO3⁻. D: menos pressão de CO2 aumenta o pH.
+#39|Bloco 1|Kps: precipitação seletiva|D|ok
+CaSO4 começa a precipitar com [SO4²⁻] = 10⁻⁵/10⁻² = 10⁻³. Então [Ba²⁺] = 10⁻¹⁰/10⁻³ = 10⁻⁷ mol/L.
+#40|Bloco 1|Metrologia: paquímetro||figura
+A leitura depende da imagem do paquímetro. Método: valor da escala fixa antes do zero do nônio + (traço coincidente × 0,05 mm). Resolva no PDF.
+#41|Bloco 2|Radiação eletromagnética|E|ok
+λ1 = 638 nm > λ2 = 510 nm → menor frequência, menor energia, menor número de onda, desloca-se para o vermelho → MAIOR período (T = 1/f).
+#42|Bloco 2|Termoquímica|D|ok
+−7.500 kJ por 2 mol. 30.000 kJ → 8 mol × 92 g = 736 g ÷ 0,87 g/mL ≈ 846 mL ≈ 0,85 L.
+#43|Bloco 2|Vaporização (flash) em válvula||provavel
+Se a pressão de vapor do líquido for MAIOR que a pressão após a válvula (Pv(T0) > 0,7·P0), ocorre vaporização parcial e grande redução de temperatura. Os símbolos (> ou <) das alternativas A e B se perderam na extração: marque a que diz "redução elevada de temperatura, se Pv(T0) > 0,7 P0".
+#44|Bloco 2|Máquinas térmicas (figura)||figura
+Depende do diagrama. Pelo enunciado do PDF, identifique: compressores (setas de trabalho entrando), trocadores intermediários e evaporador/condensador. Resolva no PDF (ver Apostila 05, item 7).
+#45|Bloco 2|Energia no transporte de sólidos||figura
+Depende da figura. O líquido realiza trabalho sobre o sólido; para subir 5 m sem variação de diâmetro, a energia mecânica do sólido não se conserva por si só. Resolva no PDF.
+#46|Bloco 2|Bomba de calor em coluna de destilação||figura
+Depende da figura. Ideia central: a bomba de calor leva o calor do vapor de topo (mais frio) ao refervedor (mais quente); o compressor eleva a pressão e a temperatura do vapor de topo, tornando isso possível. Resolva no PDF.
+#47|Bloco 2|Escalas de temperatura|D|ok
+(20,150 − 20,000)/(20,500 − 20,000) = 0,30 → 30,0 °X.
+#48|Bloco 2|Hidrostática: empuxo|B|ok
+Velocidade constante → E = P. 1000 × (0,08 + V) × 10 = 2000 → V = 0,12 m³ = 12,0 × 10⁻² m³.
+#49|Bloco 2|Estática|A|ok
+Tração = peso da carga = 500 N. Atrito no homem = componente horizontal: 500 × cos 53° = 300 N.
+#50|Bloco 2|Gases: n ∝ PV/T|A|ok
+n2/n1 = (P2/P1)·(T1/T2) = 6 × 300/330 ≈ 5,45.
+#51|Bloco 3|SMS: mapa de risco|E|ok
+Acidente = azul (eletricidade é exemplo). Físico é verde; químico, vermelho; biológico, marrom; ergonômico, amarelo; arranjo físico inadequado é risco de acidente.
+#52|Bloco 3|SMS: EPC|B|ok
+Ducha lava-olhos protege qualquer pessoa no local → EPC. Os demais são EPI.
+#53|Bloco 3|Controle de coluna (inundação)||figura
+Depende do fluxograma (posição de TC, LC e FC). Raciocínio: na inundação o líquido se acumula na coluna; identifique qual corrente o controlador de nível manipula e se ela aumenta ou diminui. Resolva no PDF.
+#54|Bloco 3|Diagrama de blocos de controle||figura
+A variável manipulada é o sinal que sai do elemento final de controle e entra no processo; a controlada é a saída do processo (que vai à medição). Identifique os números na figura do PDF.
+#55|Bloco 3|Transmissor pneumático|D|ok
+Faixa 20–120 °C. A 80 °C: (80 − 20)/100 = 60% → 0,2 + 0,6 × 0,8 = 0,68 bar.
+#56|Bloco 3|Permutador de espelho fixo|C|ok
+Espelhos soldados ao casco → não há juntas de vedação internas. O feixe não é removível e o exterior dos tubos não pode ser limpo mecanicamente; o número de passes nos tubos não é limitado por isso.
+#57|Bloco 3|Válvulas|B|provavel
+O disco giratório biconvexo (lenticular) que gira sobre um eixo caracteriza a válvula borboleta, usada em linhas de sucção de grande diâmetro por ter baixa perda de carga. Confira o gabarito oficial.
+#58|Bloco 3|Bombas alternativas|E|ok
+Nas bombas alternativas de êmbolo, as válvulas de sucção e de descarga separam fisicamente a entrada da saída (deslocamento positivo). Nas centrífugas há comunicação contínua entre sucção e descarga.
+#59|Bloco 3|Regime turbulento|D|ok
+Movimento aleatório macroscópico com componentes transversais de velocidade = escoamento turbulento.
+#60|Bloco 3|Condição de não escorregamento|E|ok
+A velocidade nula na parede ocorre em todo escoamento viscoso (fluidos reais). Fluidos ideais (invíscidos) "escorregam" na parede.

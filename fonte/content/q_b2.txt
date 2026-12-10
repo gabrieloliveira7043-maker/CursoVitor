@@ -1,0 +1,333 @@
+#B2-01|B2|Física|Estática, cinemática e dinâmica
+Um veículo parte do repouso em movimento retilíneo uniformemente variado com aceleração de 2,0 m/s².
+Após 5,0 s, sua velocidade e a distância percorrida são, respectivamente,
+A) 5,0 m/s e 12,5 m
+B) 10 m/s e 25 m
+C) 10 m/s e 50 m
+D) 20 m/s e 25 m
+E) 20 m/s e 50 m
+= B
+> v = v0 + at = 0 + 2×5 = 10 m/s. s = at²/2 = 2×25/2 = 25 m.
+
+#B2-02|B2|Física|Conservação de energia mecânica
+Uma peça cai, a partir do repouso, de uma plataforma a 5,0 m de altura. Despreze a resistência do ar e considere g = 10 m/s².
+A velocidade da peça imediatamente antes de tocar o chão, em m/s, é
+A) 5,0
+B) 7,1
+C) 10
+D) 25
+E) 50
+= C
+> mgh = mv²/2 → v = √(2gh) = √(2×10×5) = √100 = 10 m/s. A massa não importa.
+
+#B2-03|B2|Física|Hidrostática
+Um mergulhador está a 10 m de profundidade em um tanque de água (densidade 1.000 kg/m³), cuja superfície está sujeita à pressão atmosférica de 1,0 × 10^5 Pa. Considere g = 10 m/s².
+A pressão absoluta sobre o mergulhador, em Pa, é
+A) 1,0 × 10^4
+B) 1,0 × 10^5
+C) 1,1 × 10^5
+D) 2,0 × 10^5
+E) 1,0 × 10^6
+= D
+> Stevin: p = p_atm + ρgh = 10^5 + 1000×10×10 = 10^5 + 10^5 = 2,0×10^5 Pa. Regra prática: cada 10 m de água ≈ 1 atm.
+
+#B2-04|B2|Física|Hidrostática
+Um bloco maciço de madeira, de densidade 800 kg/m³, flutua em equilíbrio na água (densidade 1.000 kg/m³).
+A fração do volume do bloco que fica submersa é
+A) 20%
+B) 25%
+C) 50%
+D) 80%
+E) 100%
+= D
+> Flutuação: Empuxo = Peso → ρ_água·V_sub·g = ρ_bloco·V·g → V_sub/V = 800/1000 = 0,8 = 80%.
+
+#B2-05|B2|Física|Escalas de temperatura
+Um processo opera a 50 °C.
+Essa temperatura corresponde, nas escalas Fahrenheit e Kelvin, respectivamente, a
+A) 90 °F e 223 K
+B) 122 °F e 323 K
+C) 122 °F e 223 K
+D) 82 °F e 323 K
+E) 58 °F e 373 K
+= B
+> C/5 = (F − 32)/9 → 50/5 = (F − 32)/9 → F = 122 °F. K = C + 273 = 323 K.
+
+#B2-06|B2|Física|Estudo dos gases
+Um gás ideal ocupa 6,0 L a 2,0 atm. Ele é comprimido isotermicamente até a pressão de 3,0 atm.
+O novo volume do gás, em litros, é
+A) 2,0
+B) 3,0
+C) 4,0
+D) 9,0
+E) 12
+= C
+> Isotérmica (Boyle): P1V1 = P2V2 → 2 × 6 = 3 × V2 → V2 = 4 L.
+
+#B2-07|B2|Física|Propriedades e processos térmicos
+Deseja-se aquecer 500 g de água de 20 °C até 80 °C.
+A quantidade de calor necessária, em kcal, é
+Dado: calor específico da água = 1,0 cal/(g·°C)
+A) 10
+B) 25
+C) 30
+D) 40
+E) 50
+= C
+> Q = m·c·ΔT = 500 × 1 × 60 = 30.000 cal = 30 kcal.
+
+#B2-08|B2|Física|Máquinas térmicas e processos naturais
+Uma máquina térmica ideal opera segundo o ciclo de Carnot entre uma fonte quente a 600 K e uma fonte fria a 300 K.
+O rendimento dessa máquina é
+A) 25%
+B) 33%
+C) 50%
+D) 67%
+E) 100%
+= C
+> η = 1 − Tf/Tq = 1 − 300/600 = 0,5 = 50%. Temperaturas SEMPRE em kelvin. Nenhuma máquina real atinge 100% (2ª Lei).
+
+#B2-09|B2|Química|Termoquímica
+Considere as equações termoquímicas:
+I. C(s) + O2(g) → CO2(g)   ΔH = −394 kJ
+II. CO(g) + ½ O2(g) → CO2(g)   ΔH = −283 kJ
+Pela Lei de Hess, a entalpia da reação C(s) + ½ O2(g) → CO(g), em kJ, é
+A) −677
+B) −394
+C) −283
+D) −111
+E) +111
+= D
+> Mantém I e inverte II: CO2 → CO + ½O2 (ΔH = +283). Somando: ΔH = −394 + 283 = −111 kJ.
+
+#B2-10|B2|Física|Radiação eletromagnética
+As radiações eletromagnéticas diferem entre si pela frequência e pelo comprimento de onda.
+Dentre as radiações listadas, a que apresenta fótons de MAIOR energia é a
+A) onda de rádio
+B) micro-onda
+C) infravermelha
+D) luz visível vermelha
+E) ultravioleta
+= E
+> E = h·f. Ordem crescente de frequência (e energia): rádio < micro-ondas < infravermelho < visível (vermelho → violeta) < ultravioleta < raios X < gama.
+
+#B2-11|B2|Física|Estática, cinemática e dinâmica
+Uma ferramenta cai livremente, a partir do repouso, de uma altura de 45 m. Despreze a resistência do ar e considere g = 10 m/s².
+O tempo de queda, em segundos, é
+A) 2,0
+B) 3,0
+C) 4,0
+D) 4,5
+E) 9,0
+= B
+> h = gt²/2 → 45 = 5t² → t² = 9 → t = 3 s.
+
+#B2-12|B2|Física|Estática, cinemática e dinâmica
+Uma alavanca em equilíbrio tem uma carga de 100 N aplicada a 2,0 m do apoio. Do outro lado, a 0,50 m do apoio, atua uma força F.
+Desprezando o peso da alavanca, o valor de F, em newtons, é
+A) 25
+B) 50
+C) 100
+D) 200
+E) 400
+= E
+> Equilíbrio de momentos: 100 × 2,0 = F × 0,5 → F = 400 N.
+
+#B2-13|B2|Física|Conservação de energia mecânica
+Uma mola de constante elástica 200 N/m está comprimida de 0,10 m e, ao ser liberada, lança um bloco de 0,50 kg em uma superfície horizontal sem atrito.
+A velocidade do bloco, em m/s, ao abandonar a mola é
+A) 1,0
+B) 2,0
+C) 4,0
+D) 10
+E) 20
+= B
+> Energia elástica = kx²/2 = 200×0,01/2 = 1 J. 1 = mv²/2 = 0,5v²/2 → v² = 4 → v = 2 m/s.
+
+#B2-14|B2|Física|Hidrostática
+Em uma prensa hidráulica, o êmbolo menor tem área de 10 cm² e o maior, 200 cm². Aplica-se uma força de 50 N no êmbolo menor.
+A força transmitida ao êmbolo maior, em newtons, é
+A) 2,5
+B) 50
+C) 250
+D) 1.000
+E) 10.000
+= D
+> Pascal: F1/A1 = F2/A2 → 50/10 = F2/200 → F2 = 1.000 N.
+
+#B2-15|B2|Física|Hidrostática
+Em um tanque de óleo (densidade 800 kg/m³), considere dois pontos separados verticalmente por 2,0 m. Considere g = 10 m/s².
+A diferença de pressão entre esses pontos, em Pa, é
+A) 1.600
+B) 8.000
+C) 16.000
+D) 20.000
+E) 160.000
+= C
+> Δp = ρ·g·Δh = 800 × 10 × 2 = 16.000 Pa.
+
+#B2-16|B2|Física|Propriedades e processos térmicos
+Uma barra de aço de 10 m de comprimento, cujo coeficiente de dilatação linear é 1,2 × 10^-5 °C^-1, sofre um aumento de temperatura de 50 °C.
+A dilatação da barra, em milímetros, é
+A) 0,6
+B) 1,2
+C) 6,0
+D) 12
+E) 60
+= C
+> ΔL = L0·α·ΔT = 10 × 1,2×10^-5 × 50 = 6×10^-3 m = 6 mm.
+
+#B2-17|B2|Física|Propriedades e processos térmicos
+Uma amostra de 100 g de gelo a 0 °C é totalmente fundida, permanecendo a 0 °C.
+A quantidade de calor absorvida, em calorias, é
+Dado: calor latente de fusão do gelo = 80 cal/g
+A) 80
+B) 800
+C) 1.000
+D) 8.000
+E) 80.000
+= D
+> Mudança de estado: Q = m·L = 100 × 80 = 8.000 cal. Durante a mudança de estado a temperatura não varia.
+
+#B2-18|B2|Física|Estudo dos gases
+Um recipiente contém um gás ideal ocupando 24,6 L a 1,0 atm e 300 K.
+A quantidade de matéria do gás, em mol, é
+Dado: R = 0,082 atm·L/(mol·K)
+A) 0,5
+B) 1,0
+C) 2,0
+D) 2,46
+E) 24,6
+= B
+> PV = nRT → n = PV/(RT) = 1 × 24,6 / (0,082 × 300) = 24,6/24,6 = 1,0 mol.
+
+#B2-19|B2|Química|Termoquímica
+A entalpia de combustão do metano é −890 kJ/mol.
+A energia liberada na queima completa de 80 g de metano, em kJ, é
+Dado: M(CH4) = 16 g/mol
+A) 178
+B) 890
+C) 1.780
+D) 4.450
+E) 71.200
+= D
+> 80/16 = 5 mol → 5 × 890 = 4.450 kJ liberados (ΔH = −4.450 kJ).
+
+#B2-20|B2|Física|Máquinas térmicas e processos naturais
+Sobre a Segunda Lei da Termodinâmica, é correto afirmar que
+A) é possível construir uma máquina térmica cíclica que converta integralmente calor em trabalho.
+B) o calor flui espontaneamente de um corpo frio para um corpo quente.
+C) um refrigerador transfere calor da fonte fria para a quente sem necessidade de trabalho externo.
+D) nenhuma máquina térmica operando entre duas fontes tem rendimento maior que o de uma máquina de Carnot entre as mesmas fontes.
+E) a entropia do universo diminui em processos espontâneos.
+= D
+> Carnot é o limite máximo. Kelvin-Planck: impossível converter todo calor em trabalho num ciclo. Clausius: calor não vai espontaneamente do frio para o quente (refrigerador exige trabalho). Entropia do universo aumenta.
+
+#B2-21|B2|Física|Estática, cinemática e dinâmica
+Um caminhão-tanque se desloca com velocidade constante de 72 km/h.
+A distância percorrida em 10 s, em metros, é
+A) 7,2
+B) 20
+C) 72
+D) 200
+E) 720
+= D
+> 72 km/h ÷ 3,6 = 20 m/s. d = v·t = 20 × 10 = 200 m.
+
+#B2-22|B2|Física|Conservação de energia mecânica
+Um guincho eleva uma carga de 100 kg a uma altura de 10 m, com velocidade constante, em 20 s. Considere g = 10 m/s².
+A potência útil desenvolvida pelo guincho, em watts, é
+A) 50
+B) 200
+C) 500
+D) 1.000
+E) 10.000
+= C
+> Trabalho = mgh = 100×10×10 = 10.000 J. P = W/t = 10.000/20 = 500 W.
+
+#B2-23|B2|Física|Conservação de energia mecânica
+Um automóvel de 1.000 kg, a 20 m/s, freia até parar.
+O trabalho realizado pela força de atrito, em kJ, é
+A) −400
+B) −200
+C) −20
+D) +200
+E) +400
+= B
+> Teorema da energia cinética: W = ΔEc = 0 − mv²/2 = −1000×400/2 = −200.000 J = −200 kJ (negativo: força contrária ao movimento).
+
+#B2-24|B2|Física|Hidrostática
+Em um tubo em U aberto, contendo água (densidade 1,0 g/cm³), adiciona-se óleo (densidade 0,80 g/cm³) em um dos ramos, formando uma coluna de 10 cm de óleo em equilíbrio.
+A altura da coluna de água, medida a partir da interface óleo-água, que equilibra o óleo no outro ramo é, em cm,
+A) 4,0
+B) 8,0
+C) 10
+D) 12,5
+E) 18
+= B
+> Pontos no mesmo nível do mesmo líquido têm mesma pressão: ρ_óleo·h_óleo = ρ_água·h_água → 0,8×10 = 1×h → h = 8 cm.
+
+#B2-25|B2|Física|Propriedades e processos térmicos
+A transferência de calor do Sol até a Terra, através do espaço praticamente vazio, ocorre por
+A) condução
+B) convecção
+C) radiação
+D) condução e convecção
+E) evaporação
+= C
+> No vácuo não há matéria para condução nem convecção. Só a radiação (ondas eletromagnéticas) se propaga no vácuo. Convecção: fluidos (correntes); condução: sólidos (contato).
+
+#B2-26|B2|Física|Estudo dos gases
+Um gás ideal, a pressão constante, ocupa 2,0 L a 300 K e é aquecido até 450 K.
+O volume final, em litros, é
+A) 1,3
+B) 2,5
+C) 3,0
+D) 4,5
+E) 6,0
+= C
+> Isobárica (Charles/Gay-Lussac): V1/T1 = V2/T2 → 2/300 = V2/450 → V2 = 3 L.
+
+#B2-27|B2|Física|Máquinas térmicas e processos naturais
+Em um ciclo de refrigeração por compressão de vapor, o fluido refrigerante absorve calor do ambiente a ser resfriado no
+A) compressor
+B) condensador
+C) evaporador
+D) dispositivo de expansão
+E) separador de óleo
+= C
+> Sequência: compressor → condensador (rejeita calor) → válvula de expansão (queda de pressão e temperatura) → evaporador (ABSORVE calor do espaço refrigerado).
+
+#B2-28|B2|Física|Máquinas térmicas e processos naturais
+Um motor térmico recebe 1.000 J de calor da fonte quente por ciclo e realiza 300 J de trabalho.
+O rendimento do motor e o calor rejeitado para a fonte fria por ciclo são, respectivamente,
+A) 30% e 300 J
+B) 30% e 700 J
+C) 70% e 300 J
+D) 70% e 700 J
+E) 43% e 700 J
+= B
+> η = W/Qq = 300/1000 = 30%. Qf = Qq − W = 1000 − 300 = 700 J.
+
+#B2-29|B2|Física|Radiação eletromagnética
+Uma emissora de rádio FM transmite na frequência de 100 MHz.
+O comprimento de onda dessa radiação, em metros, é
+Dado: velocidade da luz = 3,0 × 10^8 m/s
+A) 0,3
+B) 3,0
+C) 30
+D) 300
+E) 3.000
+= B
+> c = λ·f → λ = 3×10^8 / 10^8 = 3 m.
+
+#B2-30|B2|Química|Termoquímica
+São dadas as entalpias de formação padrão (kJ/mol): CH4(g) = −75; CO2(g) = −394; H2O(l) = −286; O2(g) = 0.
+A entalpia de combustão do metano, CH4 + 2 O2 → CO2 + 2 H2O(l), em kJ/mol, é
+A) −966
+B) −891
+C) −605
+D) +605
+E) +891
+= B
+> ΔH = ΣHf(produtos) − ΣHf(reagentes) = [−394 + 2(−286)] − [−75 + 0] = −966 + 75 = −891 kJ/mol.

@@ -1,0 +1,659 @@
+#B1-01|B1|Química|Ácidos, bases, sais e óxidos
+Óxidos são compostos binários em que o oxigênio é o elemento mais eletronegativo. Em contato com a água, alguns formam ácidos e outros formam bases.
+O par de óxidos que, ao reagir com água, forma, respectivamente, um ácido e uma base é
+A) CO e Na2O
+B) SO3 e CaO
+C) Na2O e SO2
+D) Al2O3 e CO2
+E) NO e K2O
+= B
+> SO3 é óxido ácido (SO3 + H2O → H2SO4) e CaO é óxido básico (CaO + H2O → Ca(OH)2). CO e NO são óxidos neutros (não reagem com água); Al2O3 é anfótero; no par Na2O/SO2 a ordem está invertida (base e depois ácido).
+
+#B1-02|B1|Química|Ácidos, bases, sais e óxidos
+O ácido fosforoso, H3PO3, é empregado na produção de fosfitos usados em formulações industriais. Apesar de ter três átomos de hidrogênio, apenas dois são ionizáveis, pois estão ligados ao oxigênio.
+Quanto ao número de hidrogênios ionizáveis, o H3PO3 é classificado como
+A) monoácido
+B) diácido
+C) triácido
+D) tetrácido
+E) hidrácido
+= B
+> Só são ionizáveis os H ligados a O. No H3PO3, um H está ligado diretamente ao P; logo há 2 H ionizáveis → diácido. Pegadinha clássica da Cesgranrio: contar todos os H. Hidrácido é ácido sem oxigênio (HCl, H2S).
+
+#B1-03|B1|Química|Reações de óxido-redução
+Na reação Zn(s) + CuSO4(aq) → ZnSO4(aq) + Cu(s), utilizada em aulas práticas para demonstrar a reatividade dos metais, verifica-se que o
+A) zinco sofre redução e é o agente oxidante.
+B) íon Cu2+ sofre oxidação e é o agente redutor.
+C) zinco sofre oxidação e é o agente redutor.
+D) íon sulfato sofre redução, pois o nox do enxofre diminui.
+E) nox do cobre aumenta de 0 para +2.
+= C
+> Zn: 0 → +2 (perde elétrons, oxida) → é o agente redutor. Cu2+: +2 → 0 (ganha elétrons, reduz) → é o agente oxidante. O sulfato é íon espectador (S continua +6).
+
+#B1-04|B1|Química|Cálculos estequiométricos
+O carbonato de cálcio se decompõe por aquecimento: CaCO3(s) → CaO(s) + CO2(g).
+A massa de CO2, em gramas, liberada na decomposição completa de 50,0 g de CaCO3 é
+Dados: M(CaCO3) = 100 g/mol; M(CO2) = 44 g/mol
+A) 11,0
+B) 22,0
+C) 28,0
+D) 44,0
+E) 56,0
+= B
+> 50 g de CaCO3 = 0,5 mol. A proporção é 1:1, então forma 0,5 mol de CO2 = 0,5 × 44 = 22 g.
+
+#B1-05|B1|Química|Cálculos estequiométricos
+Uma amostra de 200 g de calcário, com 80% em massa de CaCO3, foi totalmente decomposta: CaCO3 → CaO + CO2. As impurezas não liberam gás.
+O volume de CO2, em litros, medido nas CNTP, é
+Dados: M(CaCO3) = 100 g/mol; volume molar nas CNTP = 22,4 L/mol
+A) 17,9
+B) 22,4
+C) 35,8
+D) 44,8
+E) 56,0
+= C
+> Massa pura = 0,80 × 200 = 160 g = 1,6 mol de CaCO3 → 1,6 mol de CO2 → 1,6 × 22,4 = 35,84 L. Erro comum: esquecer a pureza (daria 44,8 L).
+
+#B1-06|B1|Química|Soluções aquosas
+Um técnico dissolveu 4,0 g de NaOH em água suficiente para 500 mL de solução.
+A concentração, em quantidade de matéria (mol/L), da solução obtida é
+Dado: M(NaOH) = 40 g/mol
+A) 0,02
+B) 0,08
+C) 0,10
+D) 0,20
+E) 0,80
+= D
+> n = 4/40 = 0,1 mol; V = 0,5 L; C = 0,1/0,5 = 0,2 mol/L.
+
+#B1-07|B1|Química|Soluções aquosas
+Para preparar uma solução de limpeza, 200 mL de uma solução 0,50 mol/L de ácido foram diluídos com água até o volume final de 1,0 L.
+A concentração da solução diluída, em mol/L, é
+A) 0,050
+B) 0,10
+C) 0,25
+D) 0,40
+E) 2,5
+= B
+> Diluição: C1V1 = C2V2 → 0,50 × 0,200 = C2 × 1,0 → C2 = 0,10 mol/L.
+
+#B1-08|B1|Química|Transformações químicas e equilíbrio
+A síntese da amônia é representada por N2(g) + 3 H2(g) ⇌ 2 NH3(g), ΔH < 0.
+Para aumentar o rendimento em NH3 no equilíbrio, deve-se
+A) diminuir a pressão total do sistema.
+B) aumentar a temperatura do reator.
+C) aumentar a pressão total do sistema.
+D) adicionar um catalisador, que desloca o equilíbrio para a direita.
+E) retirar N2 do sistema.
+= C
+> Lado esquerdo: 4 mols de gás; lado direito: 2. Aumentar a pressão desloca para o lado de menor volume gasoso (direita). Reação exotérmica: aquecer desloca para a esquerda. Catalisador NÃO desloca equilíbrio, só acelera. Retirar reagente desloca para a esquerda.
+
+#B1-09|B1|Química|Soluções aquosas
+Uma solução aquosa de HCl, ácido forte totalmente ionizado, tem concentração 0,01 mol/L a 25 °C.
+O pH dessa solução é
+A) 1
+B) 2
+C) 7
+D) 12
+E) 13
+= B
+> [H+] = 0,01 = 10^-2 mol/L → pH = -log(10^-2) = 2.
+
+#B1-10|B1|Química|Transformações químicas e equilíbrio
+O sulfato de bário, BaSO4, é um sal pouco solúvel, com Kps = 1,0 × 10^-10 a 25 °C.
+A solubilidade do BaSO4 em água pura, em mol/L, nessa temperatura, é
+A) 1,0 × 10^-20
+B) 1,0 × 10^-10
+C) 5,0 × 10^-6
+D) 1,0 × 10^-5
+E) 1,0 × 10^-2
+= D
+> BaSO4 ⇌ Ba2+ + SO4 2-; Kps = s·s = s². s = √(10^-10) = 10^-5 mol/L.
+
+#B1-11|B1|Química|Dispersões
+Ao se fazer incidir um feixe de luz lateralmente em um sistema, observa-se o espalhamento da luz e a visualização do trajeto do feixe (efeito Tyndall).
+Esse fenômeno é característico de
+A) soluções verdadeiras, como água e sal.
+B) dispersões coloidais, como a gelatina.
+C) substâncias puras líquidas.
+D) misturas gasosas.
+E) soluções saturadas sem corpo de fundo.
+= B
+> Partículas coloidais (1 nm a 1000 nm) espalham a luz: efeito Tyndall. Em soluções verdadeiras (< 1 nm) o feixe não aparece.
+
+#B1-12|B1|Química|Química orgânica: hidrocarbonetos
+O composto de fórmula estrutural CH3–CH=CH–CH3 é um hidrocarboneto presente em correntes de refinaria.
+Sua classificação e seu nome oficial (IUPAC) são, respectivamente,
+A) alcano; butano
+B) alceno; but-1-eno
+C) alceno; but-2-eno
+D) alcino; but-2-ino
+E) alcadieno; buta-1,3-dieno
+= C
+> Uma dupla ligação → alceno. Cadeia de 4 carbonos, dupla começando no carbono 2 → but-2-eno.
+
+#B1-13|B1|Química|Química orgânica: polímeros
+O policloreto de vinila (PVC), usado em tubulações, e o polietileno (PE), usado em embalagens, são polímeros obtidos pela união de monômeros que possuem dupla ligação, sem eliminação de subprodutos.
+Esses polímeros são classificados como
+A) polímeros de condensação
+B) polímeros de adição
+C) poliamidas
+D) poliésteres
+E) polímeros naturais
+= B
+> Monômeros com dupla C=C que se unem pela abertura da dupla, sem liberar água ou outra molécula → polímero de adição. Poliamidas (náilon) e poliésteres (PET) são de condensação.
+
+#B1-14|B1|Química|Natureza elétrica da matéria
+O íon sódio, Na+, está presente na água do mar e em salmouras de poços de petróleo.
+Sabendo que o número atômico do sódio é 11 e seu número de massa é 23, o íon Na+ apresenta
+A) 11 prótons, 11 elétrons e 12 nêutrons
+B) 11 prótons, 10 elétrons e 12 nêutrons
+C) 10 prótons, 11 elétrons e 12 nêutrons
+D) 11 prótons, 12 elétrons e 11 nêutrons
+E) 12 prótons, 10 elétrons e 11 nêutrons
+= B
+> Z = 11 prótons. Cátion +1 perdeu 1 elétron → 10 elétrons. Nêutrons = A − Z = 23 − 11 = 12.
+
+#B1-15|B1|Física|Leis de Newton
+Um bloco de 10 kg, apoiado em um piso horizontal, é puxado por uma força horizontal de 50 N. O coeficiente de atrito cinético entre o bloco e o piso é 0,20.
+Considerando g = 10 m/s², a aceleração do bloco, em m/s², é
+A) 2,0
+B) 3,0
+C) 4,0
+D) 5,0
+E) 7,0
+= B
+> N = mg = 100 N; atrito = 0,2 × 100 = 20 N. Resultante = 50 − 20 = 30 N; a = 30/10 = 3 m/s².
+
+#B1-16|B1|Física|Eletrostática
+Duas cargas puntiformes se repelem com força de intensidade F quando separadas por uma distância d.
+Se a distância entre elas for reduzida à metade, mantidas as cargas, a nova força terá intensidade
+A) F/4
+B) F/2
+C) F
+D) 2F
+E) 4F
+= E
+> Lei de Coulomb: F = kQq/d². Com d/2, d² fica d²/4 → força multiplicada por 4.
+
+#B1-17|B1|Física|Cargas em movimento
+Um circuito é formado por uma fonte ideal de 12 V ligada a um resistor de 4 Ω em série com uma associação em paralelo de dois resistores, de 6 Ω e 3 Ω.
+A corrente fornecida pela fonte, em ampères, é
+A) 0,92
+B) 1,0
+C) 1,5
+D) 2,0
+E) 3,0
+= D
+> Paralelo: 6·3/(6+3) = 2 Ω. Total = 4 + 2 = 6 Ω. I = 12/6 = 2 A.
+
+#B1-18|B1|Física|Eletromagnetismo
+De acordo com a Lei de Faraday-Lenz, uma corrente elétrica é induzida em uma espira condutora fechada quando
+A) um ímã permanece em repouso no interior da espira.
+B) há variação do fluxo magnético através da espira.
+C) a espira está próxima a um campo elétrico uniforme e constante.
+D) a espira é feita de material isolante.
+E) o campo magnético através da espira é intenso e constante.
+= B
+> Só há fem induzida quando o FLUXO MAGNÉTICO VARIA no tempo. Campo intenso porém constante não induz corrente (pegadinha frequente).
+
+#B1-19|B1|Física|Termodinâmica básica
+Um gás ideal recebe 500 J de calor e, ao se expandir, realiza um trabalho de 200 J sobre o meio externo.
+A variação da energia interna do gás, em joules, é
+A) −700
+B) −300
+C) 200
+D) 300
+E) 700
+= D
+> 1ª Lei: ΔU = Q − W = 500 − 200 = 300 J (Q positivo: recebido; W positivo: realizado pelo gás).
+
+#B1-20|B1|Metrologia|Noções de metrologia
+Em um paquímetro com resolução de 0,05 mm, o zero do nônio está entre as marcas de 12 mm e 13 mm da escala principal, e o 7º traço do nônio (após o zero) coincide com um traço da escala fixa.
+A leitura correta, em milímetros, é
+A) 12,07
+B) 12,35
+C) 12,70
+D) 13,35
+E) 19,00
+= B
+> Leitura = escala principal + (traço coincidente × resolução) = 12 + 7 × 0,05 = 12 + 0,35 = 12,35 mm.
+
+#B1-21|B1|Química|Ácidos, bases, sais e óxidos
+Segundo a regra prática para oxiácidos do tipo HxEOy, o ácido é forte quando a diferença (y − x) é maior ou igual a 2.
+Com base nessa regra, é um ácido forte o
+A) H3BO3
+B) H2CO3
+C) HClO
+D) HNO3
+E) H3PO4
+= D
+> HNO3: y − x = 3 − 1 = 2 → forte. H3BO3: 0 (fraco); HClO: 0 (fraco); H3PO4: 1 (moderado). H2CO3 é exceção: fraco e instável.
+
+#B1-22|B1|Química|Ácidos, bases, sais e óxidos
+A neutralização total entre ácido sulfúrico e hidróxido de cálcio produz água e um sal pouco solúvel, usado na construção civil.
+O nome e a fórmula desse sal são
+A) sulfito de cálcio, CaSO3
+B) sulfato de cálcio, CaSO4
+C) sulfeto de cálcio, CaS
+D) sulfato ácido de cálcio, Ca(HSO4)2
+E) bissulfato de cálcio, CaHSO4
+= B
+> H2SO4 + Ca(OH)2 → CaSO4 + 2 H2O. O ânion do ácido "-ídrico/-oso/-ico" vira "-eto/-ito/-ato": sulfúrico → sulfato.
+
+#B1-23|B1|Química|Reações de óxido-redução
+O dicromato de potássio, K2Cr2O7, é um oxidante usado em análises químicas.
+O número de oxidação do cromo nesse composto é
+A) +2
+B) +3
+C) +6
+D) +7
+E) +12
+= C
+> 2(+1) + 2x + 7(−2) = 0 → 2 + 2x − 14 = 0 → x = +6.
+
+#B1-24|B1|Química|Reações de óxido-redução
+A equação não balanceada da oxidação do alumínio é Al(s) + O2(g) → Al2O3(s).
+A soma dos menores coeficientes inteiros que balanceiam a equação é
+A) 5
+B) 6
+C) 7
+D) 9
+E) 11
+= D
+> 4 Al + 3 O2 → 2 Al2O3. Soma = 4 + 3 + 2 = 9.
+
+#B1-25|B1|Química|Cálculos estequiométricos
+A reação 2 H2(g) + O2(g) → 2 H2O(g) foi realizada com 4,0 g de H2 e 40,0 g de O2.
+A massa máxima de água formada, em gramas, é
+Dados: M(H2) = 2 g/mol; M(O2) = 32 g/mol; M(H2O) = 18 g/mol
+A) 18
+B) 36
+C) 44
+D) 45
+E) 72
+= B
+> H2: 2 mol (precisa de 1 mol de O2). O2 disponível: 40/32 = 1,25 mol → O2 em excesso; H2 é o limitante. 2 mol H2 → 2 mol H2O = 36 g.
+
+#B1-26|B1|Química|Soluções aquosas
+Uma solução de H2SO4 tem concentração 0,50 mol/L.
+Sua concentração em massa, em g/L, é
+Dado: M(H2SO4) = 98 g/mol
+A) 24,5
+B) 49,0
+C) 98,0
+D) 196
+E) 490
+= B
+> C(g/L) = C(mol/L) × M = 0,50 × 98 = 49 g/L.
+
+#B1-27|B1|Química|Soluções aquosas
+Foram misturados 100 mL de uma solução 0,20 mol/L de NaCl com 300 mL de outra solução 0,60 mol/L do mesmo sal.
+A concentração da solução final, em mol/L, é
+A) 0,30
+B) 0,40
+C) 0,50
+D) 0,80
+E) 1,25
+= C
+> n total = 0,1×0,2 + 0,3×0,6 = 0,02 + 0,18 = 0,20 mol. V = 0,4 L. C = 0,20/0,4 = 0,50 mol/L.
+
+#B1-28|B1|Química|Condições de equilíbrio
+Para o equilíbrio heterogêneo CaCO3(s) ⇌ CaO(s) + CO2(g), a expressão da constante de equilíbrio em termos de concentração, Kc, é
+A) Kc = [CaO][CO2]/[CaCO3]
+B) Kc = [CaCO3]/[CaO][CO2]
+C) Kc = [CO2]
+D) Kc = 1/[CO2]
+E) Kc = [CaO]/[CaCO3]
+= C
+> Sólidos e líquidos puros não entram na expressão de K (concentração constante). Sobra apenas [CO2].
+
+#B1-29|B1|Química|Condições de equilíbrio
+No equilíbrio H2(g) + I2(g) ⇌ 2 HI(g), a uma dada temperatura, foram medidas as concentrações [H2] = 0,10 mol/L, [I2] = 0,10 mol/L e [HI] = 0,80 mol/L.
+O valor de Kc nessa temperatura é
+A) 0,016
+B) 8,0
+C) 16
+D) 64
+E) 80
+= D
+> Kc = [HI]²/([H2][I2]) = 0,64/(0,1 × 0,1) = 0,64/0,01 = 64.
+
+#B1-30|B1|Química|Soluções aquosas
+Uma solução de NaOH, base forte, tem concentração 0,001 mol/L a 25 °C.
+O pH dessa solução é
+A) 3
+B) 7
+C) 10
+D) 11
+E) 13
+= D
+> [OH−] = 10^-3 → pOH = 3 → pH = 14 − 3 = 11.
+
+#B1-31|B1|Química|Dispersões
+Considere a classificação das dispersões pelo tamanho médio das partículas dispersas.
+As dispersões coloidais apresentam partículas com diâmetro médio, aproximadamente, entre
+A) 0,01 nm e 0,1 nm
+B) 0,1 nm e 1 nm
+C) 1 nm e 1.000 nm
+D) 1 μm e 1 mm
+E) 1 mm e 1 cm
+= C
+> Solução verdadeira: < 1 nm; coloide: 1 a 1.000 nm (1 μm); suspensão: > 1.000 nm.
+
+#B1-32|B1|Química|Química orgânica: hidrocarbonetos
+O octano, um dos componentes de referência da gasolina, é um alcano de cadeia com 8 átomos de carbono.
+Sua fórmula molecular é
+A) C8H8
+B) C8H14
+C) C8H16
+D) C8H18
+E) C8H20
+= D
+> Alcanos: CnH2n+2 → n = 8: C8H18. (C8H16 seria alceno ou ciclano; C8H14, alcino.)
+
+#B1-33|B1|Química|Química orgânica: hidrocarbonetos
+O hidrocarboneto de fórmula estrutural HC≡C–CH3 é classificado como
+A) alcano, chamado propano
+B) alceno, chamado propeno
+C) alcino, chamado propino
+D) alcadieno, chamado propadieno
+E) aromático, chamado benzeno
+= C
+> Ligação tripla → alcino (sufixo -ino). Três carbonos → prefixo prop-. Propino (C3H4).
+
+#B1-34|B1|Química|Natureza elétrica da matéria
+O ferro (Z = 26), principal constituinte do aço, tem configuração eletrônica no estado fundamental 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶.
+O número de elétrons na camada de valência (camada mais externa) do átomo de ferro é
+A) 2
+B) 6
+C) 8
+D) 14
+E) 16
+= A
+> Camada de valência é a MAIS EXTERNA (maior número quântico principal): n = 4 → 4s² → 2 elétrons. O subnível mais energético é o 3d⁶ (não confundir).
+
+#B1-35|B1|Química|Natureza elétrica da matéria
+Os tipos de ligação química predominantes no NaCl, na H2O e no cobre metálico são, respectivamente,
+A) covalente, iônica e metálica
+B) iônica, covalente e metálica
+C) metálica, covalente e iônica
+D) iônica, metálica e covalente
+E) covalente, covalente e iônica
+= B
+> NaCl: metal + ametal → iônica. H2O: ametal + ametal → covalente. Cu: metal puro → metálica (mar de elétrons, explica boa condução).
+
+#B1-36|B1|Física|Leis de Newton
+Um bloco é abandonado sobre um plano inclinado sem atrito que forma 30° com a horizontal.
+Considerando g = 10 m/s², a aceleração do bloco ao longo do plano, em m/s², é
+Dados: sen 30° = 0,50; cos 30° = 0,87
+A) 2,5
+B) 5,0
+C) 8,7
+D) 10
+E) 20
+= B
+> Componente do peso paralela ao plano: P·sen θ → a = g·sen 30° = 10 × 0,5 = 5 m/s².
+
+#B1-37|B1|Física|Eletrostática
+Uma carga puntiforme Q = 2,0 μC está no vácuo.
+A intensidade do campo elétrico gerado por essa carga a 30 cm dela, em N/C, é
+Dado: k = 9,0 × 10^9 N·m²/C²
+A) 6,0 × 10^4
+B) 2,0 × 10^5
+C) 6,0 × 10^5
+D) 2,0 × 10^7
+E) 6,0 × 10^7
+= B
+> E = kQ/d² = 9×10^9 × 2×10^-6 / (0,3)² = 1,8×10^4 / 0,09 = 2,0×10^5 N/C.
+
+#B1-38|B1|Física|Noções de eletricidade e eletrônica
+Uma lâmpada incandescente tem especificação 60 W – 120 V e fica ligada, nessas condições, durante 10 horas.
+A corrente na lâmpada e a energia consumida no período são, respectivamente,
+A) 0,50 A e 0,60 kWh
+B) 0,50 A e 6,0 kWh
+C) 2,0 A e 0,60 kWh
+D) 2,0 A e 6,0 kWh
+E) 7,2 A e 600 kWh
+= A
+> I = P/U = 60/120 = 0,5 A. E = P·t = 0,060 kW × 10 h = 0,6 kWh.
+
+#B1-39|B1|Física|Eletromagnetismo
+Um transformador ideal possui 1.000 espiras no primário e 50 espiras no secundário. O primário é ligado a uma rede de 220 V (CA).
+A tensão no secundário, em volts, é
+A) 4,4
+B) 11
+C) 22
+D) 110
+E) 4.400
+= B
+> V1/V2 = N1/N2 → 220/V2 = 1000/50 = 20 → V2 = 11 V. Transformador só funciona com corrente alternada (fluxo variável).
+
+#B1-40|B1|Física|Noções de eletricidade e eletrônica
+Um diodo semicondutor ideal é ligado em um circuito de corrente contínua com o anodo no polo positivo da fonte e o catodo no lado negativo, em série com um resistor.
+Nessas condições, o diodo
+A) está polarizado reversamente e não conduz.
+B) está polarizado diretamente e conduz corrente.
+C) conduz nos dois sentidos, como um resistor.
+D) armazena carga, como um capacitor.
+E) amplifica a tensão aplicada.
+= B
+> Anodo mais positivo que o catodo → polarização direta → diodo conduz. LED é um diodo: se estiver invertido, não acende (já caiu na prova de 2017).
+
+#B1-41|B1|Química|Ácidos, bases, sais e óxidos
+Óxidos anfóteros reagem tanto com ácidos quanto com bases fortes.
+É exemplo de óxido anfótero o
+A) CaO
+B) Na2O
+C) ZnO
+D) SO2
+E) CO2
+= C
+> ZnO e Al2O3 são os anfóteros clássicos (caiu Al2O3 em 2017). CaO e Na2O: básicos; SO2 e CO2: ácidos.
+
+#B1-42|B1|Química|Ácidos, bases, sais e óxidos
+O hidróxido de magnésio, Mg(OH)2, é usado como antiácido estomacal, e o hidróxido de sódio, NaOH, é usado na indústria de papel.
+Quanto à força e à solubilidade em água, é correto afirmar que
+A) ambos são bases fortes e muito solúveis.
+B) Mg(OH)2 é base fraca e pouco solúvel; NaOH é base forte e solúvel.
+C) Mg(OH)2 é base forte e solúvel; NaOH é base fraca e pouco solúvel.
+D) ambos são bases fracas, por isso são usados em medicamentos.
+E) NaOH é um sal básico, e Mg(OH)2 é um óxido.
+= B
+> Hidróxidos de metais alcalinos (família 1) são fortes e solúveis. Mg(OH)2 (família 2, exceção ao Ca, Sr, Ba) é fraco e pouco solúvel — por isso é seguro como antiácido.
+
+#B1-43|B1|Química|Reações de óxido-redução
+Na reação 2 KMnO4 + 16 HCl → 2 KCl + 2 MnCl2 + 5 Cl2 + 8 H2O, o manganês
+A) oxida, passando de +7 para +2.
+B) reduz, passando de +7 para +2.
+C) reduz, passando de +4 para +2.
+D) oxida, passando de +2 para +7.
+E) não sofre variação de nox.
+= B
+> No KMnO4: +1 + x − 8 = 0 → x = +7. No MnCl2: +2. Nox diminuiu → redução. O KMnO4 é o agente oxidante, e o HCl (Cl−1 → 0) é o redutor.
+
+#B1-44|B1|Química|Reações de óxido-redução
+Para proteger cascos de navios e dutos de aço (ferro) contra a corrosão, utilizam-se blocos de um metal que se oxida preferencialmente, chamados de metal de sacrifício (proteção catódica).
+Um metal adequado para essa função é o
+A) cobre
+B) prata
+C) ouro
+D) magnésio
+E) platina
+= D
+> O metal de sacrifício deve ter MAIOR tendência a oxidar que o ferro (menor potencial de redução): Mg ou Zn. Cu, Ag, Au e Pt são mais nobres e acelerariam a corrosão do ferro.
+
+#B1-45|B1|Química|Cálculos estequiométricos
+A combustão completa do metano é dada por CH4 + 2 O2 → CO2 + 2 H2O.
+A massa de CO2, em gramas, produzida na queima de 32 g de metano é
+Dados: C = 12; H = 1; O = 16
+A) 22
+B) 44
+C) 64
+D) 88
+E) 132
+= D
+> M(CH4) = 16 → 32 g = 2 mol → 2 mol de CO2 × 44 = 88 g.
+
+#B1-46|B1|Química|Cálculos estequiométricos
+Na síntese N2 + 3 H2 → 2 NH3, partiu-se de 28 g de N2 com H2 em excesso, e o rendimento foi de 60%.
+A massa de amônia obtida, em gramas, é
+Dados: N = 14; H = 1
+A) 10,2
+B) 17,0
+C) 20,4
+D) 28,0
+E) 34,0
+= C
+> 28 g N2 = 1 mol → teórico 2 mol NH3 = 34 g. Com 60%: 0,6 × 34 = 20,4 g.
+
+#B1-47|B1|Química|Soluções aquosas
+Uma amostra de 1,0 kg de água de processo contém 2,0 mg de um contaminante dissolvido.
+A concentração desse contaminante, em ppm (partes por milhão, em massa), é
+A) 0,002
+B) 0,2
+C) 2,0
+D) 20
+E) 2.000
+= C
+> ppm = (massa soluto / massa solução) × 10^6 = (2×10^-3 g / 1000 g) × 10^6 = 2 ppm. Atalho: 1 ppm = 1 mg/kg.
+
+#B1-48|B1|Química|Transformações químicas e equilíbrio
+Considere um sistema em equilíbrio no qual a reação direta é endotérmica (ΔH > 0).
+Ao se aumentar a temperatura do sistema, mantidos os demais fatores,
+A) o equilíbrio se desloca no sentido da reação direta, e K aumenta.
+B) o equilíbrio se desloca no sentido da reação inversa, e K diminui.
+C) o equilíbrio não se altera, pois K independe da temperatura.
+D) o equilíbrio se desloca para a direita, e K permanece constante.
+E) a velocidade das reações diminui.
+= A
+> Aquecer favorece o sentido endotérmico (direto). A temperatura é o ÚNICO fator que altera o valor de K. Pressão e concentração deslocam o equilíbrio sem mudar K.
+
+#B1-49|B1|Química|Transformações químicas e equilíbrio
+Sobre a adição de um catalisador a um sistema reacional em equilíbrio químico, afirma-se corretamente que ele
+A) desloca o equilíbrio para o lado dos produtos.
+B) aumenta o valor da constante de equilíbrio.
+C) diminui a energia de ativação e não altera a posição de equilíbrio.
+D) aumenta o ΔH da reação.
+E) é consumido durante a reação.
+= C
+> Catalisador abaixa a energia de ativação das reações direta e inversa igualmente: o equilíbrio é atingido mais rápido, mas sua posição e o K não mudam. Ele não é consumido.
+
+#B1-50|B1|Química|Soluções aquosas
+Sais em solução aquosa podem sofrer hidrólise, tornando o meio ácido ou básico.
+O sal cuja solução aquosa apresenta caráter básico é o
+A) NaCl
+B) KNO3
+C) NH4Cl
+D) CH3COONa
+E) Na2SO4
+= D
+> Sal de ácido fraco (acético) + base forte (NaOH) → solução básica. NH4Cl (base fraca + ácido forte) → ácida. NaCl, KNO3, Na2SO4 (forte + forte) → neutras.
+
+#B1-51|B1|Química|Soluções aquosas
+O coeficiente de solubilidade do KNO3 a 60 °C é 110 g por 100 g de água.
+A massa máxima de KNO3, em gramas, que pode ser dissolvida em 300 g de água a 60 °C é
+A) 110
+B) 220
+C) 300
+D) 330
+E) 410
+= D
+> Regra de três: 110 g → 100 g de água; x → 300 g → x = 330 g.
+
+#B1-52|B1|Química|Química orgânica: polímeros
+O náilon (poliamida) e o PET (poliéster) são obtidos por reações entre monômeros com grupos funcionais diferentes, com eliminação de moléculas pequenas, como a água.
+Esses polímeros são classificados como polímeros de
+A) adição
+B) condensação
+C) rearranjo
+D) origem natural
+E) cadeia exclusivamente carbônica
+= B
+> Polimerização com liberação de subproduto (H2O, HCl) = condensação. Em 2017, a Cesgranrio cobrou exatamente PCL (poliéster) × ABS (copolímero de adição).
+
+#B1-53|B1|Química|Química orgânica: hidrocarbonetos
+O butano, C4H10, é um dos principais componentes do GLP.
+O número de isômeros estruturais (de cadeia) que apresentam a fórmula C4H10 é
+A) 1
+B) 2
+C) 3
+D) 4
+E) 5
+= B
+> n-butano (cadeia normal) e metilpropano (isobutano, cadeia ramificada). Total: 2.
+
+#B1-54|B1|Química|Natureza elétrica da matéria
+O modelo atômico que introduziu a ideia de um núcleo pequeno, denso e positivo, com elétrons girando ao redor em uma grande região vazia, foi proposto por
+A) Dalton
+B) Thomson
+C) Rutherford
+D) Bohr
+E) Lavoisier
+= C
+> Rutherford (experimento da lâmina de ouro). Dalton: esfera maciça; Thomson: "pudim de passas", descobriu o elétron; Bohr: níveis de energia quantizados.
+
+#B1-55|B1|Física|Leis de Newton
+Um caixote de 20 kg está em repouso sobre um piso horizontal. Os coeficientes de atrito estático e cinético são, respectivamente, 0,50 e 0,40. Um operador aplica sobre ele uma força horizontal de 80 N.
+Considerando g = 10 m/s², a força de atrito sobre o caixote, em newtons, é
+A) 0
+B) 40
+C) 80
+D) 100
+E) 180
+= C
+> Atrito estático máximo = 0,5 × 200 = 100 N. Como 80 N < 100 N, o caixote NÃO se move e o atrito estático equilibra a força aplicada: 80 N. Erro comum: responder 100 N.
+
+#B1-56|B1|Física|Cargas em movimento
+Um fio condutor cilíndrico tem resistência R. Outro fio, do mesmo material, tem o dobro do comprimento e o dobro do diâmetro do primeiro.
+A resistência do segundo fio é
+A) R/4
+B) R/2
+C) R
+D) 2R
+E) 4R
+= B
+> R = ρL/A. Dobrar o diâmetro → área ×4. Novo R = ρ(2L)/(4A) = R/2.
+
+#B1-57|B1|Física|Cargas em movimento
+Dois resistores de 10 Ω e 20 Ω estão associados em série e ligados a uma fonte ideal de 30 V.
+A tensão elétrica no resistor de 20 Ω, em volts, é
+A) 5
+B) 10
+C) 15
+D) 20
+E) 30
+= D
+> R total = 30 Ω; I = 30/30 = 1 A. U(20 Ω) = 20 × 1 = 20 V. Em série, a tensão se divide proporcionalmente às resistências.
+
+#B1-58|B1|Física|Termodinâmica básica
+Em uma transformação isotérmica de um gás ideal, é correto afirmar que
+A) o calor trocado é nulo.
+B) o trabalho é nulo.
+C) a variação de energia interna é nula, e o calor trocado é igual ao trabalho.
+D) a pressão permanece constante.
+E) o volume permanece constante.
+= C
+> Energia interna do gás ideal depende só de T. Se T é constante, ΔU = 0 → Q = W. Adiabática: Q = 0. Isocórica: W = 0. Isobárica: P constante.
+
+#B1-59|B1|Metrologia|Noções de metrologia
+Em um micrômetro com resolução de 0,01 mm, a escala da bainha indica 7,5 mm visíveis e o traço 28 do tambor coincide com a linha de referência.
+A leitura do micrômetro, em milímetros, é
+A) 7,28
+B) 7,53
+C) 7,78
+D) 10,3
+E) 35,5
+= C
+> Leitura = bainha + tambor × resolução = 7,50 + 28 × 0,01 = 7,50 + 0,28 = 7,78 mm.
+
+#B1-60|B1|Instrumentação|Noções de instrumentação
+Em plantas de processo, o termopar é muito utilizado para medir temperatura.
+Seu princípio de funcionamento baseia-se
+A) na variação da resistência elétrica de um metal puro com a temperatura (efeito termorresistivo).
+B) no surgimento de uma força eletromotriz na junção de dois metais diferentes submetidos a uma diferença de temperatura (efeito Seebeck).
+C) na dilatação de um líquido em um capilar de vidro.
+D) na deformação de uma lâmina bimetálica.
+E) na emissão de radiação infravermelha por um semicondutor.
+= B
+> Termopar = dois metais diferentes unidos nas extremidades; a diferença de temperatura entre as junções gera fem (efeito Seebeck). Caiu em 2017 (Q34). Resistência de metal puro = termorresistência (PT100). Lâmina bimetálica = termostato.
