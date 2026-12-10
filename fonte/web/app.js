@@ -63,7 +63,11 @@
       w.querySelector("p").textContent = msg;
       w.querySelector('[data-r="1"]').textContent = okLabel || "OK";
       if (cancelLabel) w.querySelector('[data-r="0"]').textContent = cancelLabel;
-      w.onclick = e => { const b = e.target.closest("[data-r]"); if (b) { w.remove(); res(b.dataset.r === "1"); } };
+      const prev = document.activeElement;
+      const done = v => { w.remove(); document.removeEventListener("keydown", onKey); if (prev && prev.focus) prev.focus({ preventScroll: true }); res(v); };
+      const onKey = e => { if (e.key === "Escape") done(false); };
+      w.onclick = e => { const b = e.target.closest("[data-r]"); if (b) done(b.dataset.r === "1"); else if (e.target === w && cancelLabel) done(false); };
+      document.addEventListener("keydown", onKey);
       document.body.appendChild(w); w.querySelector('[data-r="1"]').focus();
     });
   }
@@ -228,7 +232,7 @@
     const opts = q.opts.map((o, i) => {
       let cls = "";
       if (lock) { if (i === q.gab) cls = "right"; else if (st.a === i) cls = "wrong"; }
-      return `<li class="${cls}" data-i="${i}"><b>(${L[i]})</b><span>${nl(o)}</span></li>`;
+      return `<li class="${cls}" data-i="${i}"${lock ? "" : ' tabindex="0" role="button"'}><b>(${L[i]})</b><span>${nl(o)}</span></li>`;
     }).join("");
     const tx = q.texto ? `<details class="tx"><summary>Ver texto: ${esc(D.texts[q.texto].titulo)}</summary><div class="texto">${D.texts[q.texto].corpo.split("\n").map(p => `<p>${esc(p)}</p>`).join("")}</div></details>` : "";
     const ex = lock ? `<div class="expl"><b>Gabarito: ${L[q.gab]}.</b> ${nl(q.expl)}</div>` : "";
@@ -342,7 +346,7 @@
         <button class="btn sm" id="simReset">Recomeçar</button></div>
       <div id="simQs" data-sim="${s.id}">${s.qs.map((qid, i) => {
         const q = Q[qid];
-        return secTitle(s, i) + textBefore(s, i, seen) + `<div class="q" data-i="${i}"><div class="qhead"><span class="qnum">${i + 1}</span><span>${esc(q.area)}</span></div><p class="qt">${nl(q.enun)}</p><ol class="opts">${q.opts.map((o, j) => `<li class="${sheet[i] === j ? "sel" : ""}" data-j="${j}"><b>(${L[j]})</b><span>${nl(o)}</span></li>`).join("")}</ol></div>`;
+        return secTitle(s, i) + textBefore(s, i, seen) + `<div class="q" data-i="${i}"><div class="qhead"><span class="qnum">${i + 1}</span><span>${esc(q.area)}</span></div><p class="qt">${nl(q.enun)}</p><ol class="opts">${q.opts.map((o, j) => `<li class="${sheet[i] === j ? "sel" : ""}" data-j="${j}" tabindex="0" role="button" aria-pressed="${sheet[i] === j}"><b>(${L[j]})</b><span>${nl(o)}</span></li>`).join("")}</ol></div>`;
       }).join("")}</div>
       <p><button class="btn primary" id="simEnd2">Finalizar e corrigir</button></p>`;
   };
@@ -375,6 +379,7 @@
       <div class="expl" style="margin-top:0">${nl(r.expl)}</div></div>`).join("")}`;
 
   // ------------------------------------------------------------ router
+  let first = true;
   function render() {
     clearInterval(timerId);
     const h = location.hash.replace(/^#/, "") || "/";
@@ -386,8 +391,10 @@
     const fn = V[name] || V.home;
     app.innerHTML = fn(p, rest);
     window.scrollTo(0, 0);
+    if (!first) app.focus({ preventScroll: true });
+    first = false;
     document.querySelectorAll("#nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + h || (a.getAttribute("href") === "#" + path && !h.includes("?"))));
-    document.getElementById("side").classList.remove("open");
+    closeMenu();
     if (name === "simulado" && !rest.includes("resolucao")) bindSim(rest);
   }
 
@@ -438,7 +445,7 @@
     document.getElementById("simQs").onclick = e => {
       const li = e.target.closest("li[data-j]"); if (!li) return;
       const qd = li.closest(".q"); const i = +qd.dataset.i;
-      run.sheet[i] = +li.dataset.j; qd.querySelectorAll("li").forEach(x => x.classList.toggle("sel", x === li)); save(); upd();
+      run.sheet[i] = +li.dataset.j; qd.querySelectorAll("li").forEach(x => { x.classList.toggle("sel", x === li); x.setAttribute("aria-pressed", String(x === li)); }); save(); upd();
     };
     const finish = async () => {
       const blank = run.sheet.filter(x => x == null).length;
@@ -453,11 +460,17 @@
     document.getElementById("simReset").onclick = () => { ask("Apagar as respostas deste simulado e recomeçar?", "Apagar", "Cancelar").then(ok => { if (ok) { clearInterval(timerId); timerId = null; store.del(key); render(); } }); };
   }
 
-  document.getElementById("menuBtn").onclick = () => document.getElementById("side").classList.toggle("open");
+  const side = document.getElementById("side"), scrim = document.getElementById("scrim"), menuBtn = document.getElementById("menuBtn");
+  function closeMenu() { side.classList.remove("open"); scrim.classList.remove("on"); menuBtn.setAttribute("aria-expanded", "false"); }
+  menuBtn.onclick = () => { const o = !side.classList.contains("open"); side.classList.toggle("open", o); scrim.classList.toggle("on", o); menuBtn.setAttribute("aria-expanded", String(o)); if (o) side.querySelector("a.on, a").focus({ preventScroll: true }); };
+  scrim.onclick = closeMenu;
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && side.classList.contains("open")) { closeMenu(); menuBtn.focus(); } });
+  // Enter/Espaço escolhem a alternativa focada
+  app.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches(".opts li[tabindex]")) { e.preventDefault(); e.target.click(); } });
   const setCollapsed = c => { document.body.classList.toggle("collapsed", c); ls.set("sideCollapsed", c ? "1" : null); };
   if (ls.get("sideCollapsed") === "1") document.body.classList.add("collapsed");
   document.getElementById("collapseBtn").onclick = () => {
-    if (window.matchMedia("(max-width:900px)").matches) document.getElementById("side").classList.remove("open");
+    if (window.matchMedia("(max-width:900px)").matches) closeMenu();
     else setCollapsed(true);
   };
   document.getElementById("openBtn").onclick = () => setCollapsed(false);
