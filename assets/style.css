@@ -127,3 +127,19 @@ table.res td,table.res th{border-bottom:1px solid var(--line);padding:7px 8px;te
 .dlg-box .links{justify-content:flex-end}
 .dlg-box .btn{padding:10px 16px;font-size:.95rem}
 @media(max-width:600px){.btn.sm{padding:7px 11px;font-size:.85rem}.opts li{padding:11px 12px}#app{padding-left:12px;padding-right:12px}.q{padding:14px}}
+
+/* recolher barra lateral */
+#side{transition:transform .2s ease}
+#app{transition:margin-left .2s ease}
+.collapse{position:absolute;top:14px;right:10px;width:34px;height:34px;border-radius:8px;border:1px solid #2a3c37;background:#1f3530;color:#dfe9e5;font-size:1.1rem;cursor:pointer;line-height:1}
+.collapse:hover{background:var(--brand-2);color:#fff}
+.brand{padding-right:44px}
+.openside{display:none;position:fixed;top:14px;left:14px;z-index:25;width:42px;height:42px;border-radius:10px;border:0;background:#14231f;color:#fff;font-size:1.25rem;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.openside:hover{background:var(--brand-2)}
+.collapse:focus-visible,.openside:focus-visible{outline:2px solid #8fd3bf;outline-offset:2px}
+@media (min-width:901px){
+  body.collapsed #side{transform:translateX(-100%)}
+  body.collapsed #app{margin-left:0;padding-left:76px}
+  body.collapsed .openside{display:block}
+}
+@media (prefers-reduced-motion:reduce){#side,#app{transition:none}}

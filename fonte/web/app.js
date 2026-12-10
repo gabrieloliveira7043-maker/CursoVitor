@@ -454,6 +454,13 @@
   }
 
   document.getElementById("menuBtn").onclick = () => document.getElementById("side").classList.toggle("open");
+  const setCollapsed = c => { document.body.classList.toggle("collapsed", c); ls.set("sideCollapsed", c ? "1" : null); };
+  if (ls.get("sideCollapsed") === "1") document.body.classList.add("collapsed");
+  document.getElementById("collapseBtn").onclick = () => {
+    if (window.matchMedia("(max-width:900px)").matches) document.getElementById("side").classList.remove("open");
+    else setCollapsed(true);
+  };
+  document.getElementById("openBtn").onclick = () => setCollapsed(false);
   window.addEventListener("hashchange", render);
   render();
   connectCloud();
