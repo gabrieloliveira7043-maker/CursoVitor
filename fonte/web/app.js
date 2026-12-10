@@ -13,47 +13,144 @@
     get(k) { try { return localStorage.getItem("opj:" + k); } catch (e) { return null; } },
     set(k, v) { try { if (v === null) localStorage.removeItem("opj:" + k); else localStorage.setItem("opj:" + k, v); } catch (e) {} }
   };
+  const SELF = document.currentScript && document.currentScript.src;
   let cloud = null; const pend = {};
+  let user = null, syncState = ON ? "connecting" : "local", fbFail = false;
   const docId = k => k.replace(/[^A-Za-z0-9_-]/g, "_");
-  function push(k) {
-    if (!cloud) return;
-    clearTimeout(pend[k]);
-    pend[k] = setTimeout(() => {
-      const raw = k in mem ? mem[k] : ls.get(k);
-      const ref = cloud.col.doc(docId(k));
-      (raw === null || raw === undefined ? ref.delete() : ref.set({ k, v: raw, t: Date.now() })).catch(() => {});
-    }, k.startsWith("simrun:") ? 8000 : 1200);
+  const skipKey = k => k === "sideCollapsed" || k.startsWith("_");
+  function send(k) {
+    if (!cloud) return Promise.resolve();
+    const raw = k in mem ? mem[k] : ls.get(k);
+    const ref = cloud.col.doc(docId(k));
+    return (raw === null || raw === undefined ? ref.delete() : ref.set({ k, v: raw, t: +(ls.get("_t:" + k) || Date.now()) })).catch(() => {});
   }
+  function push(k) {
+    if (!cloud || skipKey(k)) return;
+    clearTimeout(pend[k]);
+    pend[k] = setTimeout(() => { delete pend[k]; send(k); }, k.startsWith("simrun:") ? 8000 : 1200);
+  }
+  function flush() { return Promise.all(Object.keys(pend).map(k => { clearTimeout(pend[k]); delete pend[k]; return send(k); })); }
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flush(); });
+  window.addEventListener("pagehide", () => { flush(); });
+  const localKeys = () => { try { return Object.keys(localStorage).filter(x => x.startsWith("opj:")).map(x => x.slice(4)).filter(k => !skipKey(k)); } catch (e) { return []; } };
   const store = {
     get(k, d) { const v = k in mem ? mem[k] : ls.get(k); if (v === null || v === undefined) return d; try { return JSON.parse(v); } catch (e) { return d; } },
     set(k, v) { const s = JSON.stringify(v); mem[k] = s; ls.set(k, s); ls.set("_t:" + k, String(Date.now())); push(k); },
     del(k) { mem[k] = null; ls.set(k, null); ls.set("_t:" + k, String(Date.now())); push(k); },
-    clearAll() { try { Object.keys(localStorage).filter(x => x.startsWith("opj:")).forEach(x => localStorage.removeItem(x)); } catch (e) {} for (const k in mem) delete mem[k]; }
+    clearAll() { try { Object.keys(localStorage).filter(x => x.startsWith("opj:") && x !== "opj:sideCollapsed").forEach(x => localStorage.removeItem(x)); } catch (e) {} for (const k in mem) delete mem[k]; }
   };
-  async function connectCloud() {
-    if (!ON || !window.claude || !window.claude.use) return;
-    try {
-      const [db, user] = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
-      if (!db || !user) return;
-      const id = await user.id(); if (!id) return;
-      const col = db.collection("data/users/" + id);
-      const snap = await col.get();
-      if (snap.metadata && snap.metadata.fromCache) return;
-      let changed = false; const seen = new Set();
-      snap.docs.forEach(d => {
-        const x = d.data(); if (!x || typeof x.k !== "string") return;
-        seen.add(x.k);
-        const lt = +(ls.get("_t:" + x.k) || 0);
-        if ((x.t || 0) > lt) { mem[x.k] = x.v; ls.set(x.k, x.v); ls.set("_t:" + x.k, String(x.t || 0)); changed = true; }
-      });
-      cloud = { col };
-      // envia para a conta o que só existe neste aparelho
-      try { Object.keys(localStorage).filter(x => x.startsWith("opj:") && !x.startsWith("opj:_t:")).map(x => x.slice(4)).filter(k => !seen.has(k)).forEach(push); } catch (e) {}
-      syncNote(true);
-      if (changed && !location.hash.startsWith("#/simulado/")) render();
-    } catch (e) { syncNote(false); }
+  // junta o que está na nuvem com o que está neste aparelho: vale o mais recente de cada item
+  async function attach(col) {
+    const snap = await col.get();
+    if (snap.metadata && snap.metadata.fromCache) throw new Error("offline");
+    let changed = false; const seen = new Set();
+    snap.docs.forEach(d => {
+      const x = d.data(); if (!x || typeof x.k !== "string") return;
+      seen.add(x.k);
+      const lt = +(ls.get("_t:" + x.k) || 0);
+      if ((x.t || 0) > lt) { mem[x.k] = x.v; ls.set(x.k, x.v); ls.set("_t:" + x.k, String(x.t || 0)); changed = true; }
+    });
+    cloud = { col };
+    localKeys().filter(k => !seen.has(k)).forEach(push);
+    return changed;
   }
-  function syncNote(ok) { const el = document.getElementById("syncSt"); if (el) el.textContent = ok ? "Progresso sincronizado com sua conta" : "Progresso salvo só neste aparelho"; }
+  const onHome = () => /^#?\/?$/.test(location.hash);
+  const refreshIfIdle = () => { if (!location.hash.startsWith("#/simulado/")) render(); };
+  async function connectCloud() {
+    if (!ON || !window.claude || !window.claude.use) { if (ON) { syncState = "local"; syncNote(); } return; }
+    try {
+      const [db, u] = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+      if (!db || !u) throw new Error("sem conta");
+      const id = await u.id(); if (!id) throw new Error("sem id");
+      const changed = await attach(db.collection("data/users/" + id));
+      syncState = "cloud"; syncNote();
+      if (changed) refreshIfIdle();
+    } catch (e) { syncState = "local"; syncNote(); }
+  }
+  // site: conta Firebase (Google ou e-mail e senha)
+  function connectFirebase() {
+    import(new URL("fb.js", SELF || location.href).href).then(() => {
+      window.FB.onUser(async u => {
+        cloud = null; user = u;
+        if (!u) { syncState = "local"; acct(); if (onHome()) render(); else syncNote(); return; }
+        let cleared = false;
+        const last = ls.get("_uid");
+        if (last && last !== u.uid) { store.clearAll(); cleared = true; }
+        ls.set("_uid", u.uid);
+        syncState = "connecting"; acct(); syncNote();
+        try { const changed = await attach(window.FB.col(u.uid)); syncState = "cloud"; if (changed || cleared) refreshIfIdle(); }
+        catch (e) { syncState = "err"; if (cleared) refreshIfIdle(); }
+        acct(); if (onHome()) render(); else syncNote();
+      });
+    }).catch(() => { fbFail = true; acct(); syncNote(); });
+  }
+  function noteText() {
+    if (ON) return syncState === "cloud" ? "Progresso sincronizado com sua conta" : syncState === "connecting" ? "Conectando ao seu progresso…" : "Progresso salvo só neste aparelho";
+    if (user) return syncState === "cloud" ? "Progresso salvo na nuvem" : syncState === "connecting" ? "Sincronizando seu progresso…" : "Sem conexão com a nuvem agora: o progresso fica salvo neste aparelho e sobe quando a conexão voltar";
+    return fbFail ? "Progresso salvo só neste aparelho (o login não carregou agora)" : "Progresso salvo só neste aparelho";
+  }
+  function syncNote() {
+    const el = document.getElementById("syncSt"); if (el) el.textContent = noteText();
+    document.querySelectorAll("[data-login]").forEach(b => (b.hidden = ON || !!user || fbFail));
+  }
+  function acct() {
+    const box = document.getElementById("acct"); if (!box) return;
+    if (ON) { box.hidden = true; return; }
+    const dot = !user ? "off" : syncState === "cloud" ? "ok" : syncState === "connecting" ? "wait" : "off";
+    box.innerHTML = user
+      ? `<div class="acct-st"><span class="dot ${dot}" aria-hidden="true"></span><span>${esc(noteText())}</span></div><div class="acct-who" title="${esc(user.email || "")}">${esc(user.name || user.email || "Sua conta")}</div><button class="acct-btn" id="acctOut">Sair da conta</button>`
+      : fbFail ? `<div class="acct-st"><span class="dot off" aria-hidden="true"></span><span>O login não carregou agora. Seu progresso segue salvo neste aparelho.</span></div>`
+      : `<div class="acct-st"><span class="dot off" aria-hidden="true"></span><span>Salvo só neste aparelho</span></div><button class="acct-btn primary" data-login>Entrar para salvar na nuvem</button>`;
+    const out = document.getElementById("acctOut");
+    if (out) out.onclick = async () => {
+      if (!(await ask("Sair da conta neste aparelho? Seu progresso continua salvo na nuvem e volta quando você entrar de novo.", "Sair", "Cancelar"))) return;
+      await flush();
+      try { await window.FB.logout(); } catch (e) {}
+      store.clearAll(); render();
+    };
+  }
+  function loginDialog() {
+    if (!window.FB) return;
+    const w = document.createElement("div"); w.className = "dlg";
+    w.innerHTML = `<form class="dlg-box login" role="dialog" aria-modal="true" aria-labelledby="lgT" novalidate>
+      <h2 id="lgT">Entrar na sua conta</h2>
+      <p class="muted">Com a conta, seu plano, suas questões e seus simulados ficam salvos na nuvem. Entre com o mesmo login no computador ou no celular e continue de onde parou.</p>
+      <button type="button" class="btn gbtn" data-a="google"><svg viewBox="0 0 48 48" width="18" height="18" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Continuar com o Google</button>
+      <div class="or"><span>ou com e-mail e senha</span></div>
+      <label class="fld">E-mail<input type="email" name="e" autocomplete="email" inputmode="email" required></label>
+      <label class="fld">Senha<input type="password" name="p" autocomplete="current-password" minlength="6" required></label>
+      <p class="lgerr" role="alert" aria-live="polite"></p>
+      <div class="links"><button type="submit" class="btn primary" data-a="login">Entrar</button><button type="button" class="btn" data-a="signup">Criar conta</button></div>
+      <div class="links lgsmall"><button type="button" class="linkbtn" data-a="reset">Esqueci a senha</button><button type="button" class="linkbtn" data-a="close">Agora não</button></div>
+    </form>`;
+    const f = w.querySelector("form"), err = w.querySelector(".lgerr"), E = f.elements.e, Pw = f.elements.p;
+    const prev = document.activeElement;
+    const close = () => { w.remove(); document.removeEventListener("keydown", onKey); if (prev && prev.focus) prev.focus({ preventScroll: true }); };
+    const onKey = e => { if (e.key === "Escape") close(); };
+    const say = (m, ok) => { err.textContent = m || ""; err.classList.toggle("ok", !!ok); };
+    const busy = b => f.querySelectorAll("button").forEach(x => (x.disabled = b));
+    async function run(a) {
+      if (a === "close") return close();
+      const em = E.value.trim(), pw = Pw.value;
+      if (a !== "google") {
+        if (!em) { say("Digite seu e-mail."); E.focus(); return; }
+        if (a !== "reset" && pw.length < 6) { say(a === "signup" ? "Crie uma senha com pelo menos 6 caracteres." : "Digite sua senha."); Pw.focus(); return; }
+      }
+      say(""); busy(true);
+      try {
+        if (a === "google") await window.FB.google();
+        else if (a === "login") await window.FB.login(em, pw);
+        else if (a === "signup") await window.FB.signup(em, pw);
+        else if (a === "reset") { await window.FB.reset(em); busy(false); say("Enviamos um link para " + em + " para você criar uma senha nova. Confira também o spam.", true); return; }
+        close();
+      } catch (e) { busy(false); const m = window.FB.msg(e); if (m) say(m); }
+    }
+    f.onsubmit = e => { e.preventDefault(); run("login"); };
+    w.addEventListener("click", e => { const b = e.target.closest("[data-a]"); if (b && b.type !== "submit") run(b.dataset.a); else if (e.target === w) close(); });
+    document.addEventListener("keydown", onKey);
+    document.body.appendChild(w); f.querySelector(".gbtn").focus();
+  }
+  document.addEventListener("click", e => { if (e.target.closest("[data-login]")) { e.preventDefault(); closeMenu(); loginDialog(); } });
 
   // diálogo próprio (o visualizador online bloqueia alert/confirm)
   function ask(msg, okLabel, cancelLabel) {
@@ -131,7 +228,7 @@
       <a class="tile" href="#/simulados"><h3>Simulados</h3><p>Completos (60), básicos (20) e específicos (40), com cronômetro e gabarito comentado.</p></a>
       <a class="tile" href="#/provas"><h3>Provas anteriores</h3><p>Prova real de 2017 em PDF, resolução comentada e onde achar as outras.</p></a>
     </div>
-    <div class="note">${ON ? `<b id="syncSt">Conectando ao seu progresso…</b><br>Plano, questões e simulados ficam salvos na sua conta Claude: abra este mesmo link no computador ou no celular e continue de onde parou.` : "Seu progresso (plano, questões e simulados) fica salvo neste navegador. Se trocar de computador ou limpar os dados do navegador, ele recomeça do zero."}</div>`;
+    <div class="note"><b id="syncSt">${esc(noteText())}</b><br>${ON ? "Plano, questões e simulados ficam salvos na sua conta Claude: abra este mesmo link no computador ou no celular e continue de onde parou." : user ? "Plano, questões e simulados ficam salvos na sua conta: entre com o mesmo login no computador ou no celular e continue de onde parou." : `Entre na sua conta para salvar plano, questões e simulados na nuvem e continuar em qualquer aparelho. <button class="btn sm primary" data-login ${fbFail ? "hidden" : ""}>Entrar ou criar conta</button>`}</div>`;
   };
 
   V.metodo = () => `
@@ -476,5 +573,6 @@
   document.getElementById("openBtn").onclick = () => setCollapsed(false);
   window.addEventListener("hashchange", render);
   render();
-  connectCloud();
+  acct();
+  if (ON) connectCloud(); else connectFirebase();
 })();

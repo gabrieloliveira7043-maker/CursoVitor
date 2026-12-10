@@ -218,6 +218,7 @@ for d in ["apostilas", "pdf", "provas", "assets"]:
 shutil.copy(ROOT / "web" / "app.js", OUT / "assets" / "app.js")
 shutil.copy(ROOT / "web" / "style.css", OUT / "assets" / "style.css")
 shutil.copy(ROOT / "web" / "print.css", OUT / "assets" / "print.css")
+shutil.copy(ROOT / "web" / "fb.js", OUT / "assets" / "fb.js")
 shutil.copy(ROOT / "web" / "index.html", OUT / "index.html")
 shutil.copy(PROVA2017_SRC, OUT / "provas" / "Petrobras_2017_Tecnico_Operacao_Junior_Cesgranrio.pdf")
 

@@ -235,3 +235,36 @@ details.week summary>span:first-of-type{flex:1}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* conta do aluno (menu lateral) */
+.acct{margin:18px 4px 0;padding:14px 12px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);color:var(--side-ink);font-size:.86rem;line-height:1.4}
+.acct[hidden]{display:none}
+.acct-st{display:flex;gap:9px;align-items:flex-start}
+.acct-who{margin:8px 0 0 17px;color:var(--side-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;flex:none;margin-top:6px;background:#8a9a94}
+.dot.ok{background:#4ade80;box-shadow:0 0 0 3px rgba(74,222,128,.18)}
+.dot.wait{background:#facc15;animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.acct-btn{display:block;width:100%;margin-top:12px;min-height:40px;border-radius:9px;border:1px solid rgba(255,255,255,.18);background:transparent;color:#fff;font:inherit;font-weight:600;transition:background-color .15s}
+.acct-btn:hover{background:var(--side-hover)}
+.acct-btn.primary{background:var(--brand-2);border-color:transparent}
+.acct-btn.primary:hover{filter:brightness(1.08)}
+
+/* janela de login */
+.dlg-box.login{max-width:400px;width:calc(100% - 32px);text-align:left}
+.login h2{margin:0 0 6px;font-size:1.25rem}
+.login .muted{color:var(--muted);font-size:.9rem;margin:0 0 16px;line-height:1.5}
+.gbtn{width:100%;gap:10px;min-height:46px;background:#fff;border:1px solid var(--line);color:var(--ink);font-weight:600}
+.gbtn:hover{border-color:#b9b4a8;background:#fafaf8}
+.or{display:flex;align-items:center;gap:10px;margin:16px 0 10px;color:var(--muted);font-size:.8rem}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.fld{display:block;font-size:.85rem;font-weight:600;margin-bottom:10px;color:var(--ink)}
+.fld input{display:block;width:100%;box-sizing:border-box;margin-top:5px;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:16px;font-weight:400;background:#fff;color:var(--ink)}
+.fld input:focus-visible{outline:2px solid var(--focus);outline-offset:0;border-color:transparent}
+.lgerr{min-height:1.2em;margin:2px 0 10px;font-size:.86rem;color:var(--bad);line-height:1.4}
+.lgerr.ok{color:var(--ok)}
+.login .links .btn{flex:1;min-height:44px}
+.login button:disabled{opacity:.5;cursor:progress}
+.lgsmall{justify-content:space-between;margin-top:6px}
+.linkbtn{background:none;border:0;padding:8px 2px;min-height:40px;color:var(--brand-2);font:inherit;font-size:.88rem;text-decoration:underline;text-underline-offset:3px}
+.note [data-login]{margin-top:10px}
